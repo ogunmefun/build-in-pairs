@@ -2,9 +2,9 @@
 
 # Town Passport · Turn a quiet Saturday into a shop crawl
 
-> **Rating 7.8/10** · Money 7 · Real use 9 · Finishable 8 · Success 8 · Edge 6 · Résumé 9
+> **Rating 8.0/10** · Money 7 · Real use 9 · Finishable 9 · Success 8 · Edge 6 · Résumé 9
 >
-> Hundreds of real people can use it in one afternoon, which makes a great story. Event day is unforgiving, and bigger companies sell this too. [Compare all 14](../SCORECARD.md)
+> Hundreds of real people can use it in one afternoon, which makes a great story. Event day needs plenty of helpers, which a bigger team has. Bigger companies sell this too. [Compare all 7](../SCORECARD.md)
 
 A main street wants people to visit more than one shop. Give visitors a passport on their phone. They scan a code in each shop, collect stamps and enter a prize draw. By dinner, every shop knows how many people the event brought in.
 
@@ -24,9 +24,9 @@ Match all seven expected results and one prize entry. Then have 20 friends try t
 
 ## Getting the first customers
 
-**Who to approach** · Downtown associations, chambers of commerce, business improvement districts and holiday-market organizers. A bookshop or café owner who knows everyone also works.
+**Who to approach** · Downtown associations, chambers of commerce, business improvement districts and holiday-market organizers. **Find them online** through event pages, chamber directories and the social pages of shopping streets. The event happens in town, but every step of selling it can happen on a screen.
 
-**Public launch** · Run a free three-shop trial on a quiet afternoon and publish the counts with the shops' permission. A real photo of a busy shop beats any slide.
+**Public launch** · Post a 30-second clip of the sample passport filling up. Then run a free three-shop trial on a quiet afternoon and publish the counts with the shops' permission. A real photo of a busy shop beats any slide.
 
 **First message** · “Which weekend do the shops wish were busier? We can run a phone and paper passport across your street and send every shop its own numbers the next morning. Could we try it with three shops first?”
 

@@ -1,12 +1,12 @@
 # From a public demo to the first paying customer
 
-[All 14 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Customers online](FIND_ONLINE.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
+[All 7 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Customers online](FIND_ONLINE.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
 
 Use the buyer, pitch, delivery limit and stop rule in your chosen brief. The first sale is a small service delivered with the software. Recurring revenue needs evidence that the problem recurs.
 
 ## Weeks 1–2 · Get evidence before adding scope
 
-Each member finds three potential users through introductions, local businesses or communities that welcome project requests. Deduplicate the list privately. Ask about the last time the problem occurred, how long it took and who can approve an expense. Show the fictional example only after listening. Aim for five conversations. Document why the other people declined if they tell you.
+Each member finds three potential users [online](FIND_ONLINE.md#one-online-plan-for-each-project), through introductions, searches or groups that welcome project requests. Deduplicate the list privately. Ask about the last time the problem occurred, how long it took and who can approve an expense. Show the fictional example only after listening. Aim for five conversations. Document why the other people declined if they tell you.
 
 Ask one person to try the workflow without help. If nobody experiences the problem regularly, pause and change the customer segment. Do not turn a weak sales response into a longer feature list.
 
@@ -19,21 +19,14 @@ Use a simple project page with a sample-only demo or runnable download. Start wi
 | Ballpark | Would your customers use this at 10 p.m.? | Price a fictional driveway | Test your pricing on past jobs |
 | Town Passport | Which Saturday should be busier? | Collect three sample stamps | Run a three-shop trial |
 | The Local Five | What did you find out about too late? | Read the sample issue | Sign up, then sponsor later |
+| Paper Ramp | Can every customer read your new-patient form? | See the clinic page before and after | Request a five-page review |
+| App Rescue | Can your customers see each other's bookings? | Try the practice app | Approve a check of a safe copy |
+| Board Ready | Where's the pool contract? | Search a made-up community | Set up one community |
 | Front Door Check | Your form says thanks. Did the message arrive? | Compare two practice shops | Approve one labeled test |
-| Automation Studio | How many messages does a booking take? | Try a sample booking | Request a fixed-price page |
-| Sports League | A field closed. Who plays next? | Replay a rainout | Reserve a season setup |
-| MarginWatch | Did your cheaper case actually get more expensive? | Compare the two cases | Book a supplier comparison |
-| QueueLab | When should the second counter open? | Replay the rush | Schedule a site walkthrough |
-| Repair Atlas | Same error code, different model. Which page fits? | Try the offline pack | Book a collection setup |
-| Show Me Again | The app changed again. Where did the button go? | Print a sample guide | Request three guides |
-| Easy Site Check | Can your oldest customer book online? | See the clinic page before and after | Request a five-page review |
-| Story Keeper | Which story does your family always ask for? | Play a quote from the sample booklet | Book a conversation |
-| Big Print Calendar | Who booked two groups into one room? | Check a sample schedule | Set up your calendar |
-| Scam Pause | Real or fake? | Take the ten-question quiz | Book a workshop |
 
 ## Working with older customers
 
-This applies to all five older-adult projects and is good manners everywhere else.
+This matters most for Paper Ramp, where older volunteers may test with you. It is good manners everywhere else.
 
 - **Sell without pressure.** Leave a written offer in large type, and give people at least a day to talk it over with someone they trust. No countdowns, no fear and no same-day deals.
 - **Go through a place they already trust.** Ask the senior center, library or community first and follow its visitor rules, including any background check. Don't cold-call or knock on doors.
@@ -46,8 +39,8 @@ This applies to all five older-adult projects and is good manners everywhere els
 
 Run two channels separately so you can explain what worked. One person leads introductions, one runs demos, one interviews users and one measures outcomes. Rotate weekly. Keep the audience and price fixed during each comparison.
 
-1. **Direct** · Ask for a warm introduction or send a relevant, individual invitation using the brief. Offer two possible demo times. Follow up once after a week and stop on refusal.
-2. **Public** · Share the project-specific demonstration in one relevant community that allows it. State that you built it, include a useful example and invite feedback. Ask a trade group, instructor or technical organizer to host a short walkthrough.
+1. **Direct** · Ask for a warm introduction by message or send a relevant, individual invitation using the brief. Offer two possible times for a video call. Follow up once after a week and stop on refusal.
+2. **Public** · Share the project-specific demonstration in one relevant community that allows it. State that you built it, include a useful example and invite feedback. Ask a trade group, instructor or technical organizer to host a short online walkthrough.
 3. **Measure** · Ask how people found you. Count outreach, replies, completed demos, written offers, payments, repeat purchases and refunds. Track each channel separately. Leave unknown counts blank. Public views and stars are secondary.
 
 ## Weeks 9–12 · Close, deliver and decide
@@ -64,7 +57,7 @@ Run two channels separately so you can explain what worked. One person leads int
 
 Track cash collected minus refunds, fees and direct expenses. Divide that amount by **all** team hours spent selling, preparing, delivering and supporting the work. Track initial product development separately and include it when calculating total project returns.
 
-Example: a $150 setup with $10 direct costs and five combined hours leaves $28 per staff hour before tax and development time. Four people spending five hours each would bring that down to $7. Assign only the people needed for each delivery.
+Example: a $150 setup with $10 direct costs and five combined hours leaves $28 per staff hour before tax and development time. Seven people spending five hours each would bring that down to $4. Assign only the people needed for each delivery.
 
 Each team should set a minimum acceptable hourly return. If customers pay but delivery is too costly, narrow the package or raise the price before scaling. If demos convert poorly, change one variable and repeat. If nobody pays after two well-targeted rounds, document the outcome and reconsider the project.
 

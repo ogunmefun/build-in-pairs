@@ -6,10 +6,10 @@ For a small client job, use [the first-client plan](FIRST_CLIENT.md) before comm
 
 ## First meeting · 45 minutes
 
-This works for four to eight people. Read [who does what](TEAM_ROLES.md) before you go.
+This is planned for seven people. Read [who does what](TEAM_ROLES.md) before you go.
 
 1. **10 minutes** · Each member names one potential user, a skill they want to practice and their weekly availability. Pick the idea with the best combination of buyer access and technical interest.
-2. **10 minutes** · Pick [a seat for each person](TEAM_ROLES.md#pick-your-seat), then give tracks A, B, C and D one owner each. Extra people test, sell or share a track. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
+2. **10 minutes** · Pick [a seat for each person](TEAM_ROLES.md#pick-your-seat), then give tracks A, B, C and D one owner each. The other three test, make content and keep things organized. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
 3. **15 minutes** · Create a separate code repository. Download that project's CSV board, open it in a spreadsheet and copy the first four rows, one per track, into [issues](.github/ISSUE_TEMPLATE/feature.md). The board lists owners and rotating reviewers. Split each package into smaller pull requests.
 4. **10 minutes** · Run through the fictional example by hand. Agree on the data passed between tracks, how missing information appears and one result that must never happen. Book the first demo.
 
@@ -34,38 +34,35 @@ Each person budgets 4–5 hours building, 1 hour reviewing and testing, and 1–
 
 Do not charge for work that fails the project's quality checks. If you finish early, compare against the customer's current process on unfamiliar examples and improve the weakest measured result.
 
-## Example handoff · MarginWatch
+## Example handoff · Front Door Check
 
-A imports files, B calculates unit costs, C shows the evidence and D builds the report. C and D can use the following record while A and B develop their components. Other teams should write a comparable example from [their sample data](samples/README.md).
+A sends a labeled test, B checks whether it arrived, C keeps the history and D writes the message to the owner. C and D can use the record below while A and B build their parts. Other teams should write a similar example from [their sample data](samples/README.md).
 
-Use [the earlier invoice](samples/marginwatch/before.csv) and [the later invoice](samples/marginwatch/after.csv). Both use USD. A row gives the **total volume or mass in one case**, plus the price of that case. Treat the item ID as stable only within a supplier.
-
-The first contract all track owners should agree on is this comparison record. Decimal strings avoid premature rounding.
+Run [the practice shops](samples/README.md#front-door-check) and test the one called `lost`. This is the first record every track owner should agree on.
 
 ```json
 {
-  "supplier": "North",
-  "sku": "OIL-01",
-  "status": "increase",
-  "basis": "L",
-  "before": "3.000",
-  "after": "3.625",
-  "percent": "20.83",
-  "sourceRows": [2, 2]
+  "testId": "TEST-0042",
+  "shop": "lost",
+  "sentAt": "2030-05-10T09:00:00Z",
+  "customerSaw": "thanks",
+  "copiesReceived": 0,
+  "status": "missing",
+  "ownerMessage": "Customers see a thank-you, but nothing reached your inbox."
 }
 ```
 
-Row numbers include the header as row 1. Required statuses are increase, decrease, unchanged, new, missing and needs_review. Records without a valid comparison must have null prices or percent where unknown.
+Allowed statuses are arrived, duplicate, missing, error and unknown. If the test was blocked, use unknown and leave `copiesReceived` empty. Never turn “we couldn't check” into “it's broken.”
 
-## First customer meeting · MarginWatch example
+## First customer meeting · Front Door Check example
 
-1. “When did you last discover a supplier price increase? How did you find it?”
-2. “Could you show us how you compare two fictional invoices using your current process?”
-3. “Which result would you double-check before acting on it?”
-4. “Would you try this next week with a redacted example on your own device?”
+1. “When did you last send yourself a message through your own website?”
+2. “Could you show me what happens when a new customer writes to you?”
+3. “How would you find out if those messages stopped arriving?”
+4. “Would you approve one labeled test next week?”
 
 Do not ask for confidential files. Record whether someone **uses it again** and whether they accept a specific paid pilot. A compliment alone is weak evidence.
 
 ## Stop or continue
 
-If the tool gets the arithmetic wrong, fix that first. If users distrust a correct result, improve the evidence display. If nobody returns after two rounds, revisit the customer and problem before adding features.
+If the tool gets the answer wrong, fix that first. If users distrust a correct result, improve the evidence display. If nobody returns after two rounds, revisit the customer and problem before adding features.

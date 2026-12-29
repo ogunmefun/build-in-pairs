@@ -4,7 +4,7 @@
 
 > **Rating 8.0/10** · Money 8 · Real use 9 · Finishable 9 · Success 8 · Edge 6 · Résumé 8
 >
-> Customers want a price and owners are tired of repeating it. DIY calculators exist, so the interview and the test on past jobs are the product. [Compare all 14](../SCORECARD.md)
+> Customers want a price and owners are tired of repeating it. DIY calculators exist, so the interview and the test on past jobs are the product. [Compare all 7](../SCORECARD.md)
 
 Someone wants their driveway washed on a Sunday night. The company's website says “Call for a quote.” They close the tab and hire whoever shows a price. Give small trades a simple form that turns the owner's own pricing into an instant, honest range.
 
@@ -24,7 +24,7 @@ Reproduce the four sample ranges and refuse to price J5. Report that three of th
 
 ## Getting the first customers
 
-**Who to approach** · Owners of one- to five-person trades who answer the same “how much?” message every day. Start with someone who cleaned, painted or mowed for a family you know.
+**Who to approach** · Owners of one- to five-person trades who answer the same “how much?” message every day. **Find them online** through the [state contractor search](../FIND_ONLINE.md#ten-ways-to-find-people), Google Maps and Nextdoor. Message anyone who has worked for a family you know first.
 
 **Public launch** · Publish the fictional driveway calculator. Post it in a local business group with one question: “Would your customers use this at 10 p.m.?”
 

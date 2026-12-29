@@ -41,4 +41,4 @@ Ask Google Maps and ChatGPT five questions a customer would ask, such as “Are 
 
 Never promise that an AI answer will change, or that the business will be recommended. Nobody can guarantee that.
 
-On its own we'd score this **6.8**: Money 7, Real use 7, Finishable 9, Success 7, Edge 4 and Résumé 7. Plenty of marketing companies already sell something similar, and that misses our 7.0 limit for new projects. It works much better as part of [Front Door Check](projects/14-front-door-check.md), so that's where we put it.
+On its own we'd score this **6.8**: Money 7, Real use 7, Finishable 9, Success 7, Edge 4 and Résumé 7. Plenty of marketing companies already sell something similar, and that misses our 8.0 limit. It works much better as part of [Front Door Check](projects/14-front-door-check.md), so that's where we put it.

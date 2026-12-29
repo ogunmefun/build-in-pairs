@@ -1,0 +1,5 @@
+visitor,role,can_open
+A,current owner,yes
+B,former owner,no
+C,no sign-in,no
+D,renter,ask the board

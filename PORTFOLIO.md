@@ -19,20 +19,13 @@ Replace every bracket with evidence from your work. If you have no measurement, 
 
 | Project | Example bullet |
 |---|---|
-| MarginWatch | Built a unit-price reconciliation engine for [N] supplier rows, correctly flagging [X/Y] seeded price and quantity changes. |
-| QueueLab | Built a deterministic queue simulator and validated [N] scheduling scenarios against hand-calculated reference results. |
-| Repair Atlas | Built an offline search index over [N] authorized pages with top-three accuracy of [X/Y] on previously unseen queries. |
+| Paper Ramp | Repaired [N] pages and [M] documents after tool and human checks, including [K] barriers the tool did not report. |
+| App Rescue | Wrote access tests that found [X/Y] planted problems in AI-built apps, and repaired [N] apps with the owner's permission. |
+| Board Ready | Built an owners-only document portal that refused [X/Y] access attempts and answered [N/M] test questions with the right page. |
 | Ballpark | Built a pricing engine for [N] local trades whose ranges contained [X/Y] past job prices held back from setup. |
 | Town Passport | Built a check-in system that handled [N] visitors across [M] shops and refused [X/Y] seeded bad scans. |
 | The Local Five | Published [N] issues to [M] confirmed readers, with software that caught [X/Y] seeded duplicates and date conflicts. |
 | Front Door Check | Built browser checks that caught [X/Y] seeded inquiry failures with [N] false alarms in [M] runs, and monitored [K] businesses with permission. |
-| Automation Studio | Delivered a mobile booking page for [client type], reducing the steps to request a date from [N] to [M] in [K] observed trials. |
-| Sports League | Wrote a rescheduler that repaired [N] simulated field closures with zero team conflicts and reported every game it could not place. |
-| Show Me Again | Designed large-print guides that helped [X/Y] older volunteers finish [task] unaided, after revising [N] steps from observation. |
-| Easy Site Check | Reviewed [N] business pages with axe-core and human checks, finding [M] barriers the automated tool did not report. |
-| Story Keeper | Built a transcript editor linking [N] quotes to audio and excluding [X/Y] private passages from every export. |
-| Big Print Calendar | Built a schedule checker that caught [X/Y] seeded room, leader and time conflicts before publication. |
-| Scam Pause | Built an on-device message checker that found [X/Y] labeled warning signs with [N] false alarms on unseen examples. |
 
 ## Keep evidence reproducible
 
@@ -44,4 +37,4 @@ Time saved in a demonstration is different from money saved by a buyer. Describe
 
 Each person links their own module, one measured outcome, one bug they caught in a teammate’s work and a 30-second demo of their contribution. Use the same release tag in every write-up. Give the other contributors credit and explain the integration boundaries.
 
-For QueueLab, A can demonstrate timing data quality, B can demonstrate simulation correctness, C can show accessible playback and D can explain staffing cost sensitivity. Each can present a different interview story from the same working product. Testers, designers, sellers and organizers have a story too: show a bug you caught, a screen you made clearer or a customer conversation that changed the plan.
+For App Rescue, A can show a customer journey turned into a test, B can explain the access checks, C can walk through a repair and D can explain a finding to someone who has never coded. Each can present a different interview story from the same working product. Testers, designers, sellers and organizers have a story too: show a bug you caught, a screen you made clearer or a customer conversation that changed the plan.
