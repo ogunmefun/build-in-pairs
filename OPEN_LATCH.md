@@ -31,6 +31,8 @@ Some owners get all their work by word of mouth and won't need this. Thank them 
 | **3. Price** | An instant price range for one service, tested on up to 20 past jobs | $250 | 6 |
 | **4. Keep it working** | Weekly checks, one alert contact, one pricing change and a short monthly report | $65 a month | 50 minutes a month |
 
+**Looking for steadier income?** [Open Latch Monthly](OPEN_LATCH_MONTHLY.md) turns this into one bigger monthly service. It's a newer plan, and nobody has bought it yet.
+
 **Sell one step at a time.** Start with the check, then offer only what that owner needs. If the page already works, skip step 2. Nobody should pay to fix something that isn't broken.
 
 ## The math for one job
