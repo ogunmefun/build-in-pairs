@@ -2,6 +2,10 @@
 
 # Release Lens · Catch an API break before release
 
+> **Rating 4.2/10** · Money 3 · Real use 3 · Finishable 7 · Success 3 · Edge 1 · Résumé 8
+>
+> Great engineering practice. A free tool already does the core job. [Compare all 13](../SCORECARD.md)
+
 A software agency updates a product catalog. The endpoint still exists, but a new required query parameter means an older client can no longer send a valid request.
 
 ## Check this first

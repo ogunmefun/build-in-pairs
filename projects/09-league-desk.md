@@ -2,6 +2,10 @@
 
 # Sports League Management
 
+> **Rating 5.5/10** · Money 5 · Real use 6 · Finishable 7 · Success 5 · Edge 3 · Résumé 7
+>
+> A real recurring headache with a fun rainout demo. Free schedulers exist. [Compare all 13](../SCORECARD.md)
+
 A recreational league loses a field on Saturday. Reschedule a four-team tournament without double-booking a team or erasing results.
 
 ## Build the first demo

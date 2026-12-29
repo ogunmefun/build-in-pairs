@@ -4,6 +4,8 @@
 
 **Start with [the first $500 client plan](FIRST_CLIENT.md).** It includes a seven-day outreach schedule, a written offer, delivery limits and the math behind splitting the money four ways. Every project has four technical roles, 16 work packages, a task board and a sales experiment. Prices are proposals to test, not recorded earnings.
 
+**Comparing ideas?** The [scorecard](SCORECARD.md) rates all 13 on money, real use, finishing, success, edge and résumé value.
+
 [Start here](START_HERE.md) · [Find your first customers](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
 
 ## Seven ideas ranked by where I’d start selling

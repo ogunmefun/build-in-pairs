@@ -2,6 +2,10 @@
 
 # Job Application Intelligence
 
+> **Rating 3.7/10** · Money 1 · Real use 3 · Finishable 9 · Success 2 · Edge 2 · Résumé 5
+>
+> Quick to finish and handy for yourselves. Few students are likely to pay to replace a free sheet. [Compare all 13](../SCORECARD.md)
+
 A student has 12 applications and three résumé versions. Show which version went to each company and what follow-up is due without uploading a résumé.
 
 ## First sale

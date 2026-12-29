@@ -2,6 +2,10 @@
 
 # QueueLab · Replay the lunch rush
 
+> **Rating 5.8/10** · Money 4 · Real use 4 · Finishable 8 · Success 4 · Edge 6 · Résumé 9
+>
+> The demo people will remember. Most cafés may enjoy it once and not pay twice. [Compare all 13](../SCORECARD.md)
+
 A café manager is deciding whether to add a second counter for lunch. Give them a scrubber that replays the same arrivals under two staffing plans. Each waiting order becomes a dot moving through the line.
 
 ## Build the first demo

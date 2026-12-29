@@ -2,6 +2,10 @@
 
 # Event Management Platform
 
+> **Rating 5.3/10** · Money 4 · Real use 6 · Finishable 7 · Success 5 · Edge 3 · Résumé 7
+>
+> Clubs would use it on the night. Free ticketing apps cap the price. [Compare all 13](../SCORECARD.md)
+
 A campus organizer needs to admit 100 guests quickly. Scan a fictional QR pass twice and show how the second scan is handled.
 
 ## Build the first demo

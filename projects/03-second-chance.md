@@ -2,6 +2,10 @@
 
 # Second Chance · Find tenders that come back
 
+> **Rating 4.8/10** · Money 3 · Real use 4 · Finishable 6 · Success 3 · Edge 6 · Résumé 7
+>
+> Unusual idea on public records. There may be too few reissued bids to sell. [Compare all 13](../SCORECARD.md)
+
 A regional supplier missed a paving bid. The agency received no offers and advertised the work again under a new number. Can the supplier find the second opportunity even when the title changes?
 
 ## Build the first demo

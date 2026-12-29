@@ -2,6 +2,10 @@
 
 # Campus Marketplace
 
+> **Rating 3.2/10** · Money 1 · Real use 3 · Finishable 6 · Success 2 · Edge 2 · Résumé 5
+>
+> Empty until both buyers and sellers arrive, and moderation never ends. [Compare all 13](../SCORECARD.md)
+
 Students moving out have desks to sell and little time. Run a one-campus furniture bulletin with ten fictional listings before building a full marketplace.
 
 ## First sale

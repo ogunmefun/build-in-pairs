@@ -2,6 +2,10 @@
 
 # Repair Atlas · Search the right manual offline
 
+> **Rating 6.2/10** · Money 5 · Real use 6 · Finishable 7 · Success 5 · Edge 6 · Résumé 8
+>
+> The best balance of useful, buildable and impressive, and the closest to a searchable document library. [Compare all 13](../SCORECARD.md)
+
 Two nearly identical devices display E7. One needs its calendar view restored, the other needs its labels restored. A confident answer from the wrong manual would waste time.
 
 ## Build the first demo

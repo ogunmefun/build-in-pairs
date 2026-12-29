@@ -2,6 +2,10 @@
 
 # Rental Property Management Portal
 
+> **Rating 3.3/10** · Money 2 · Real use 3 · Finishable 5 · Success 2 · Edge 1 · Résumé 7
+>
+> Solid access-control practice, but it means private tenant data and a free rival. [Compare all 13](../SCORECARD.md)
+
 A small landlord loses routine maintenance requests in chat. Demonstrate a fictional repair moving from reported to scheduled to completed with a visible history.
 
 ## Check this first

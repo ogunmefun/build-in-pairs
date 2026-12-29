@@ -2,6 +2,10 @@
 
 # BidShield · See what changed before submitting a bid
 
+> **Rating 5.3/10** · Money 5 · Real use 5 · Finishable 5 · Success 4 · Edge 5 · Résumé 8
+>
+> A painful problem, but messy PDFs are hard and one missed form is costly. [Compare all 13](../SCORECARD.md)
+
 A contractor has already assembled a bid when an amendment arrives. Can the team spot a moved deadline and a newly required signature without rereading unchanged pages?
 
 ## Build the first demo
