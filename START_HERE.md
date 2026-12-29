@@ -6,10 +6,10 @@ For a small client job, use [the first-client plan](FIRST_CLIENT.md) before comm
 
 ## First meeting · 45 minutes
 
-This works for four to eight people. Read [who does what](TEAM_ROLES.md) before you go.
+This is planned for seven people. Read [who does what](TEAM_ROLES.md) before you go.
 
 1. **10 minutes** · Each member names one potential user, a skill they want to practice and their weekly availability. Pick the idea with the best combination of buyer access and technical interest.
-2. **10 minutes** · Pick [a seat for each person](TEAM_ROLES.md#pick-your-seat), then give tracks A, B, C and D one owner each. Extra people test, sell or share a track. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
+2. **10 minutes** · Pick [a seat for each person](TEAM_ROLES.md#pick-your-seat), then give tracks A, B, C and D one owner each. The other three test, make content and keep things organized. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
 3. **15 minutes** · Create a separate code repository. Download that project's CSV board, open it in a spreadsheet and copy the first four rows, one per track, into [issues](.github/ISSUE_TEMPLATE/feature.md). The board lists owners and rotating reviewers. Split each package into smaller pull requests.
 4. **10 minutes** · Run through the fictional example by hand. Agree on the data passed between tracks, how missing information appears and one result that must never happen. Book the first demo.
 

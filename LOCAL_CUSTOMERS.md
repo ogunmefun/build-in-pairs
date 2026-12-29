@@ -58,7 +58,7 @@ These are targets to aim for, not predictions. If 15 good conversations produce 
 
 ## How outreach works
 
-Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. The [weekly rotation](TEAM_MONEY.md#how-the-work-is-divided) works for four to eight people.
+Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. The [weekly rotation](TEAM_MONEY.md#how-the-work-is-divided) is set up for seven people.
 
 | Job | What they do that week | Weekly goal |
 |---|---|---|

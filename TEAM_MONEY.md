@@ -1,6 +1,6 @@
 [All projects](README.md) · [First client plan](FIRST_CLIENT.md) · [Who does what](TEAM_ROLES.md) · [Team schedule](START_HERE.md)
 
-# Equal shares for any team size
+# Equal shares for seven people
 
 **The short version:** costs come out first, 10% stays in a team fund and the rest is split equally between everyone on the team. Equal pay only feels fair with equal effort, so agree on the hours and the exit rules before the first dollar arrives.
 
@@ -19,18 +19,11 @@ This is a starting point for a conversation, not legal or tax advice.
 | Costs | −$20 | −$40 |
 | Team fund, 10% | −$48 | −$36 |
 | Left to split | $432 | $324 |
+| **Each of seven people gets** | **$61.71** | **$46.28** |
 
-**What each person gets**
+**Seven people have to sell more than one job.** Two of those $500 jobs would put about $123 in each person's pocket. More skills can make that possible, but only if everyone helps bring in customers or finish work faster.
 
-| Team size | One $500 website | Ten $40 customers | Yes votes needed |
-|---|---|---|---|
-| **4** | $108 | $81 | 3 |
-| **5** | $86.40 | $64.80 | 3 |
-| **6** | $72 | $54 | 4 |
-| **7** | $61.71 | $46.28 | 4 |
-| **8** | $54 | $40.50 | 5 |
-
-**A bigger team has to sell more.** Eight people need two of those $500 jobs to earn what four people earn from one. More skills can make that possible, but only if the extra people bring in customers or finish work faster.
+**If the team changes size**, the same $432 is $86.40 each for five, $72 for six or $54 for eight. More than half the team is always four votes out of seven.
 
 **Count everyone who takes a share**, including whoever started the team. If someone does very little that month, use [the low-hours rule](#when-it-isnt-equal). Someone who joins later starts sharing in their first full month.
 
@@ -46,7 +39,7 @@ Everyone has a product job that fits [their skills](TEAM_ROLES.md) and takes a t
 
 > Finder → Talker → Demo → Follow-up → build weeks → Finder
 
-With four people there are no build weeks, so everyone always has a sales job. With seven, each person sells for four weeks and then builds for three. All four sales jobs are covered every week either way. If someone was hired for their people skills, let them lead the tracker and coach the others, but don't let them carry it alone.
+With seven people, each person sells for four weeks and then builds for three. All four sales jobs are covered every week. If someone was hired for their people skills, let them lead the tracker and coach the others, but don't let them carry it alone.
 
 [How outreach works](LOCAL_CUSTOMERS.md#how-outreach-works) explains the four sales jobs. Aim for 6 to 8 hours each a week, with about 2 of them on customers.
 
@@ -61,7 +54,7 @@ With four people there are no build weeks, so everyone always has a sales job. W
 | **The vote is a tie** | Wait a day and try again. If it's still tied, choose the cheaper option that's easier to undo. |
 | **Someone leaves** | They get their share of jobs finished before their last day. They hand over accounts and notes within a week. They may show their own work in a portfolio, without customer details. |
 | **A customer wants a refund** | Use the team fund first, then share the rest equally. |
-| **The project turns into a real company** | Start with equal slices, such as 25% each for four people or about 14% each for seven. Each person earns their slice a little each month over a year, so nobody leaves in week two still owning all of it. A lawyer should write this part. |
+| **The project turns into a real company** | Start with equal slices, such as about 14% each for seven people. Each person earns their slice a little each month over a year, so nobody leaves in week two still owning all of it. A lawyer should write this part. |
 
 ## The one-page agreement
 

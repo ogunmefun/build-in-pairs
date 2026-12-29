@@ -2,7 +2,7 @@
 
 **Before you begin** · [Connect Claude and Codex through GitHub](CONNECT.md) and try a first handoff with your team.
 
-**7 software projects for a team of four to eight in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
+**7 software projects for a team of seven in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
 
 [Compare all 7 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find local customers](LOCAL_CUSTOMERS.md) · [Find customers online](FIND_ONLINE.md) · [Who does what](TEAM_ROLES.md) · [Agree on money](TEAM_MONEY.md)
 
@@ -22,7 +22,7 @@
 
 Bring two ideas to the first meeting. Name a potential buyer for each, decide what you can demonstrate in two weeks and choose one project together. Read the [local sales plan](LOCAL_CUSTOMERS.md) for introductions, the [online guide](FIND_ONLINE.md) for finding businesses from a laptop and the [launch playbook](LAUNCH.md) for outreach.
 
-Every project here scores at least **8.0 out of 10** with us. We cut the rest, because eight people deserve better than a list with filler in it.
+Every project here scores at least **8.0 out of 10** with us. We cut the rest, because seven people deserve better than a list with filler in it.
 
 | Project | What it does | Who pays | Offer to test | Rating |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Every project here scores at least **8.0 out of 10** with us. We cut the rest, b
 
 We don't need a completely original idea. Most of these already work somewhere else, and we [credit where they came from](SOURCES.md#where-the-borrowed-ideas-came-from). No copied code, wording or branding.
 
-**They feed each other.** Front Door Check and Paper Ramp find problems, the [first-client plan](FIRST_CLIENT.md) covers small website fixes, and The Local Five gives Town Passport an audience. Pick one to start. Even eight people can't launch seven things at once.
+**They feed each other.** Front Door Check and Paper Ramp find problems, the [first-client plan](FIRST_CLIENT.md) covers small website fixes, and The Local Five gives Town Passport an audience. Pick one to start. Even seven people can't launch seven things at once.
 
 If someone can introduce you to a paying customer for one of these today, start there. One real introduction beats any ranking.
 
@@ -58,7 +58,7 @@ Before choosing, check [the free and established tools you would be up against](
 
 ## What your team can accomplish
 
-Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 288–384 team hours for four people and 504–672 for seven, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
+Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 504–672 team hours for all seven of us, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
 
 ## What to ship
 

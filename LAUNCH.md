@@ -57,7 +57,7 @@ Run two channels separately so you can explain what worked. One person leads int
 
 Track cash collected minus refunds, fees and direct expenses. Divide that amount by **all** team hours spent selling, preparing, delivering and supporting the work. Track initial product development separately and include it when calculating total project returns.
 
-Example: a $150 setup with $10 direct costs and five combined hours leaves $28 per staff hour before tax and development time. Four people spending five hours each would bring that down to $7. Assign only the people needed for each delivery.
+Example: a $150 setup with $10 direct costs and five combined hours leaves $28 per staff hour before tax and development time. Seven people spending five hours each would bring that down to $4. Assign only the people needed for each delivery.
 
 Each team should set a minimum acceptable hourly return. If customers pay but delivery is too costly, narrow the package or raise the price before scaling. If demos convert poorly, change one variable and repeat. If nobody pays after two well-targeted rounds, document the outcome and reconsider the project.
 

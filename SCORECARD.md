@@ -41,7 +41,7 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 
 ## What we cut, and why
 
-We rated every project again for a team of up to eight tech students. More people mainly helps you finish, so that's the only score we were willing to raise for team size.
+We rated every project again for a team of seven, mostly tech students. More people mainly helps you finish, so that's the only score we were willing to raise for team size.
 
 - **Town Passport** went from 7.8 to 8.0. Its weak spot was needing hands on event day, and now you have them.
 - **Ten projects came out**: Automation Studio, Show Me Again, Repair Atlas, Easy Site Check, Story Keeper, MarginWatch, QueueLab, Big Print Calendar, Scam Pause and Sports League. Even a perfect 10 for Finishable would have left the best of them at 7.2.
@@ -56,7 +56,7 @@ The old briefs are still in the [project history](https://github.com/ogunmefun/s
 |---|---|
 | Money | Could the team earn a worthwhile amount for the hours it takes? |
 | Real use | Would someone outside the team use it more than once? |
-| Finishable | Can a team of up to eight tech students ship it in 12 weeks? |
+| Finishable | Can a team of seven ship it in 12 weeks? |
 | Success | Will it be finished **and** win a paying or repeat user? It never scores above Real use or Finishable. |
 | Edge | Is it hard to replace with a free or established tool? |
 | Résumé | Will it impress an interviewer and give everyone something to explain? |

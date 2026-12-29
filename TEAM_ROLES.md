@@ -1,10 +1,10 @@
 [All projects](README.md) · [First team meeting](START_HERE.md) · [Split the money](TEAM_MONEY.md) · [Find customers](LOCAL_CUSTOMERS.md)
 
-# Who does what, for four to eight people
+# Who does what, with seven people
 
-**The short version:** every project has four tracks, A to D. Give each track one owner whose skills fit, then use everyone else to test, sell and keep things moving. One name goes on every job, because “we'll all do it” means nobody will.
+**The short version:** every project has four tracks, A to D. Four people own one track each. The other three test, make content and keep us organized. One name goes on every job, because “we'll all do it” means nobody will.
 
-The name Studio Four still fits. It's four tracks, however many people show up.
+The name Studio Four still fits. It's four tracks, and seven people to carry them.
 
 ## Pick your seat
 
@@ -18,20 +18,15 @@ Nobody has to be an expert. Choose what you're good at now, plus one thing you'd
 | **Customers** | Talking to people | The tracker, the conversations and the offers | Five introductions requested |
 | **Testing** | Finding what's broken before anyone else does | Checks on every track and the final yes before release | Ten ways to break the demo |
 | **Content** | Writing, photos, video or social media | The demo clip, public page and local posts | A 30-second demo clip |
-| **Data and AI** | Automations, numbers or AI tools | Reports, repeated chores and checks on AI answers | One boring job done automatically |
 | **Organizer** | Lists, dates and keeping promises | The task board, meeting notes and the money log | Everyone's hours and tasks in one place |
 
-## Fill the seats for your team size
+**At least two of us should enjoy talking to customers.** A room full of builders can make something wonderful that nobody has heard of. If everyone is technical, the Customers and Organizer seats matter even more.
 
-| People | Seats |
-|---|---|
-| **4** | Front end · Back end · Design and testing · Customers and organizing |
-| **5** | Front end · Back end · Design · Customers · Testing and organizing |
-| **6** | The five above, plus Content |
-| **7** | Front end · Back end · Design · Customers · Testing · Content · Organizer |
-| **8** | The seven above, plus Data and AI |
+Automations and AI tools don't get their own seat. Back end builds them and Testing checks what they say.
 
-Got two front-end people and no designer? Fine. Put them both on it and let one learn design. Move the seats to fit the people you have, but always fill **back end** and **customers**. A team with no builder has nothing to sell, and a team with no seller has a hobby.
+Got two front-end people and no designer? Fine. Put them both on it and let one learn design. Never leave **Back end** or **Customers** empty.
+
+**If the team changes size** · With five or six, combine Testing with Content or Organizer. With eight, add a second customer person. We wouldn't go past eight.
 
 ## Match skills to the four tracks
 
@@ -49,16 +44,16 @@ The letters match each project's task board. Two people can share a track, but o
 
 If one person owns two tracks, start with the earlier letter and ask for help on the other.
 
-## Six or more people: work as two crews
+## Work as two crews
 
-Seven people in every conversation is a meeting, not a team. From six people up, split like this:
+Seven people in every conversation is a meeting, not a team. Split like this:
 
-- **Build crew** · Front end, back end, design and testing. They keep one demo working.
-- **Customer crew** · Customers, content, organizer, and data and AI. They bring back real problems and real offers.
+- **Build crew, four people** · Front end, back end, design and testing. They keep one demo working.
+- **Customer crew, three people** · Customers, content and organizer. They bring back real problems and real offers.
 
-Meet together once a week for 30 minutes. Each crew shows one thing and asks for one thing. **Stay on one project until a customer pays.** Two half-built products don't add up to one finished one.
+The weekly sales jobs still [rotate through everyone](TEAM_MONEY.md#how-the-work-is-divided), so builders hear from customers too. The customer crew coaches.
 
-Once you have three paying customers, the crews can each take their own project. All the money still goes into one pot unless everyone agrees in writing to change that.
+Meet together once a week for 30 minutes. Each crew shows one thing and asks for one thing. **Stay on one project until a customer pays.** After that, two at once is the most we'd try. All the money still goes into one pot unless everyone agrees in writing to change that.
 
 ## When the team has just met
 
@@ -70,4 +65,4 @@ You don't know yet who answers messages or who disappears. Find out cheaply.
 4. **Try it for 30 days.** Then each person says whether they're staying. Leaving at that point is normal and nobody owes an explanation.
 5. **Agree on one group chat and one task board.** If it isn't on the board, it isn't happening.
 
-These team sizes and seats are our suggestion. Nobody has tested them on this team yet, so change them at the 30-day review.
+This team size and these seats are our suggestion. Nobody has tested them on this team yet, so change them at the 30-day review.
