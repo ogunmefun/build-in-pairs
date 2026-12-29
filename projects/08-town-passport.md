@@ -45,7 +45,7 @@ All prices are USD experiments, before costs and team time. No sales are assumed
 - Prize draws have local rules. The organizer checks them and owns the draw.
 - Always have paper cards and a way to pause the event.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Shop code → checked stamp → completed passport → prize entry → shop report. Record a random player ID, not a person's movements.
 

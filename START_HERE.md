@@ -1,4 +1,4 @@
-# Four people, twelve weeks, one product
+# One team, twelve weeks, one product
 
 [Choose a project](README.md) · [Launch plan](LAUNCH.md) · [Working agreement](CONTRIBUTING.md)
 
@@ -6,9 +6,11 @@ For a small client job, use [the first-client plan](FIRST_CLIENT.md) before comm
 
 ## First meeting · 45 minutes
 
+This works for four to eight people. Read [who does what](TEAM_ROLES.md) before you go.
+
 1. **10 minutes** · Each member names one potential user, a skill they want to practice and their weekly availability. Pick the idea with the best combination of buyer access and technical interest.
-2. **10 minutes** · Assign A, B, C and D using the project's four tracks. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
-3. **15 minutes** · Create a separate code repository. Download that project's CSV board, open it in a spreadsheet and copy the first four rows of work into [issues](.github/ISSUE_TEMPLATE/feature.md). The board lists owners and rotating reviewers. Split each package into smaller pull requests.
+2. **10 minutes** · Pick [a seat for each person](TEAM_ROLES.md#pick-your-seat), then give tracks A, B, C and D one owner each. Extra people test, sell or share a track. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
+3. **15 minutes** · Create a separate code repository. Download that project's CSV board, open it in a spreadsheet and copy the first four rows, one per track, into [issues](.github/ISSUE_TEMPLATE/feature.md). The board lists owners and rotating reviewers. Split each package into smaller pull requests.
 4. **10 minutes** · Run through the fictional example by hand. Agree on the data passed between tracks, how missing information appears and one result that must never happen. Book the first demo.
 
 ## Weekly rhythm
@@ -17,7 +19,7 @@ Each person budgets 4–5 hours building, 1 hour reviewing and testing, and 1–
 
 | Week | Team deliverable | Evidence to collect |
 |---|---|---|
-| 1 | Shared contract and four independent prototypes | Twelve possible contacts and an example each owner can reproduce |
+| 1 | Shared contract and one prototype per track | Twelve possible contacts and an example each owner can reproduce |
 | 2 | One path across all four components | A recorded demo, five interview attempts with outcomes and a go or stop decision |
 | 3 | Additional inputs and explicit error states | A fresh case written by another member for each track |
 | 4 | Integrated workflow with visible evidence | One unaided user session and the biggest source of confusion |
@@ -28,7 +30,7 @@ Each person budgets 4–5 hours building, 1 hour reviewing and testing, and 1–
 | 9 | First supervised pilot or documented rejection | Actual delivery hours, defects and buyer objections |
 | 10 | Corrections and repeatable onboarding | A second person reproduces the setup independently |
 | 11 | Tagged release and public demonstration | Reproducible results, public example and support instructions |
-| 12 | Repeat sale attempt and retrospective | Net receipts, hours, four portfolio entries and a continue, change or stop decision |
+| 12 | Repeat sale attempt and retrospective | Net receipts, hours, a portfolio entry for each person and a continue, change or stop decision |
 
 Do not charge for work that fails the project's quality checks. If you finish early, compare against the customer's current process on unfamiliar examples and improve the weakest measured result.
 
@@ -38,7 +40,7 @@ A imports files, B calculates unit costs, C shows the evidence and D builds the 
 
 Use [the earlier invoice](samples/marginwatch/before.csv) and [the later invoice](samples/marginwatch/after.csv). Both use USD. A row gives the **total volume or mass in one case**, plus the price of that case. Treat the item ID as stable only within a supplier.
 
-The first contract all four members should agree on is this comparison record. Decimal strings avoid premature rounding.
+The first contract all track owners should agree on is this comparison record. Decimal strings avoid premature rounding.
 
 ```json
 {

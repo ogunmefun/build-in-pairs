@@ -18,7 +18,7 @@ Start with USD and four units. Leave OCR and accounting integrations out. A mism
 
 Meet all six [fixture expectations](../samples/README.md#marginwatch). Shuffle both files and confirm the same comparisons with updated line numbers. Add a duplicate and make sure it cannot silently replace a price. Time a volunteer comparing ten fictional items manually and with the app. Report errors alongside time.
 
-## Four-person build plan
+## Four-track build plan
 
 CSV import, used locally → validated case quantities → supplier-scoped comparison → printable spending report. Preserve file and line references throughout.
 

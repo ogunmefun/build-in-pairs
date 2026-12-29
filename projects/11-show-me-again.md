@@ -36,7 +36,7 @@ Version 5 prints three pages. Version 6 must not print because step 3 is missing
 
 Read [working with older customers](../LAUNCH.md#working-with-older-customers) before the first conversation. All prices are USD experiments, before costs and team time. No sales are assumed.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Recorded steps → version check → large-type pages → observed test. Every page shows its app version and the date it was checked.
 

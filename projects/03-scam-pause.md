@@ -38,7 +38,7 @@ Match the five expected results. M5 mentions a sign-in code without asking for o
 
 Read [working with older customers](../LAUNCH.md#working-with-older-customers) before the first conversation. All prices are USD experiments, before costs and team time. No sales are assumed.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Pasted text → matched warning signs → plain explanation → next step. Nothing is stored or sent.
 

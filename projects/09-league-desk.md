@@ -30,7 +30,7 @@ Match the expected moves and standings. Then remove the 13:00 slot and confirm o
 
 Prices are USD hypotheses. Start conversations in week one. Keep the first paid engagement within the agreed scope. The longer build below is shared product development that needs repeat demand.
 
-## Four-person roadmap
+## Four-track roadmap
 
 ### Weeks 1–2 · Demo
 

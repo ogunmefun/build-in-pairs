@@ -30,7 +30,7 @@ Match the three cards and all five request results. Then break the booking link 
 
 Prices are USD hypotheses. Start conversations in week one. Keep the first paid engagement within the agreed scope. The longer build below is shared product development that needs repeat demand.
 
-## Four-person roadmap
+## Four-track roadmap
 
 ### Weeks 1–2 · Demo
 

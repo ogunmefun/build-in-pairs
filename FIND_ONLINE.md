@@ -84,7 +84,7 @@ Give one point for each yes. **Message the fours and fives first.** Drop anythin
 
 Keep it under 80 words, with one true detail and one easy question. Send it yourself, one at a time. For email, put your team's postal address under your name. A registered PO box counts.
 
-**First message** · “Hi [name], I'm [your name], part of a four-person software team in [town]. I was on your site and noticed [one true thing, such as the Book Now button opens an error page on my phone]. You may know already. We offer a paid check for that kind of problem. Would a two-minute example help? If not, just tell me and I won't write again.”
+**First message** · “Hi [name], I'm [your name], part of a small software team in [town]. I was on your site and noticed [one true thing, such as the Book Now button opens an error page on my phone]. You may know already. We offer a paid check for that kind of problem. Would a two-minute example help? If not, just tell me and I won't write again.”
 
 **One follow-up, a week later** · “Hi [name], checking once in case this got buried. The [button] was still opening an error page today. Happy to send the example, or leave you alone. Either is fine.”
 
@@ -137,13 +137,13 @@ OpenAI [opened its ad tool to US businesses](https://www.emarketer.com/content/o
 
 ## A two-week online sprint
 
-Use the [four weekly jobs](LOCAL_CUSTOMERS.md#how-outreach-works-with-four-people) you already have. Pick one project, one trade and one town.
+Use the [four weekly jobs](LOCAL_CUSTOMERS.md#how-outreach-works) you already have. Pick one project, one trade and one town.
 
 | Days | Do this | Finish with |
 |---|---|---|
 | 1–2 | Search two places from the list. Score each business and remove duplicates. | 30 names scoring 3 or more |
 | 3–5 | Each person makes one specific ask to people they know. Look for an introduction before writing to a stranger. | 5 requested introductions |
-| 6–9 | Send 30 personal messages, about two per person each day. Answer helpful questions in one local group. | 30 sent and every reply answered within a day |
+| 6–9 | Send 30 personal messages, shared between you. Answer helpful questions in one local group. | 30 sent and every reply answered within a day |
 | 10–12 | Hold short calls. Ask about the problem first, then show the demo. | Notes in their own words |
 | 13–14 | Follow up once. Count replies, calls and offers for each place you searched. | Keep one place and drop one |
 

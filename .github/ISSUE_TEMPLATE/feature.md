@@ -1,6 +1,6 @@
 ---
 name: Project task
-about: One testable piece of a four-person project
+about: One testable piece of a team project
 title: "[Project] "
 ---
 

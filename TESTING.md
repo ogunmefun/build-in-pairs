@@ -38,7 +38,7 @@ Four samples need a person or your own code to judge: Repair Atlas, Scam Pause, 
 - **Three projects** had no competing tool listed. Automation Studio, QueueLab and Repair Atlas now do.
 - **Story Keeper** left out that its main competitor can already record stories by phone.
 - **Small leftovers** from the earlier two-person edition were corrected, and older briefs now use the same top links as the new ones.
-- **Three gaps in the plan** were filled: [what has worked for others](WHAT_WORKS.md), [a weekly outreach routine](LOCAL_CUSTOMERS.md#how-outreach-works-with-four-people) and [equal shares for four people](TEAM_MONEY.md).
+- **Three gaps in the plan** were filled: [what has worked for others](WHAT_WORKS.md), [a weekly outreach routine](LOCAL_CUSTOMERS.md#how-outreach-works) and [equal shares](TEAM_MONEY.md).
 - **Automation Studio's** claim about fast money was toned down after we found a founder who struggled to sell plain websites.
 - **The Bowie Senior Center** entry now has a phone number.
 

@@ -36,7 +36,7 @@ Use three to start: **Google Maps to find people, a shared spreadsheet to rememb
 | **LinkedIn** | Find the right person at a chamber, clinic, community or larger office. | Free account is enough. Send short personal notes, not a pitch to 200 strangers. |
 | **Instagram** | Show 30-second before-and-after clips and tag a business only with its OK. | Free. Good for proof, slow for finding buyers. |
 | **Alignable** | Meet other small-business owners who might refer you. | [Free guest level](https://www.alignable.com/pricing). Paid plans start at $29 a month, so skip those for now. |
-| **HubSpot** | Replace the spreadsheet once it gets messy. | Free for [2 users and 1,000 contacts](https://www.hubspot.com/pricing/crm). There are four of you, so the spreadsheet wins at first. |
+| **HubSpot** | Replace the spreadsheet once it gets messy. | Free for [2 users and 1,000 contacts](https://www.hubspot.com/pricing/crm). Your team is bigger than two, so the spreadsheet wins at first. |
 | **beehiiv** | Send The Local Five or a monthly customer update. | Free for [up to 2,500 subscribers](https://www.beehiiv.com/blog/beehiiv-pricing-2026). Add only people who signed up. |
 
 **A Google Business Profile may not be for you yet.** Google requires [in-person contact with customers](https://support.google.com/business/answer/13763036) and excludes online-only businesses. If you qualify, set one up honestly. Never invent an address. Do help your customers fix theirs, because that's often the easiest win.
@@ -52,13 +52,13 @@ Use three to start: **Google Maps to find people, a shared spreadsheet to rememb
 
 These are targets to aim for, not predictions. If 15 good conversations produce no interest, change the customer or the offer before you contact 100 more people.
 
-**What to say in person:** “Hi, we're a four-person software team here in [Bowie/Towson]. We're asking owners one question: when did you last lose a customer because something online didn't work? We're not selling anything today.” Then keep that promise.
+**What to say in person:** “Hi, we're a small software team here in [Bowie/Towson]. We're asking owners one question: when did you last lose a customer because something online didn't work? We're not selling anything today.” Then keep that promise.
 
 **What to send:** “Hi [name], [person] suggested I write to you. I noticed [one specific, true thing]. We made a two-minute demo that might help. Would Tuesday or Thursday morning suit you? If not, no problem, and I won't keep emailing.”
 
-## How outreach works with four people
+## How outreach works
 
-Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. The [rotation table](TEAM_MONEY.md#how-the-work-is-divided) shows whose turn it is.
+Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. The [weekly rotation](TEAM_MONEY.md#how-the-work-is-divided) works for four to eight people.
 
 | Job | What they do that week | Weekly goal |
 |---|---|---|

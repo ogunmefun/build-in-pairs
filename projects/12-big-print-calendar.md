@@ -36,7 +36,7 @@ Find all three problems in the sample and refuse to publish until they are settl
 
 Read [working with older customers](../LAUNCH.md#working-with-older-customers) before the first conversation. All prices are USD experiments, before costs and team time. No sales are assumed.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Coordinator's spreadsheet → conflict check → approved schedule → print, web and message versions. All three come from the same approved copy.
 
