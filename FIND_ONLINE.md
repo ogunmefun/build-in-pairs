@@ -10,6 +10,8 @@
 
 [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) covers the two towns, which apps to use and how to keep the customers you win.
 
+**Want more outreach tests?** [Eight additional low-cost approaches](OUTREACH_EXPERIMENTS.md) cover overflow partners, new-business checklists, trade-specific demos, organizer sessions and a 10-business experiment. These are hypotheses, not proven sales channels.
+
 ## Why personal beats mass email
 
 - One outreach company counted [about 7.5 million cold emails](https://belkins.io/blog/cold-email-response-rates.md) sent in 2025. The reply rate was **0.45%**, or fewer than 5 replies for every 1,000 emails. And they do this for a living.
