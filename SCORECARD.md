@@ -24,6 +24,7 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 - 🔁 **Best for monthly income** · [Board Ready](projects/04-board-ready.md) or [Front Door Check](projects/14-front-door-check.md)
 - 🌳 **Best for the whole town** · [The Local Five](projects/10-local-five.md) to build an audience, then [Town Passport](projects/08-town-passport.md) to bring it downtown
 - 💵 **Need money first** · Do one [$500 client job](FIRST_CLIENT.md) alongside your product
+- 🧩 **Best as one business** · [The ultimate version](ULTIMATE_VERSION.md), which joins Front Door Check, a website fix and Ballpark. It isn't rated, because nobody has tested the combination
 
 **A strong combination** · Front Door Check finds what's broken and Paper Ramp finds who's shut out. The same office manager can say yes to both.
 
