@@ -24,9 +24,9 @@ Match all seven expected results and one prize entry. Then have 20 friends try t
 
 ## Getting the first customers
 
-**Who to approach** · Downtown associations, chambers of commerce, business improvement districts and holiday-market organizers. A bookshop or café owner who knows everyone also works.
+**Who to approach** · Downtown associations, chambers of commerce, business improvement districts and holiday-market organizers. **Find them online** through event pages, chamber directories and the social pages of shopping streets. The event happens in town, but every step of selling it can happen on a screen.
 
-**Public launch** · Run a free three-shop trial on a quiet afternoon and publish the counts with the shops' permission. A real photo of a busy shop beats any slide.
+**Public launch** · Post a 30-second clip of the sample passport filling up. Then run a free three-shop trial on a quiet afternoon and publish the counts with the shops' permission. A real photo of a busy shop beats any slide.
 
 **First message** · “Which weekend do the shops wish were busier? We can run a phone and paper passport across your street and send every shop its own numbers the next morning. Could we try it with three shops first?”
 

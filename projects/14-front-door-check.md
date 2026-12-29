@@ -24,9 +24,9 @@ Match all four practice shops. Then replay the check history: one failed run sen
 
 ## Getting the first customers
 
-**Who to approach** · Businesses where one missed inquiry costs real money: roofers, dentists, wedding photographers, movers and music teachers. Start with an owner somebody on the team already knows.
+**Who to approach** · Businesses where one missed inquiry costs real money: roofers, dentists, wedding photographers, movers and music teachers. **Find them online** with Google Maps and the [ad libraries](../FIND_ONLINE.md#ten-ways-to-find-people), since a business paying for clicks has the most to lose. Message owners somebody on the team knows first.
 
-**Public launch** · Record the two practice shops side by side. Both say thanks, and only one tells the truth. Offer local owners a free two-minute look at what anyone can see: opening hours, a phone number that works when tapped and links that open.
+**Public launch** · Record the two practice shops side by side. Both say thanks, and only one tells the truth. Post the clip on LinkedIn, Instagram and local business groups that allow it. Offer local owners a free two-minute look at what anyone can see: opening hours, a phone number that works when tapped and links that open.
 
 **First message** · “When did you last send yourself a message through your own website? With your OK, we'll send one labeled test and tell you whether it arrived. It takes two minutes.”
 

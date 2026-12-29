@@ -24,7 +24,7 @@ Reproduce the four sample ranges and refuse to price J5. Report that three of th
 
 ## Getting the first customers
 
-**Who to approach** · Owners of one- to five-person trades who answer the same “how much?” message every day. Start with someone who cleaned, painted or mowed for a family you know.
+**Who to approach** · Owners of one- to five-person trades who answer the same “how much?” message every day. **Find them online** through the [state contractor search](../FIND_ONLINE.md#ten-ways-to-find-people), Google Maps and Nextdoor. Message anyone who has worked for a family you know first.
 
 **Public launch** · Publish the fictional driveway calculator. Post it in a local business group with one question: “Would your customers use this at 10 p.m.?”
 

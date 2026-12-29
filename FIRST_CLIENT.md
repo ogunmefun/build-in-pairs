@@ -8,10 +8,10 @@ Start with one type of business you can reach this week. A photographer with an 
 
 | Day | Action | Output |
 |---|---|---|
-| 1 | Each member identifies two or three reachable businesses in one niche. Remove duplicates and choose ten. | Private contact list and one specific question per business |
-| 2 | Ask about the last booking that required several messages. Identify who approves spending. | Notes on actual friction and current tools |
+| 1 | Each member finds two or three businesses in one niche [online](FIND_ONLINE.md). Remove duplicates and choose ten. | Private contact list and one specific question per business |
+| 2 | Message them. Ask about the last booking that required several messages. Identify who approves spending. | Notes on actual friction and current tools |
 | 3 | Build a fictional mobile page with three packages and a working sample booking link. | A 45-second walkthrough |
-| 4 | Ask permission to show the demo and observe the owner trying it. | One concrete objection or improvement per demo |
+| 4 | Ask to show the demo on a video call, then send the link and watch the owner try it. | One concrete objection or improvement per demo |
 | 5 | Give interested buyers the written offer below. | A clear yes, no or follow-up date |
 | 6 | Confirm the scope, payment terms and access needed with an interested owner. | Written agreement before custom work |
 | 7 | Review replies, hours and commitments. | Deliver a paid scope or revise the pitch |

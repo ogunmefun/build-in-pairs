@@ -33,9 +33,9 @@ Match the expected answers and don't flag the address line, which is fine. Then 
 
 ## Getting the first customers
 
-**Who to approach** · Small clinics, dentists, hearing and eye care offices, home-care agencies, libraries and small public agencies. Ask for the office manager or whoever updates the website.
+**Who to approach** · Small clinics, dentists, hearing and eye care offices, home-care agencies, libraries and small public agencies. **Find them online** with Google Maps and a search for “new patient form.” Look up the office manager on LinkedIn, or write to the address on the site.
 
-**Public launch** · Show the clinic page before and after in 45 seconds. Lead with the person who couldn't read the hours, not with the law.
+**Public launch** · Show the clinic page before and after in 45 seconds. Post it on LinkedIn, where office managers may see it. Lead with the person who couldn't read the hours, not with the law.
 
 **First message** · “When someone can't read your new-patient form online, what do they do now? We check five pages and three documents, fix the small things with you and give you a clear list of the rest. Could I show you a two-minute example?”
 

@@ -6,7 +6,7 @@ Use the buyer, pitch, delivery limit and stop rule in your chosen brief. The fir
 
 ## Weeks 1–2 · Get evidence before adding scope
 
-Each member finds three potential users through introductions, local businesses or communities that welcome project requests. Deduplicate the list privately. Ask about the last time the problem occurred, how long it took and who can approve an expense. Show the fictional example only after listening. Aim for five conversations. Document why the other people declined if they tell you.
+Each member finds three potential users [online](FIND_ONLINE.md#one-online-plan-for-each-project), through introductions, searches or groups that welcome project requests. Deduplicate the list privately. Ask about the last time the problem occurred, how long it took and who can approve an expense. Show the fictional example only after listening. Aim for five conversations. Document why the other people declined if they tell you.
 
 Ask one person to try the workflow without help. If nobody experiences the problem regularly, pause and change the customer segment. Do not turn a weak sales response into a longer feature list.
 
@@ -39,8 +39,8 @@ This matters most for Paper Ramp, where older volunteers may test with you. It i
 
 Run two channels separately so you can explain what worked. One person leads introductions, one runs demos, one interviews users and one measures outcomes. Rotate weekly. Keep the audience and price fixed during each comparison.
 
-1. **Direct** · Ask for a warm introduction or send a relevant, individual invitation using the brief. Offer two possible demo times. Follow up once after a week and stop on refusal.
-2. **Public** · Share the project-specific demonstration in one relevant community that allows it. State that you built it, include a useful example and invite feedback. Ask a trade group, instructor or technical organizer to host a short walkthrough.
+1. **Direct** · Ask for a warm introduction by message or send a relevant, individual invitation using the brief. Offer two possible times for a video call. Follow up once after a week and stop on refusal.
+2. **Public** · Share the project-specific demonstration in one relevant community that allows it. State that you built it, include a useful example and invite feedback. Ask a trade group, instructor or technical organizer to host a short online walkthrough.
 3. **Measure** · Ask how people found you. Count outreach, replies, completed demos, written offers, payments, repeat purchases and refunds. Track each channel separately. Leave unknown counts blank. Public views and stars are secondary.
 
 ## Weeks 9–12 · Close, deliver and decide

@@ -30,9 +30,9 @@ Match all ten expected results. Then add 30 fictional documents and ask 20 quest
 
 ## Getting the first customers
 
-**Who to approach** · Board members of small communities that manage themselves, then small management companies. Ask your families and neighbors first. Somebody's aunt is always on the board.
+**Who to approach** · Board members of small communities that manage themselves, then small management companies. **Find them online** through community websites, LinkedIn and a post asking who you know. Somebody's aunt is always on the board. Ask the county whether its list of registered communities is public.
 
-**Public launch** · Show a made-up community going from a messy folder to a clear list in 60 seconds. Offer a free 20-minute talk at a board meeting.
+**Public launch** · Show a made-up community going from a messy folder to a clear list in 60 seconds. Offer boards a free 20-minute video call.
 
 **First message** · “If an owner asked for every vendor contract today, how long would it take to find them? We set up a private, searchable place and reminders for what's due. Could I show your board a two-minute example?”
 

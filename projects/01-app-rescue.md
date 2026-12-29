@@ -24,9 +24,9 @@ Find all four planted problems and report none in the fixed version. Write an au
 
 ## Getting the first customers
 
-**Who to approach** · Local founders, clubs, nonprofits and small businesses that built their own booking page, customer portal or internal tool with AI. Try the StarTUp at the Armory in Towson, campus startup groups and web designers who don't want to touch it.
+**Who to approach** · Local founders, clubs, nonprofits and small businesses that built their own booking page, customer portal or internal tool with AI. **Find them online** in founder groups, on LinkedIn and among people posting “I built this with AI.” Message web designers too, because some won't want to touch these apps.
 
-**Public launch** · Post the 20-second practice app clip with the question “Can your customers see each other's bookings?” Never show a real app.
+**Public launch** · Post the 20-second practice app clip with the question “Can your customers see each other's bookings?” Share it on LinkedIn and in founder groups that allow it. Never show a real app.
 
 **First message** · “Did you build this with an AI tool? With your written OK, we'll test a copy using two made-up accounts and tell you whether one customer can see another's information. Would that help before you add more users?”
 
