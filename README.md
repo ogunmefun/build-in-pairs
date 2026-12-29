@@ -2,9 +2,9 @@
 
 **Before you begin** · [Connect Claude and Codex through GitHub](CONNECT.md) and try a first handoff with your team.
 
-**14 software projects for a team of four to eight in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
+**7 software projects for a team of seven in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
 
-[Compare all 14 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find local customers](LOCAL_CUSTOMERS.md) · [Find customers online](FIND_ONLINE.md) · [Who does what](TEAM_ROLES.md) · [Agree on money](TEAM_MONEY.md)
+[Compare all 7 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find customers online](FIND_ONLINE.md) · [Bowie and Towson](LOCAL_CUSTOMERS.md) · [Who does what](TEAM_ROLES.md) · [Agree on money](TEAM_MONEY.md)
 
 ## Start with a customer problem
 
@@ -20,45 +20,25 @@
 
 ## Choose a project
 
-Bring two ideas to the first meeting. Name a potential buyer for each, decide what you can demonstrate in two weeks and choose one project together. Read the [local sales plan](LOCAL_CUSTOMERS.md) for introductions, the [online guide](FIND_ONLINE.md) for finding businesses from a laptop and the [launch playbook](LAUNCH.md) for outreach.
+Bring two ideas to the first meeting. Name a potential buyer for each, decide what you can demonstrate in two weeks and choose one project together. We find customers online first, so start with [the online plan for each project](FIND_ONLINE.md#one-online-plan-for-each-project). Then read the [Bowie and Towson guide](LOCAL_CUSTOMERS.md) and the [launch playbook](LAUNCH.md).
 
-### Local business and community projects
+Every project here scores at least **8.0 out of 10** with us. We cut the rest, because seven people deserve better than a list with filler in it.
 
-We don't need a completely original idea. These three already work somewhere else. We borrowed the idea, changed it for small local groups and credited where it came from. No copied code, wording or branding.
-
-| Project | Already working elsewhere | Our spin | Offer to test | Rating |
+| Project | What it does | Who pays | Offer to test | Rating |
 |---|---|---|---|---|
-| [Ballpark](projects/02-ballpark.md) | Instant roof quotes, listed at $350 a month | Price ranges for trades too small for that, tested on their own past jobs | $250 setup | **8.0** |
-| [The Local Five](projects/10-local-five.md) | A small-city newsletter that reportedly made about $200,000 in 2023 | Five useful things a week, with a source link on each | $120 for four sponsor spots | **8.0** |
-| [Town Passport](projects/08-town-passport.md) | One town logged 4,424 shop check-ins in a day | A flat price, paper cards too, and people there to help on the day | $350 per event | **7.8** |
+| [Paper Ramp](projects/03-paper-ramp.md) | Fixes websites and forms that people can't read or use | Clinics and small public agencies | $400 for five pages and three documents | **8.2** |
+| [Front Door Check](projects/14-front-door-check.md) | Tells a business when its contact form quietly breaks | Local businesses | $120, then $40 a month | **8.0** |
+| [Ballpark](projects/02-ballpark.md) | Shows an instant price range, tested on the owner's past jobs | Painters, cleaners and lawn crews | $250 setup | **8.0** |
+| [App Rescue](projects/01-app-rescue.md) | Finds and fixes the leaks in apps people built with AI | Founders, nonprofits and small businesses | $250 for one check | **8.0** |
+| [Board Ready](projects/04-board-ready.md) | Puts a community's documents in one private, searchable place | Homeowner and condo boards on the Bowie side | $300, then $40 a month | **8.0** |
+| [Town Passport](projects/08-town-passport.md) | Turns a slow Saturday into a shop crawl with stamps | Downtown groups and chambers | $350 per event | **8.0** |
+| [The Local Five](projects/10-local-five.md) | Emails five useful local things every Thursday | Local sponsors | $120 for four spots | **8.0** |
 
-**They feed each other.** The Local Five builds an audience, Town Passport gives it something to do, and Ballpark and Front Door Check help the shops you meet along the way. Pick one to start. Even eight people can't launch four things at once.
+We don't need a completely original idea. Most of these already work somewhere else, and we [credit where they came from](SOURCES.md#where-the-borrowed-ideas-came-from). No copied code, wording or branding.
 
-## Five ideas that make life easier for older adults
+**They feed each other.** Front Door Check and Paper Ramp find problems, the [first-client plan](FIRST_CLIENT.md) covers small website fixes, and The Local Five gives Town Passport an audience. Pick one to start. Even seven people can't launch seven things at once.
 
-Older adults and the people who serve them are customers worth building for. In [AARP's survey](https://www.aarp.org/pri/topics/technology/internet-media-devices/2026-technology-trends-older-adults/), three in five adults aged 50 and over said technology isn't designed with their age in mind. That's an opening for a team willing to listen.
-
-| Project | What it does | Who pays | Offer to test |
-|---|---|---|---|
-| [Show Me Again](projects/11-show-me-again.md) | Big-print guides for the exact app someone uses | Retirement communities, libraries, clinics | $150 for three guides |
-| [Easy Site Check](projects/13-easy-site-check.md) | Shows a business where its website loses older customers | Clinics, pharmacies, home-care agencies | $150 for five pages |
-| [Story Keeper](projects/06-story-keeper.md) | Turns a recorded conversation into a booklet with audio | Families | $120 per conversation |
-| [Big Print Calendar](projects/12-big-print-calendar.md) | Turns a spreadsheet into a readable, clash-free schedule | Senior centers, faith groups | $75 setup |
-| [Scam Pause](projects/03-scam-pause.md) | Explains the warning signs in a suspicious message | Senior centers, libraries, credit unions | $75 per workshop |
-
-Each has [starter data with expected results](samples/README.md). Read [working with older customers](LAUNCH.md#working-with-older-customers) before you pitch any of them.
-
-## Services and engineering tools
-
-| Project | First demo | First paid offer to test |
-|---|---|---|
-| [Automation Studio](projects/07-automation-studio.md) | A phone page with three packages and a booking link | $500 small-business site |
-| [Repair Atlas](projects/05-repair-atlas.md) | Look up a fault code offline by model | $99 shop manual collection setup |
-| [MarginWatch](projects/01-marginwatch.md) | Catch a hidden 20.83% price increase | $49 restaurant supplier comparison |
-| [QueueLab](projects/04-queuelab.md) | Replay the lunch rush with two counters | $75 café staffing walkthrough |
-| [Sports League](projects/09-league-desk.md) | Repair a rained-out schedule | $150 season setup |
-
-If someone can introduce you to a paying customer for any of these today, start there. One concrete introduction can outweigh any ranking.
+If someone can introduce you to a paying customer for one of these today, start there. One real introduction beats any ranking.
 
 ## Pick by goal
 
@@ -66,19 +46,19 @@ These groupings are our judgment. Nobody has tested them with buyers yet.
 
 | If you mainly want | Start with | Know this first |
 |---|---|---|
-| The best overall balance | [Front Door Check](projects/14-front-door-check.md) | You need written permission from every owner before you test anything. |
-| A proven idea to adapt | [Ballpark](projects/02-ballpark.md) or [Town Passport](projects/08-town-passport.md) | Bigger companies already sell these. You win on price, patience and being nearby. |
-| Something the whole town can use | [The Local Five](projects/10-local-five.md) | You can start this week, but the money comes slowly. |
-| Income soonest | [Automation Studio](projects/07-automation-studio.md) | It is client service work. The software is a small part of the value. |
-| Online work that finds answers in documents or records and links to the source | [Repair Atlas](projects/05-repair-atlas.md) or [MarginWatch](projects/01-marginwatch.md) | Buyers must supply files they are allowed to share. |
-| The most visual interview demo | [QueueLab](projects/04-queuelab.md) | The demo runs online, but the paid offer needs an on-site visit. |
-| Work that helps older adults directly | [Show Me Again](projects/11-show-me-again.md) or [Scam Pause](projects/03-scam-pause.md) | Test with older volunteers from week one. Your own guess about what is easy will be wrong. |
+| The highest score | [Paper Ramp](projects/03-paper-ramp.md) | Federal dates have moved before. Never promise that a site is compliant. |
+| The quickest demo to explain | [Front Door Check](projects/14-front-door-check.md) | You need written permission from every owner before you test anything. |
+| The strongest résumé story | [App Rescue](projects/01-app-rescue.md) | You need careful testers. Turn down health, payment and children's apps. |
+| Monthly income on the Bowie side | [Board Ready](projects/04-board-ready.md) | Boards decide slowly. Read the county rule yourself before you pitch. |
+| Help for home-service trades | [Ballpark](projects/02-ballpark.md) | Free calculators exist. The interview with the owner is the product. |
+| Something the whole town can use | [The Local Five](projects/10-local-five.md) or [Town Passport](projects/08-town-passport.md) | The newsletter pays slowly. The event needs people on the street. |
+| Income soonest | The [first $500 client plan](FIRST_CLIENT.md) | It's client work, not a product, and plenty of others sell websites. |
 
 Before choosing, check [the free and established tools you would be up against](SOURCES.md#tools-you-have-to-beat).
 
 ## What your team can accomplish
 
-Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 288–384 team hours for four people and 504–672 for seven, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
+Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 504–672 team hours for all seven of us, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
 
 ## What to ship
 

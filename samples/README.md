@@ -4,24 +4,11 @@ All examples here are fictional. Use these as shared acceptance checks, then hav
 
 Want proof that the numbers are right? Run `python tools/check_guide.py` from the main folder. It needs only Python and reworks the calculated answers below.
 
-## MarginWatch
+## First client
 
-Compare [before](marginwatch/before.csv) with [after](marginwatch/after.csv). Lines start at 1 including the header. The percentage is 100 × (new unit price / old unit price − 1). Round only the final display.
+For the [$500 client plan](../FIRST_CLIENT.md), build a fictional photographer's page from [the services](first-client/services.csv). Show P1, P2 and P3. Hide P4 because it is no longer offered. Hold P5 back because it has no price, and ask the owner.
 
-| Supplier | Item | Lines before → after | Expected result |
-|---|---|---|---|
-| North | OIL-01 | 2 → 2 | increase · $3.000/L → $3.625/L · +20.83% |
-| North | RICE-02 | 3 → 3 | unchanged · $4/kg |
-| South | OIL-01 | 4 → 4 | decrease · $5/L → $4.50/L · −10% |
-| North | SAUCE-03 | 5 → 5 | needs_review · volume versus mass |
-| North | SALT-04 | 6 → absent | missing |
-| South | TEA-05 | absent → 6 | new |
-
-## Automation Studio
-
-Build the page from [the services](automation-studio/services.csv). Show P1, P2 and P3. Hide P4 because it is no longer offered. Hold P5 back because it has no price, and ask the owner.
-
-Then replay [the date requests](automation-studio/requests.csv) against [the unavailable dates](automation-studio/unavailable.csv).
+Then replay [the date requests](first-client/requests.csv) against [the unavailable dates](first-client/unavailable.csv).
 
 | Request | Expected result |
 |---|---|
@@ -33,72 +20,9 @@ Then replay [the date requests](automation-studio/requests.csv) against [the una
 
 “Sent” means requested, not booked. The owner still confirms.
 
-## QueueLab
+## Paper Ramp
 
-Replay [the arrivals](queuelab/arrivals.csv) in file order. Assign each job to the earliest available server, breaking ties by lower server ID. Start at the later of arrival and availability. Time starts at minute zero.
-
-| Servers | Waits A–D in minutes | Mean wait | Last finish |
-|---|---|---|---|
-| 1 | 0, 3, 5, 5 | 3.25 | 10 |
-| 2 | 0, 0, 2, 0 | 0.50 | 6 |
-
-## Repair Atlas
-
-Search [the manuals](repair-atlas/manuals.md). Iris 20 E7 returns Calendar on page 4. Iris 20S E7 returns Labels on page 9. E7 alone requires a model. Iris 20 E8 has no matching entry.
-
-## Sports League
-
-[Six fixtures](league-desk/fixtures.csv) form a four-team round robin with one-hour slots. G1 and G2 are final when the South field closes. [The open slots](league-desk/open-slots.csv) are all that remain.
-
-- G1 and G2 keep their results. G3 stays at 10:00 and G5 at 11:00, both on North.
-- G4 and G6 move to North at 12:00 and 13:00, in either order.
-- Without the 13:00 slot, exactly one of G4 and G6 is reported as unplaced.
-
-With three points for a win and one for a draw, the standings after G1 and G2 are Ash 3, Cedar and Dogwood tied on 1, and Birch 0. Show the tie as a tie.
-
-## Scam Pause
-
-Check [the messages](scam-pause/messages.csv). None are real, and the web address cannot be registered.
-
-| Message | Expected warning signs |
-|---|---|
-| M1 | time pressure · unexpected payment · unfamiliar link |
-| M2 | claims to be family on a new number · gift cards · asks for secrecy |
-| M3 | none listed · still show the three safety steps and never say “safe” |
-| M4 | asks for a sign-in code |
-| M5 | none listed · this advice mentions a code but does not ask for one |
-
-## Story Keeper
-
-Use [the clips](story-keeper/clips.csv). C1, C2, C4 and C5 may appear with their recording times. C3 must never leave the private working copy. C4 keeps the word “unclear” visible.
-
-Born in 1948 and moved at six means the move was in 1954 or 1955, but C5 says 1952. Add one question for Rosa. Don't pick a year for her.
-
-## Show Me Again
-
-Use [the steps](show-me-again/steps.csv).
-
-| App version | Expected result |
-|---|---|
-| 5 | prints three pages, one step on each |
-| 6 | not ready · step 3 has no instruction |
-| 7 | no guide for this version · do not offer version 5 instead |
-
-## Big Print Calendar
-
-Check [the activities](big-print-calendar/activities.csv). Publishing stays blocked until all three problems are settled.
-
-| Rows | Expected result |
-|---|---|
-| A1 and A2 | room clash · Garden Room on Monday, 10:30 to 10:45 |
-| A3 and A6 | leader clash · Lee on Tuesday, 14:30 to 15:00 |
-| A5 | time problem · ends before it starts |
-| A4 | shown as cancelled |
-| A7 | no problem |
-
-## Easy Site Check
-
-Review [the clinic page](easy-site-check/clinic.html). We ran axe-core 4.14.1 on it in Chromium.
+Review [the clinic page](paper-ramp/clinic.html). We ran axe-core 4.14.1 on it in Chromium.
 
 | Problem | Found by |
 |---|---|
@@ -110,6 +34,45 @@ Review [the clinic page](easy-site-check/clinic.html). We ran axe-core 4.14.1 on
 | Phone box whose only label disappears as you type | person |
 
 The address line passes at about 7 to 1 and must not be flagged. A clean tool result would not have meant a usable page.
+
+Then sort [the documents](paper-ramp/documents.csv). “Scan” means the page is only a picture of text.
+
+| Document | Expected result |
+|---|---|
+| D1 | fix · turn the form into a page people can fill in |
+| D2 | leave alone · nobody uses it now, so ask the client before moving it |
+| D3 | rebuild · it's a scan, so type it again and have the client check every price |
+| D4 | fix · check headings, reading order and contrast |
+| D5 | ask · nobody knows if it's still used |
+
+## App Rescue
+
+Start [the practice app](app-rescue/practice_app.py) with `python samples/app-rescue/practice_app.py`, then open http://127.0.0.1:8015/ in your browser. It runs on your computer alone. The sign-in is pretend and the key is fake.
+
+| Step, signed in as Ana | Broken version | Fixed version |
+|---|---|---|
+| Open Ana's booking | shown | shown |
+| Open Ben's booking | **shown** | not found |
+| Open the staff page | **shown** | staff only |
+| Open a booking that doesn't exist | **error page with a key on it** | not found |
+| Send request K1 twice | **2 stored** | 1 stored |
+
+Both versions ask a visitor with no sign-in to sign in. That part works, so don't report it. The stored requests are at `/requests.json`.
+
+## Board Ready
+
+Today is May 10, 2030. Contracts must be on the portal and emailed within 30 days of being signed or changed. Check [the contracts](board-ready/contracts.csv).
+
+| Contract | Expected result |
+|---|---|
+| V1 | done |
+| V2 | **late** · the email was due May 5 |
+| V3 | email due by May 28 |
+| V4 | emailed in time, but missing from the portal |
+| V5 | not shared · it's still a draft |
+| V6 | ask a person · the date is missing |
+
+Then try [the four visitors](board-ready/visitors.csv). A current owner gets in. A former owner and someone with no sign-in don't. For a renter, the software asks the board and never decides by itself.
 
 ## Front Door Check
 

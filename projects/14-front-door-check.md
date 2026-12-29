@@ -4,7 +4,7 @@
 
 > **Rating 8.0/10** · Money 8 · Real use 8 · Finishable 9 · Success 8 · Edge 6 · Résumé 9
 >
-> Owners lose customers without knowing it, and you can prove it in two minutes. Form-testing tools exist, but few owners will set one up. [Compare all 14](../SCORECARD.md)
+> Owners lose customers without knowing it, and you can prove it in two minutes. Form-testing tools exist, but few owners will set one up. [Compare all 7](../SCORECARD.md)
 
 A customer fills in a shop's contact form and sees “Thanks! We'll be in touch.” The message never arrives. The owner thinks it was a slow week. The customer thinks the owner is rude. Test the ways a customer reaches a business, on a schedule, and tell the owner in plain English when one stops working.
 
@@ -24,15 +24,15 @@ Match all four practice shops. Then replay the check history: one failed run sen
 
 ## Getting the first customers
 
-**Who to approach** · Businesses where one missed inquiry costs real money: roofers, dentists, wedding photographers, movers and music teachers. Start with an owner somebody on the team already knows.
+**Who to approach** · Businesses where one missed inquiry costs real money: roofers, dentists, wedding photographers, movers and music teachers. **Find them online** with Google Maps and the [ad libraries](../FIND_ONLINE.md#ten-ways-to-find-people), since a business paying for clicks has the most to lose. Message owners somebody on the team knows first.
 
-**Public launch** · Record the two practice shops side by side. Both say thanks, and only one tells the truth. Offer local owners a free two-minute look at what anyone can see: opening hours, a phone number that works when tapped and links that open.
+**Public launch** · Record the two practice shops side by side. Both say thanks, and only one tells the truth. Post the clip on LinkedIn, Instagram and local business groups that allow it. Offer local owners a free two-minute look at what anyone can see: opening hours, a phone number that works when tapped and links that open.
 
 **First message** · “When did you last send yourself a message through your own website? With your OK, we'll send one labeled test and tell you whether it arrived. It takes two minutes.”
 
 **First paid delivery** · $120 to check the contact form, booking link, phone number and opening hours, fix the listing details the owner can change on the spot, and set up a weekly check. Cap the work at four staff hours.
 
-**Next sale** · Test $40 a month for weekly checks, one alert contact and a one-page monthly report, capped at 30 minutes per customer. Ten customers would bill $400 a month for about five hours of work. Quote larger repairs separately, using [Automation Studio](07-automation-studio.md).
+**Next sale** · Test $40 a month for weekly checks, one alert contact and a one-page monthly report, capped at 30 minutes per customer. Ten customers would bill $400 a month for about five hours of work. Quote larger repairs separately, using the [first-client plan](../FIRST_CLIENT.md).
 
 **Decision rule** · Ask 15 owners for permission to run one test. Continue if three buy the first check and two are still paying in the third month. Stop if your false alarms outnumber real problems, because owners will ignore you by week two.
 

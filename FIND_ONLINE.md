@@ -2,11 +2,13 @@
 
 # Finding customers online
 
+**This is our main way of finding customers.** The whole path can happen on a screen: search, message, video call, written offer, payment.
+
 **The short version:** use the internet to find 30 businesses that probably have the problem you solve, learn one true thing about each and send 30 personal messages. Don't buy a list and blast 3,000 strangers. That's not marketing, it's littering.
 
 **Already know the basics?** Jump to [six newer plays](#six-newer-plays-to-test), including what to do now that Google's AI phones shops.
 
-[Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) covers meeting people in person and which apps to use. This page is for the days you're finding people from a laptop.
+[Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) covers the two towns, which apps to use and how to keep the customers you win.
 
 ## Why personal beats mass email
 
@@ -23,14 +25,14 @@ Start with the first four. They point you at businesses that already show a need
 |---|---|---|---|
 | 1 | **People you already know** | Each person posts one specific ask: “Who do you know that runs a [painting company] near Bowie? We're testing a price tool and want 15 minutes of honest feedback.” A specific ask is easier to answer than “support my business.” | Every project |
 | 2 | **Maryland's contractor license search** | The state's [home improvement license lookup](https://labor.maryland.gov/license/mhic/index.shtml) can search contractors by city or zip code. Find each one's website and look for missing prices. | Ballpark, Front Door Check |
-| 3 | **Businesses already running ads** | Search the free [Meta Ad Library](https://transparency.meta.com/en-us/researchtools/ad-library-tools) for “Bowie” or “Towson” and look up a business in Google's [Ads Transparency Center](https://support.google.com/adspolicy/answer/13733850). Then follow the ad to its page on a phone. Paying for clicks that land on a broken page is an expensive hobby. | Front Door Check, Automation Studio, The Local Five sponsors |
+| 3 | **Businesses already running ads** | Search the free [Meta Ad Library](https://transparency.meta.com/en-us/researchtools/ad-library-tools) for “Bowie” or “Towson” and look up a business in Google's [Ads Transparency Center](https://support.google.com/adspolicy/answer/13733850). Then follow the ad to its page on a phone. Paying for clicks that land on a broken page is an expensive hobby. | Front Door Check, The Local Five sponsors |
 | 4 | **People asking for help right now** | Search local Facebook groups and Nextdoor for “recommend,” “does anyone know” and “website down.” Answer the question first. Mention what you make only if it fits and the rules allow it. | Every project |
-| 5 | **Chamber directories** | Read the [Greater Bowie Chamber](https://www.greaterbowiechamber.org/membershipdirectory) member list and the [Towson Chamber guide](https://www.towsonchamber.com/site/wp-content/uploads/2024/12/Directory-2025-Reduced.pdf). Towson's lists businesses by category, but some pages are older, so check each one is still open. | Front Door Check, Easy Site Check |
+| 5 | **Chamber directories** | Read the [Greater Bowie Chamber](https://www.greaterbowiechamber.org/membershipdirectory) member list and the [Towson Chamber guide](https://www.towsonchamber.com/site/wp-content/uploads/2024/12/Directory-2025-Reduced.pdf). Towson's lists businesses by category, but some pages are older, so check each one is still open. | Front Door Check, Paper Ramp |
 | 6 | **Google Search and Maps** | Use the [exact searches below](#searches-to-copy). Look for one problem you can see without touching anything. | Every project |
-| 7 | **LinkedIn** | Search for a job title and a place, such as “activities director Towson.” Read their page, then send a short note. | Older-adult projects, clinics, larger offices |
-| 8 | **People who already serve your customer** | Message web designers, bookkeepers, print shops and repair-parts sellers. Offer to handle the small jobs they turn down. One good partner can introduce you more than once. | Automation Studio, MarginWatch, Repair Atlas |
-| 9 | **A short online session** | Offer a chamber, library or trade group a free 20-minute video call, such as “Is your contact form working?” Let people book a check afterward. | Front Door Check, Scam Pause, Easy Site Check |
-| 10 | **Freelance sites** | Watch what people ask for on Upwork, then apply to one small job that fits. Its free plan [includes 10 Connects a month](https://www.upwork.com/resources/is-upwork-free), extra ones cost $0.15 each and its fee can reach 15%. | Automation Studio |
+| 7 | **LinkedIn** | Search for a job title and a place, such as “clinic office manager Towson.” Read their page, then send a short note. | Paper Ramp, App Rescue, larger offices |
+| 8 | **People who already serve your customer** | Message web designers, bookkeepers, print shops and community managers. Offer to handle the small jobs they turn down. One good partner can introduce you more than once. | App Rescue, Paper Ramp, Board Ready |
+| 9 | **A short online session** | Offer a chamber, library or trade group a free 20-minute video call, such as “Is your contact form working?” Let people book a check afterward. | Front Door Check, Paper Ramp, Board Ready |
+| 10 | **Freelance sites** | Watch what people ask for on Upwork, then apply to one small job that fits. Its free plan [includes 10 Connects a month](https://www.upwork.com/resources/is-upwork-free), extra ones cost $0.15 each and its fee can reach 15%. | App Rescue and small website jobs |
 
 **Help people find you too.** Give each project one public page with the problem in the headline, a short demo, a price and a contact address. Post the same demo as a 30-second clip. Use [a host that allows paid work](FIRST_CLIENT.md#before-anyone-accepts-money).
 
@@ -38,22 +40,40 @@ Start with the first four. They point you at businesses that already show a need
 
 | Project | Who to find | A clue you can see from outside |
 |---|---|---|
+| Paper Ramp | Clinic office managers, libraries and small public agencies | Pale gray text, or a form that is only a scan |
+| App Rescue | Founders, clubs and small businesses that built their own app | A post saying “I built this with AI” |
+| Board Ready | Community board members and small management companies | A community site with old documents or none. The private part won't show, so ask |
 | Ballpark | Painters, pressure washers and lawn care owners | “Call for a quote” is the only way to get a price |
 | Town Passport | The person who runs a shopping street's events or social page | An event flyer with no way to count visitors |
 | The Local Five | Readers first, then shops already buying ads | A busy local group where people keep asking what's on this weekend |
 | Front Door Check | Dentists, salons, home services and small offices | A dead booking link, or two different phone numbers |
-| Show Me Again | Retirement community, library and clinic staff | A new patient or resident app, with only a tiny-print help page |
-| Easy Site Check | Clinics, pharmacies and home-care agencies | Pale gray text, small buttons or a page that breaks when you zoom |
-| Story Keeper | Adult children, family-history groups and community staff | Someone asking how to record a parent's stories |
-| Big Print Calendar | Senior centers and faith groups | A monthly calendar posted as a blurry photo |
-| Scam Pause | Library and senior center program staff | A fraud talk on last year's calendar |
-| Automation Studio | Photographers, tutors and salons | “DM to book” |
-| Sports League | Volunteer league coordinators | Rainout news posted in several different places |
-| MarginWatch | Independent restaurants and bakeries | Hard to see from outside, so ask a kitchen manager you know |
-| QueueLab | Coffee shops and food counters | Reviews that mention a long wait |
-| Repair Atlas | Independent appliance and equipment repair shops | A long list of brands and models serviced |
 
 A clue isn't proof. The owner may know already, or have a good reason.
+
+## One online plan for each project
+
+Start with the first place. Move to the second only if nobody answers.
+
+| Project | Look here first | Then try | Post this |
+|---|---|---|---|
+| Paper Ramp | Google search for “new patient form” plus the town | Office managers on LinkedIn | The clinic page before and after |
+| Front Door Check | Businesses running ads | Google Maps, one trade at a time | Two shops that both say thanks |
+| Ballpark | Maryland's contractor license search | Nextdoor and Facebook posts asking for a painter | The driveway calculator giving a price at 10 p.m. |
+| App Rescue | Founder groups and “built with AI” posts | Web designers, by message | Ana opening Ben's booking in the practice app |
+| Board Ready | A post asking who you know on a community board | Community websites and managers on LinkedIn | A messy folder becoming a searchable list |
+| Town Passport | Social pages and event pages for shopping streets | Chamber directories | A phone passport filling up with stamps |
+| The Local Five | Local groups where people ask what's on | Shops already running ads, for sponsors | One useful item from this week's issue |
+
+**From message to money, without leaving your desk**
+
+1. Send one personal message with one true detail.
+2. Offer the 30-second clip. Send it only if they say yes.
+3. Hold a 15-minute video call. Ask about the problem before sharing your screen.
+4. Send the written offer the same day.
+5. Get a clear yes in writing, then send an invoice through a payment provider.
+6. Deliver, show the result on a second short call and ask for one online introduction.
+
+If someone would rather meet in person, say yes. Just don't build the plan around it.
 
 ## Searches to copy
 
@@ -62,10 +82,10 @@ Swap in your own town and trade. [Quotes find an exact phrase, `site:` searches 
 ```text
 "Bowie, MD" painter "call for a quote"
 "Towson, MD" salon "DM to book"
-"Towson" "activities director" site:linkedin.com
-"Bowie" "senior center" calendar filetype:pdf
-"Prince George's County" youth league rainout
-"Baltimore County" appliance repair -jobs -salary
+"Towson" "office manager" clinic site:linkedin.com
+"Bowie" "new patient form" filetype:pdf
+"Prince George's County" homeowners association "board of directors"
+"Baltimore County" founder "built with AI" -jobs -salary
 ```
 
 Then make a [Google Alert](https://support.google.com/websearch/answer/4815696?hl=en) for the two best searches. Google emails you when it finds something new, so you don't have to keep checking.
@@ -111,7 +131,7 @@ Being early only helps if the owner cares. These are bets, not proven winners, s
 
 Google says it may [call a business for a customer](https://support.google.com/business/answer/7690269?hl=en) to book an appointment or check a price. If nobody picks up, or the person answering doesn't know the price, that customer may go elsewhere. Ask owners if they have a plan for a robot asking about brake pads. We're guessing not many do.
 
-**Offer to test: $75, up to 90 minutes.** It's a small first step toward [Front Door Check](projects/14-front-door-check.md) or [Ballpark](projects/02-ballpark.md).
+**Offer to test: $75, up to 90 minutes on a video call.** It's a small first step toward [Front Door Check](projects/14-front-door-check.md) or [Ballpark](projects/02-ballpark.md).
 
 1. Check that hours, services and phone number match on their website and Google profile.
 2. Write a one-page answer sheet with their five most common prices or price ranges, so whoever picks up gives the same answer.
@@ -122,7 +142,7 @@ Google says it may [call a business for a customer](https://support.google.com/b
 
 **Don't use Google's feature to test a shop that hasn't agreed.** It can ring several real businesses at once, and somebody has to stop work to answer.
 
-**Decision rule** · Ask 15 owners in home repair, auto, beauty or pet care. Keep going if three want the visit and two pay. If they shrug, drop it and go back to asking what does cost them money.
+**Decision rule** · Ask 15 owners in home repair, auto, beauty or pet care. Keep going if three want the session and two pay. If they shrug, drop it and go back to asking what does cost them money.
 
 ### Worth a small test later: ads inside ChatGPT
 
