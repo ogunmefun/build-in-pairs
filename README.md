@@ -39,7 +39,7 @@ Every single project here scores at least **8.0 out of 10** with us. We cut the 
 
 We don't need a completely original idea. Most of these already work somewhere else, and we [credit where they came from](SOURCES.md#where-the-borrowed-ideas-came-from). No copied code, wording or branding.
 
-**Before you choose,** read [what a first year could really look like](REALISTIC_NUMBERS.md) for six plans. Nobody puts in money.
+**Before you choose,** read [what a first year could really look like](REALISTIC_NUMBERS.md) for six plans, or [try your own numbers in a spreadsheet](spreadsheets/README.md). Nobody puts in money.
 
 **Two newer plans we're testing.** They could pay more, but nobody has bought either one and we haven't rated them yet. In a middling first year, they average about $170 to $215 a month for each of seven people.
 
