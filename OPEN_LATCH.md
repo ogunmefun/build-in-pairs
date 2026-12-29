@@ -1,12 +1,14 @@
-[All projects](README.md) · [Front Door Check](projects/14-front-door-check.md) · [First client plan](FIRST_CLIENT.md) · [Ballpark](projects/02-ballpark.md) · [Find customers online](FIND_ONLINE.md)
+[All projects](README.md) · [Front Door Check](projects/14-front-door-check.md) · [First client plan](FIRST_CLIENT.md) · [Ballpark](projects/02-ballpark.md) · [The numbers](OPEN_LATCH_NUMBERS.md) · [Find customers online](FIND_ONLINE.md)
 
-# The ultimate version · Three offers, one business
+# Open Latch · Three offers, one business
 
 **The short version:** we help small home-service companies stop losing customers online. Check whether customers can reach them, fix the page if it's broken, then show a price range so people don't leave.
 
 This joins [Front Door Check](projects/14-front-door-check.md), the website job in our [first client plan](FIRST_CLIENT.md) and [Ballpark](projects/02-ballpark.md). The same owner can need all three, so one conversation can lead to more than one job.
 
 **This is a plan, not a proven business.** Nobody has bought it yet, and every price below is a guess to test.
+
+**About the name** · An open latch means customers can get in. It's a working name. A quick web search found no company called exactly that, but a smart-lock company is called Latch. Check Maryland's business name records and trademarks before you print or pay for anything.
 
 ## Who it's for
 
@@ -25,7 +27,7 @@ Some owners get all their work by word of mouth and won't need this. Thank them 
 
 **Sell one step at a time.** Start with the check, then offer only what that owner needs. If the page already works, skip step 2. Nobody should pay to fix something that isn't broken.
 
-## The math
+## The math for one job
 
 | | All three jobs for one owner | Ten monthly customers |
 |---|---|---|
@@ -33,7 +35,7 @@ Some owners get all their work by word of mouth and won't need this. Thank them 
 | Hours, at the caps | 26 | About 8 hours 20 minutes a month |
 | Before costs and tax | About $33 an hour | $78 an hour |
 
-If one owner buys all three and direct costs are $20, $765 is left after 10% goes to the [team fund](TEAM_MONEY.md#how-the-money-moves). That's $191.25 each for four people or $109.28 each for seven. Count the hours spent on sales calls too, because they lower the real rate.
+If one owner buys all three and direct costs are $20, $765 is left after 10% goes to the [team fund](TEAM_MONEY.md#how-the-money-moves). That's $191.25 each for four people or $109.28 each for seven. **Don't plan around $33 an hour.** It leaves out selling and building time. With those included, our middle guess for the first year is about **$6.59 an hour** and **$432 each** for seven people. [See the numbers](OPEN_LATCH_NUMBERS.md).
 
 ## Build one demo, not three products
 

@@ -2,6 +2,8 @@
 
 # Outreach experiments: get conversations that can become paid work
 
+**One business to consider:** [Open Latch](OPEN_LATCH.md) joins Front Door Check, a website fix and Ballpark. [The numbers](OPEN_LATCH_NUMBERS.md) cover prices, a realistic first year and a delivery plan.
+
 This is a **menu of untested ideas**, not proof that any channel works for Studio Four. Use it alongside [the two-week online sprint](FIND_ONLINE.md#a-two-week-online-sprint), not as another 12-week build. Choose **one offer, one customer type and at most two channels**. Use a fictional demo; do not touch a real customer's forms, accounts, code or data without authorization.
 
 ## Eight additional plays
