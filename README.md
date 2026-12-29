@@ -22,7 +22,7 @@
 
 Bring two ideas to the first meeting. Name a potential buyer for each, decide what you can demonstrate in two weeks and choose one project together. We find customers online first, so start with [the online plan for each project](FIND_ONLINE.md#one-online-plan-for-each-project). Then read the [Bowie and Towson guide](LOCAL_CUSTOMERS.md) and the [launch playbook](LAUNCH.md).
 
-Every project here scores at least **8.0 out of 10** with us. We cut the rest, because seven people deserve better than a list with filler in it.
+Every rated project here scores at least **8.0 out of 10** with us. We cut the rest, because seven people deserve better than a list with filler in it. Open Latch joins three offers into one business, so we'll rate it after the first 15 conversations with owners.
 
 | Project | What it does | Who pays | Offer to test | Rating |
 |---|---|---|---|---|
@@ -33,10 +33,11 @@ Every project here scores at least **8.0 out of 10** with us. We cut the rest, b
 | [Board Ready](projects/04-board-ready.md) | Puts a community's documents in one private, searchable place | Homeowner and condo boards on the Bowie side | $300, then $40 a month | **8.0** |
 | [Town Passport](projects/08-town-passport.md) | Turns a slow Saturday into a shop crawl with stamps | Downtown groups and chambers | $350 per event | **8.0** |
 | [The Local Five](projects/10-local-five.md) | Emails five useful local things every Thursday | Local sponsors | $120 for four spots | **8.0** |
+| [Open Latch](OPEN_LATCH.md) | Checks, fixes and adds prices to a small company's website | Painters, cleaners and lawn crews | $120 check, then only what they need | **Not rated** |
 
 We don't need a completely original idea. Most of these already work somewhere else, and we [credit where they came from](SOURCES.md#where-the-borrowed-ideas-came-from). No copied code, wording or branding.
 
-**Want one bigger idea?** [The ultimate version](ULTIMATE_VERSION.md) joins Front Door Check, a website fix and Ballpark into one business for home-service companies. It's a plan to test, and you still sell one step at a time.
+**Want one bigger idea?** [Open Latch](OPEN_LATCH.md) joins Front Door Check, a website fix and Ballpark into one business for home-service companies. You still sell one step at a time. Read [the realistic numbers](OPEN_LATCH_NUMBERS.md) before you choose it.
 
 **They feed each other.** Front Door Check and Paper Ramp find problems, the [first-client plan](FIRST_CLIENT.md) covers small website fixes, and The Local Five gives Town Passport an audience. Pick one to start. Even seven people can't launch seven things at once.
 

@@ -16,6 +16,8 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 
 **The bar is 8.0.** A project has to reach it to join this list or stay on it.
 
+**Also on the list, not rated** · [Open Latch](OPEN_LATCH.md) joins Front Door Check, a website fix and Ballpark into one business. We'll score it after the first 15 conversations with owners.
+
 ## Quick picks
 
 - 🏆 **Highest score** · [Paper Ramp](projects/03-paper-ramp.md), by a hair
@@ -24,7 +26,7 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 - 🔁 **Best for monthly income** · [Board Ready](projects/04-board-ready.md) or [Front Door Check](projects/14-front-door-check.md)
 - 🌳 **Best for the whole town** · [The Local Five](projects/10-local-five.md) to build an audience, then [Town Passport](projects/08-town-passport.md) to bring it downtown
 - 💵 **Need money first** · Do one [$500 client job](FIRST_CLIENT.md) alongside your product
-- 🧩 **Best as one business** · [The ultimate version](ULTIMATE_VERSION.md), which joins Front Door Check, a website fix and Ballpark. It isn't rated, because nobody has tested the combination
+- 🧩 **Best as one business** · [Open Latch](OPEN_LATCH.md). Check [the realistic numbers](OPEN_LATCH_NUMBERS.md) first
 
 **A strong combination** · Front Door Check finds what's broken and Paper Ramp finds who's shut out. The same office manager can say yes to both.
 
