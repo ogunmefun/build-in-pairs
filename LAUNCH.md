@@ -1,6 +1,6 @@
 # From a public demo to the first paying customer
 
-[Six project plans](README.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
+[All 13 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
 
 Use the buyer, pitch, delivery limit and stop rule in your chosen brief. The first sale is a small service delivered with the software. Recurring revenue needs evidence that the problem recurs.
 
@@ -16,6 +16,13 @@ Use a simple project page with a sample-only demo or runnable download. Start wi
 
 | Project | Headline to test | Public action | Follow-up offer |
 |---|---|---|---|
+| Automation Studio | How many messages does a booking take? | Try a sample booking | Request a fixed-price page |
+| Event Management | Can the same pass get in twice? | Scan sample passes | Book a rehearsal |
+| Sports League | A field closed. Who plays next? | Replay a rainout | Reserve a season setup |
+| Local Intelligence | What does lunch cost nearby? | Review a fictional menu comparison | Commission a local report |
+| Rental Portal | Has the repair been scheduled? | Follow a fictional ticket | Try one property |
+| Campus Marketplace | Moving out this weekend? | Browse the bulletin | Feature a listing after traffic is proven |
+| Job Applications | Which résumé did you send? | Try a sample dashboard | Trial a month of tracking |
 | MarginWatch | Did your cheaper case actually get more expensive? | Compare the two cases | Book a supplier comparison |
 | BidShield | Can you find both changes before bid day? | Inspect an amendment | Request a reviewed change list |
 | Second Chance | See a local bid return under a new number | Read a dated example | Request two trial issues |

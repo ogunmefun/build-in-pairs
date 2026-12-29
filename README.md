@@ -1,12 +1,26 @@
 # Build in Pairs · Four-person edition
 
-**Six software projects for a team of four.** Work in two rotating pairs, ship a demo in two weeks and spend the next ten weeks building a reliable product and testing whether customers will pay.
+**13 software projects for four college students who want to earn money and build a credible portfolio.** If you need income soon, try selling one small service before committing a semester to development.
 
-Each brief includes **four technical roles, 16 work packages, fictional data, a public launch idea, an outreach script and a priced pilot**. These are project plans. The applications and customer results are yours to build.
+**Start with [the first $500 client plan](FIRST_CLIENT.md).** It includes a seven-day outreach schedule, a written offer, delivery limits and the math behind splitting the money four ways. Every project has four technical roles, 16 work packages, a task board and a sales experiment. Prices are proposals to test, not recorded earnings.
 
 [Start here](START_HERE.md) · [Find your first customers](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
 
-## Pick one project
+## Seven ideas ranked by where I’d start selling
+
+| Project | First buyer | Offer to test | Why it ranks here |
+|---|---|---|---|
+| [Small Business Automation Studio](projects/07-automation-studio.md) | Photographer, barber or cleaner | $500 site | One owner can approve a clearly defined job |
+| [Event Management Platform](projects/08-event-desk.md) | Funded campus club | $50–200/event | A scheduled event gives you a deadline and a buyer |
+| [Sports League Management](projects/09-league-desk.md) | Recreation coordinator | $100–500/season | Repeated scheduling work can justify a season fee |
+| [Local Business Intelligence](projects/10-local-intelligence.md) | Independent café | $50–200/month | Sell a report manually before building a dashboard |
+| [Rental Property Management Portal](projects/11-rental-desk.md) | Small landlord | $30–100/month | Recurring need, with more privacy and support obligations |
+| [Campus Marketplace](projects/12-campus-market.md) | Student sellers | $2–10/featured listing | Promotion has little value until buyers show up |
+| [Job Application Intelligence](projects/13-application-tracker.md) | Student job seekers | $5–12/month | Free spreadsheets are tough competition |
+
+If a club treasurer or league manager can introduce you to a paying customer today, start there. One concrete introduction can outweigh this ranking.
+
+## Six original projects with starter datasets
 
 | Project | First demo | First paid offer to test | Task board |
 |---|---|---|---|
@@ -17,7 +31,7 @@ Each brief includes **four technical roles, 16 work packages, fictional data, a 
 | [Repair Atlas](projects/05-repair-atlas.md) | Look up a fault code offline by model | $99 shop manual collection setup | [CSV](boards/05-repair-atlas.csv) |
 | [Release Lens](projects/06-release-lens.md) | Catch a breaking API change in CI | $150 agency repository setup | [CSV](boards/06-release-lens.csv) |
 
-**My first pick is MarginWatch** if you can reach restaurant operators. A buyer can check the result with a calculator. **QueueLab** gives the strongest visual demo. **Release Lens** suits a team targeting backend and developer tooling roles. If you have access to contractors, test BidShield first. Second Chance needs enough repeat opportunities to sustain a subscription. Repair Atlas is strongest with an instructor or shop willing to test offline.
+**MarginWatch** is worth trying if you can reach restaurant operators. **QueueLab** gives a strong visual demo. **Release Lens** suits backend and developer tooling roles. Defer BidShield until an estimator can verify the results, and check local reissue volume before investing in Second Chance. Repair Atlas needs a shop willing to test offline.
 
 ## What four people can accomplish
 
