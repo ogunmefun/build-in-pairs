@@ -34,6 +34,8 @@ Match all four practice shops. Then replay the check history: one failed run sen
 
 **Next sale** · Test $40 a month for weekly checks, one alert contact and a one-page monthly report, capped at 30 minutes per customer. Ten customers would bill $400 a month for about five hours of work. Quote larger repairs separately, using the [first-client plan](../FIRST_CLIENT.md).
 
+**Realistic first year** · See [what this could earn, and what each person puts in](../REALISTIC_NUMBERS.md).
+
 **Decision rule** · Ask 15 owners for permission to run one test. Continue if three buy the first check and two are still paying in the third month. Stop if your false alarms outnumber real problems, because owners will ignore you by week two.
 
 All prices are USD experiments, before costs and team time. No sales are assumed.
