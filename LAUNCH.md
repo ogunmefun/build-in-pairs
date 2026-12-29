@@ -1,6 +1,6 @@
 # From a public demo to the first paying customer
 
-[All 14 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
+[All 14 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
 
 Use the buyer, pitch, delivery limit and stop rule in your chosen brief. The first sale is a small service delivered with the software. Recurring revenue needs evidence that the problem recurs.
 

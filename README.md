@@ -6,7 +6,7 @@
 
 **Comparing ideas?** The [scorecard](SCORECARD.md) rates all 14 on money, real use, finishing, success, edge and résumé value.
 
-[Connect Claude or Codex](#my-blueprint-plug-claude-or-codex-into-your-github) · [Start here](START_HERE.md) · [Find your first customers](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
+[Connect Claude or Codex](#my-blueprint-plug-claude-or-codex-into-your-github) · [Start here](START_HERE.md) · [Find customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Launch playbook](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
 
 ## My blueprint: plug Claude or Codex into your GitHub
 
@@ -50,7 +50,13 @@ Buttons move around, so if yours don't match, trust the official [Claude guide](
 
 That's enough to get you moving. The rest of my recipe stays in the kitchen. 🍳
 
-## Proven ideas, done better for our town
+## Where our customers are
+
+We're starting around **Bowie and Towson, Maryland**. They're about 36 miles apart, so pick one first. Use Google Maps to find businesses, a shared spreadsheet to remember them and Nextdoor or a local Facebook group to be seen. Then go meet people through a chamber, a campus center or an introduction.
+
+**[Read the local customer guide](LOCAL_CUSTOMERS.md)** for a 30-day plan, the apps worth using, what to say and the local rules.
+
+## Proven ideas, done better for our area
 
 We don't need a completely original idea. These three already work somewhere else. We borrowed the idea, changed it for small local groups and credited where it came from. No copied code, wording or branding.
 

@@ -1,4 +1,4 @@
-[All 14 projects](README.md) · [Studio roadmap](projects/07-automation-studio.md)
+[All 14 projects](README.md) · [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Studio roadmap](projects/07-automation-studio.md)
 
 # A practical route to a first $500 client
 
