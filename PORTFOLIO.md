@@ -31,3 +31,9 @@ Replace every bracket with evidence from your work. If you have no measurement, 
 Record the commit, machine, input size, test method, baseline, result and limitations. Keep development examples separate from the final evaluation. Report false positives as well as misses. Link two pull requests you authored and one meaningful review you gave.
 
 Time saved in a demonstration is different from money saved by a buyer. Describe each accurately. Revenue belongs on a résumé only if it was actually earned and you can explain your contribution.
+
+## Four individual portfolios from one release
+
+Each owner links their own module, one measured outcome, one bug they caught in a teammate’s work and a 30-second demo of their contribution. Use the same release tag in all four write-ups. Give the other contributors credit and explain the integration boundaries.
+
+For QueueLab, A can demonstrate timing data quality, B can demonstrate simulation correctness, C can show accessible playback and D can explain staffing cost sensitivity. Each can present a different interview story from the same working product.

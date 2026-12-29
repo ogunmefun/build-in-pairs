@@ -1,6 +1,6 @@
 # Build together
 
-[Project list](README.md) · [First sprint](START_HERE.md)
+[Project list](README.md) · [Team schedule](START_HERE.md)
 
 ## Set up your project
 
@@ -9,15 +9,15 @@ Choose one brief. Start a fresh code repository with a short README, a clean sam
 ## Working agreement
 
 - Use separate accounts and one branch per issue. Never share credentials.
-- Agree on an example input and expected output first. Both people can then work without waiting.
-- Keep changes small enough to review in one sitting. The other person checks a success, a failure and one surprising input.
-- Switch reviewers every week. If you pair, credit both contributors accurately.
+- Agree on an example input and expected output first. All four members can then work without waiting.
+- Keep changes small enough to review in one sitting. The assigned reviewer checks a success, a failure and one surprising input.
+- Rotate reviewers between phases using the task board. If you pair, credit both contributors accurately.
 - Use one milestone for the smallest demo. Keep accounts, payments, AI and integrations on a later list unless the core project truly needs them.
 - Keep private files, API keys, customer names and unpublished business information out of commits, screenshots, issues and test logs.
 
 ## Definition of done
 
-A new contributor can get the expected result from the example, see a useful error on invalid input and find the tests. The README describes what the software cannot do yet. Each collaborator can explain the other person’s interface and their own decisions.
+A new contributor can get the expected result from the example, see a useful error on invalid input and find the tests. The README describes what the software cannot do yet. Each collaborator can explain the interface with the next component and their own decisions.
 
 ## A useful decision record
 
