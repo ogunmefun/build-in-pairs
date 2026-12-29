@@ -1,0 +1,8 @@
+run,checked_at_utc,result
+1,2030-06-01 08:00,delivered
+2,2030-06-01 09:00,missing
+3,2030-06-01 10:00,delivered
+4,2030-06-01 11:00,missing
+5,2030-06-01 12:00,missing
+6,2030-06-01 13:00,missing
+7,2030-06-01 14:00,delivered

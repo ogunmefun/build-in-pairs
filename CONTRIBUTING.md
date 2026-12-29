@@ -11,7 +11,7 @@ Choose one brief. Start a fresh code repository with a short README, a clean sam
 - Use separate accounts and one branch per issue. Never share credentials.
 - Agree on an example input and expected output first. All four members can then work without waiting.
 - Keep changes small enough to review in one sitting. The assigned reviewer checks a success, a failure and one surprising input.
-- Rotate reviewers between phases using the task board. If you pair, credit both contributors accurately.
+- Rotate reviewers between phases using the task board. If two of you work on a task together, credit both accurately.
 - Use one milestone for the smallest demo. Keep accounts, payments, AI and integrations on a later list unless the core project truly needs them.
 - Keep private files, API keys, customer names and unpublished business information out of commits, screenshots, issues and test logs.
 
@@ -22,3 +22,9 @@ A new contributor can get the expected result from the example, see a useful err
 ## A useful decision record
 
 Write six lines in your project’s docs folder. Describe the problem, constraints, alternatives, choice, consequence and evidence that would make you revisit it. Link the relevant pull request.
+
+## Optional coding assistants
+
+Use separate accounts and limit access to the implementation repository. Keep customer files, credentials and private discussions out of prompts. Document the setup command, test command, allowed files and data boundaries in your project instructions.
+
+For a first task, choose one board item and ask for a branch with a working example, a failure case and a list of checks actually run. Have another team member reproduce the result before merging. No paid tool is required to use this guide.

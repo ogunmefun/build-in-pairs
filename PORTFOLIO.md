@@ -20,11 +20,19 @@ Replace every bracket with evidence from your work. If you have no measurement, 
 | Project | Example bullet |
 |---|---|
 | MarginWatch | Built a unit-price reconciliation engine for [N] supplier rows, correctly flagging [X/Y] seeded price and quantity changes. |
-| BidShield | Implemented page-linked PDF comparisons that surfaced [X/Y] manually labeled changes with [N] false positives. |
-| Second Chance | Developed a procurement record matcher across [N] public sources and verified [X/Y] proposed rebid links against original notices. |
 | QueueLab | Built a deterministic queue simulator and validated [N] scheduling scenarios against hand-calculated reference results. |
 | Repair Atlas | Built an offline search index over [N] authorized pages with top-three accuracy of [X/Y] on previously unseen queries. |
-| Release Lens | Created a compatibility checker for [N] API changes and integrated it with [CI system], catching [X/Y] known breaking changes. |
+| Ballpark | Built a pricing engine for [N] local trades whose ranges contained [X/Y] past job prices held back from setup. |
+| Town Passport | Built a check-in system that handled [N] visitors across [M] shops and refused [X/Y] seeded bad scans. |
+| The Local Five | Published [N] issues to [M] confirmed readers, with software that caught [X/Y] seeded duplicates and date conflicts. |
+| Front Door Check | Built browser checks that caught [X/Y] seeded inquiry failures with [N] false alarms in [M] runs, and monitored [K] businesses with permission. |
+| Automation Studio | Delivered a mobile booking page for [client type], reducing the steps to request a date from [N] to [M] in [K] observed trials. |
+| Sports League | Wrote a rescheduler that repaired [N] simulated field closures with zero team conflicts and reported every game it could not place. |
+| Show Me Again | Designed large-print guides that helped [X/Y] older volunteers finish [task] unaided, after revising [N] steps from observation. |
+| Easy Site Check | Reviewed [N] business pages with axe-core and human checks, finding [M] barriers the automated tool did not report. |
+| Story Keeper | Built a transcript editor linking [N] quotes to audio and excluding [X/Y] private passages from every export. |
+| Big Print Calendar | Built a schedule checker that caught [X/Y] seeded room, leader and time conflicts before publication. |
+| Scam Pause | Built an on-device message checker that found [X/Y] labeled warning signs with [N] false alarms on unseen examples. |
 
 ## Keep evidence reproducible
 

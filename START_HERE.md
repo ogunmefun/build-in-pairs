@@ -2,12 +2,12 @@
 
 [Choose a project](README.md) · [Launch plan](LAUNCH.md) · [Working agreement](CONTRIBUTING.md)
 
-For a small client job, use [the first-client plan](FIRST_CLIENT.md) before committing to a semester. For the seven newer projects, create a fictional input from the opening scenario. Each project links its own CSV board.
+For a small client job, use [the first-client plan](FIRST_CLIENT.md) before committing to a semester. Every project has [starter data with expected results](samples/README.md) and its own CSV task board.
 
 ## First meeting · 45 minutes
 
 1. **10 minutes** · Each member names one potential user, a skill they want to practice and their weekly availability. Pick the idea with the best combination of buyer access and technical interest.
-2. **10 minutes** · Assign A, B, C and D using the project's four tracks. Agree on ownership, expenses, credit, revenue sharing and who handles support.
+2. **10 minutes** · Assign A, B, C and D using the project's four tracks. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
 3. **15 minutes** · Create a separate code repository. Download that project's CSV board, open it in a spreadsheet and copy the first four rows of work into [issues](.github/ISSUE_TEMPLATE/feature.md). The board lists owners and rotating reviewers. Split each package into smaller pull requests.
 4. **10 minutes** · Run through the fictional example by hand. Agree on the data passed between tracks, how missing information appears and one result that must never happen. Book the first demo.
 
@@ -17,7 +17,7 @@ Each person budgets 4–5 hours building, 1 hour reviewing and testing, and 1–
 
 | Week | Team deliverable | Evidence to collect |
 |---|---|---|
-| 1 | Shared contract and four independent prototypes | Twelve potential contacts and an example each owner can reproduce |
+| 1 | Shared contract and four independent prototypes | Twelve possible contacts and an example each owner can reproduce |
 | 2 | One path across all four components | A recorded demo, five interview attempts with outcomes and a go or stop decision |
 | 3 | Additional inputs and explicit error states | A fresh case written by another member for each track |
 | 4 | Integrated workflow with visible evidence | One unaided user session and the biggest source of confusion |
@@ -55,9 +55,7 @@ The first contract all four members should agree on is this comparison record. D
 
 Row numbers include the header as row 1. Required statuses are increase, decrease, unchanged, new, missing and needs_review. Records without a valid comparison must have null prices or percent where unknown.
 
-
-
-## First customer meeting
+## First customer meeting · MarginWatch example
 
 1. “When did you last discover a supplier price increase? How did you find it?”
 2. “Could you show us how you compare two fictional invoices using your current process?”

@@ -1,6 +1,10 @@
-[All projects](../README.md) / 05
+[All projects](../README.md) · [Team schedule](../START_HERE.md) · [CSV task board](../boards/05-repair-atlas.csv)
 
 # Repair Atlas · Search the right manual offline
+
+> **Rating 6.2/10** · Money 5 · Real use 6 · Finishable 7 · Success 5 · Edge 6 · Résumé 8
+>
+> A strong balance of useful, buildable and impressive, and the closest to a searchable document library. [Compare all 14](../SCORECARD.md)
 
 Two nearly identical devices display E7. One needs its calendar view restored, the other needs its labels restored. A confident answer from the wrong manual would waste time.
 
@@ -18,9 +22,7 @@ Check the four published queries. Add a stale manual revision, a mistyped model 
 
 Authorized manual pages → versioned offline index → model-scoped lookup → verified source view. Distribute a small fictional pack for the public demo.
 
-[Downloadable task board](../boards/05-repair-atlas.csv) · [Team schedule](../START_HERE.md) · [Launch playbook](../LAUNCH.md)
-
-Keep the same owner letter throughout. Each package includes tests, documentation and a partner review. Run the customer experiment alongside development, starting in week one.
+Keep the same owner letter throughout. Each package includes tests, documentation and a teammate review. Run the customer experiment alongside development, starting in week one.
 
 ### Weeks 1–2 · Working demo
 
@@ -67,3 +69,5 @@ Keep the same owner letter throughout. Each package includes tests, documentatio
 All prices are USD experiments. The examples show gross billings before costs and team time. No sales are assumed.
 
 **Portfolio artifact** · An offline demo showing correct retrieval, an ambiguity prompt and a deliberate refusal to substitute another model.
+
+[Launch checklist](../LAUNCH.md) · [Portfolio guide](../PORTFOLIO.md)

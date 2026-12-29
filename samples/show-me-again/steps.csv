@@ -1,0 +1,7 @@
+guide,app_version,step,tap,you_should_see
+Call Rosa,5,1,Tap the green Video button,A list of names
+Call Rosa,5,2,Tap Rosa,The word Calling
+Call Rosa,5,3,Tap the red button to finish,The home screen
+Call Rosa,6,1,Tap Calls,A list of names
+Call Rosa,6,2,Tap the camera beside Rosa,The word Calling
+Call Rosa,6,3,,The home screen
