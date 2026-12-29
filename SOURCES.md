@@ -38,6 +38,18 @@ Checked December 29, 2026 from vendor pages unless noted. Prices and plans chang
 | The Local Five | Social media groups and town calendars are free. [beehiiv](https://www.beehiiv.com/blog/beehiiv-pricing-2026) sends newsletters free for up to 2,500 subscribers. | Use a free sender. The value is choosing, checking and showing up every week. |
 | Front Door Check | [CheckView](https://wordpress.org/plugins/checkview/) tests WordPress forms on a schedule, and [Checkly](https://checklyhq.com/pricing.md) includes 1,000 browser checks a month in its free plan. | Sell setup, plain answers and the human-reply check to owners who would never configure these. |
 
+## Prices behind the newer plans
+
+Checked December 29, 2026. Several of these pages sell related services, so treat the prices as rough guides and get local quotes.
+
+| Plan | What we used | Source |
+|---|---|---|
+| Open Latch Monthly | Social media work for local businesses runs about $500 to $2,500 a month | [True Future Media](https://www.truefuturemedia.com/articles/social-media-management-pricing-local-businesses) |
+| Open Latch Monthly | About 25 to 40 cold calls for one meeting. We guessed that one meeting in four buys. | [Skipcall](https://skipcall.io/en/blog/cold-calling-for-marketing-agencies) |
+| Move-Out Crew | A one-bedroom move-out clean averages about $185 | [LatestCost](https://latestcost.com/empty-apartment-cleaning-prices-move-cleaning-costs/) |
+| Move-Out Crew | New two-person crews near Towson list about $198 to $216 for two hours | [U-Haul Moving Help](https://www.uhaul.com/MovingHelp/Towson-MD/1/Results/) |
+| Move-Out Crew | Loading for a fee is part of Maryland's definition of moving services | [Commercial Law 14-3101](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gcl&section=14-3101) and the [state licensing page](https://labor.maryland.gov/license/hgm/) |
+
 ## Engineering references
 
 | Project | Starting point | Question to investigate |
