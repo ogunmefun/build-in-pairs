@@ -2,6 +2,8 @@
 
 # Open Latch · The numbers and the delivery plan
 
+This page models the initial service business. The [expanded platform scenarios](OPEN_LATCH_PLATFORM.md#subscription-scenarios) assume additional capabilities and higher prices that still need buyer validation.
+
 **The short version:** in a middling first year we'd expect about $4,700 in sales and $430 each for seven people. That's pocket money and good experience, not seven jobs. The way to improve it is to find customers faster, not to add features.
 
 **These are guesses, not a forecast.** Nobody has bought anything yet, and earning nothing is possible too. Replace every number here with a real one as soon as you have it.

@@ -2,6 +2,8 @@
 
 # Open Latch · Three offers, one business
 
+**Working name only.** [Explore the six-month platform plan](OPEN_LATCH_PLATFORM.md) for a team of 4–7, including the booking workflow, engineering responsibilities and proposed subscription tiers.
+
 **The short version:** we help small home-service companies stop losing customers online. Check whether customers can reach them, fix the page if it's broken, then show a price range so people don't leave.
 
 This joins [Front Door Check](projects/14-front-door-check.md), the website job in our [first client plan](FIRST_CLIENT.md) and [Ballpark](projects/02-ballpark.md). The same owner can need all three, so one conversation can lead to more than one job.
