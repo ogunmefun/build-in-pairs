@@ -4,7 +4,7 @@
 
 **The short version:** none of these six plans replaces a job in a middling first year. With seven people, the two newer plans average about $170 to $215 a month each, and the older four about $20 to $35. You could also earn nothing. Nobody puts in money, so what you'd lose is time.
 
-**These are guesses, not a forecast.** Nobody has bought anything yet. Prices and hours come from each plan's page. Customer numbers, selling time and building time are our guesses, so replace them with real ones as soon as you can.
+**These are guesses, not a forecast.** Nobody has bought anything yet. Prices and hours come from each plan's page. Customer numbers, selling time and building time are our guesses, so replace them with real ones as soon as you can. [Download the spreadsheets](spreadsheets/README.md) to try your own.
 
 ## The six plans side by side
 

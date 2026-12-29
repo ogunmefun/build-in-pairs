@@ -24,7 +24,7 @@ Published prices for social media work alone run about [$500 to $2,500 a month](
 
 ## What the first year could look like
 
-This is for seven people, before personal tax, after costs and 10% for the team fund.
+This is for seven people, before personal tax, after costs and 10% for the team fund. [Try your own numbers](spreadsheets/open-latch-monthly.xlsx).
 
 | | Slow | Middle | Good |
 |---|---|---|---|
