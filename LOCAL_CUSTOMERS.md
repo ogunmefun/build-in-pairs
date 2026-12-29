@@ -12,8 +12,8 @@ Bowie and Towson are about [36 miles apart](https://www.meetways.com/info/drivin
 
 | | Bowie · Prince George's County | Towson · Baltimore County |
 |---|---|---|
-| **Business group** | [Greater Bowie Chamber](https://www.greaterbowiechamber.org/membership). [Student membership is listed at $75 a year](https://www.greaterbowiechamber.org/pricing-plans/plans-pricing) for high school and full-time undergraduate students. | [Towson Chamber](https://www.towsonchamber.com/about), representing more than 350 businesses. Ask about breakfasts and guest rules. |
-| **Free help** | [Bowie State's Entrepreneurship Innovation Center](https://bowiestate.edu/academics/special-programs/entrepreneurship-innovation-center/community-and-networking.php). Its membership is for Bowie State students. | [StarTUp at the Armory](https://www.towson.edu/startup/co-working.html), with free co-working on weekdays and no Towson University connection needed. |
+| **Business group** | [Greater Bowie Chamber](https://www.greaterbowiechamber.org/membership). Ask about guest events and current dues. | [Towson Chamber](https://www.towsonchamber.com/about), representing more than 350 businesses. Ask about breakfasts and guest rules. |
+| **Free help** | Ask a local library about business workshops open to the public. | [StarTUp at the Armory](https://www.towson.edu/startup/co-working.html), with free co-working on weekdays and no Towson University connection needed. |
 | **Meet shop owners** | [Shop Local Bowie](https://marylandwbc.org/shop-local-bowie-1st-anniversary/) at Bowie Town Center, a shop for new small businesses | The streets around Allegheny Avenue, on a quiet weekday morning |
 | **Meet older adults** | [Bowie Senior Center](https://search.marylandaccesspoint.211md.org/search/aedc5499-c516-54d3-8483-e141e30eb590), 301-809-2300. Call before you visit. | [Bykota Senior Center](https://www.baltimorecountymd.gov/departments/aging/centers/bykota), 410-887-3094. Ask for permission first. |
 | **Seasonal crowds** | [Bowie Farmers Market](https://cpo.soar.com/articles/7753711/Bowie-Farmers-Market-season-announced-runs-May-17Oct-25), Saturdays from May to October in a recent season | Towson Farmers Market, the Towsontown Spring Festival in early May and Winterfest in November and December |
@@ -52,7 +52,7 @@ Use three to start: **Google Maps to find people, a shared spreadsheet to rememb
 
 These are targets to aim for, not predictions. If 15 good conversations produce no interest, change the customer or the offer before you contact 100 more people.
 
-**What to say in person:** “Hi, we're a small student team here in [Bowie/Towson]. We're asking owners one question: when did you last lose a customer because something online didn't work? We're not selling anything today.” Then keep that promise.
+**What to say in person:** “Hi, we're a four-person software team here in [Bowie/Towson]. We're asking owners one question: when did you last lose a customer because something online didn't work? We're not selling anything today.” Then keep that promise.
 
 **What to send:** “Hi [name], [person] suggested I write to you. I noticed [one specific, true thing]. We made a two-minute demo that might help. Would Tuesday or Thursday morning suit you? If not, no problem, and I won't keep emailing.”
 
