@@ -26,7 +26,7 @@ I use both, and connecting them takes a few minutes. Think of each one as a very
 | 4. Give it a job | Pick the repo, describe one small task and press Enter | Choose **Start a new task** and describe one small task |
 | 5. Check its homework | Read the changes, then click **Create PR** | Read the changes, then ask it to open a pull request |
 
-Buttons move around, so if yours don't match, trust the official [Claude guide](https://code.claude.com/docs/en/web-quickstart) or [Codex guide](https://learn.chatgpt.com/docs/environments/cloud-environments) over me. I checked these steps in December 2026.
+Buttons move around, so if yours don't match, trust the official [Claude guide](https://code.claude.com/docs/en/web-quickstart) or [Codex guide](https://learn.chatgpt.com/docs/environments/cloud-environments) over me. These steps matched the official docs in December 2026.
 
 **The one file I'd add first.** Put a file named `AGENTS.md` in the main folder of your repo. Codex reads it, and so does Claude [as long as there's no `CLAUDE.md`](https://code.claude.com/docs/en/memory#agents-md). It saves you from explaining your project from scratch every single time. Steal this one:
 
