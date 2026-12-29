@@ -10,7 +10,7 @@ Everything happening in town is online somewhere: the library page, a council PD
 
 ## Where the idea comes from
 
-[Naptown Scoop](../SOURCES.md#where-the-borrowed-ideas-came-from) covers Annapolis, Maryland. It started in 2020 and reportedly made about $200,000 in 2023, mostly from ads. That took years and [about $12,000 to $15,000 in ads](../WHAT_WORKS.md#local-ideas-that-made-money), so don't quit school. **Our spin** is five items at most, a source link on every one, a large-print page for older readers and software that catches duplicates and conflicting times before readers do.
+[Naptown Scoop](../SOURCES.md#where-the-borrowed-ideas-came-from) covers Annapolis, Maryland. It started in 2020 and reportedly made about $200,000 in 2023, mostly from ads. That took years and [about $12,000 to $15,000 in ads](../WHAT_WORKS.md#local-ideas-that-made-money), so don't count on it for rent. **Our spin** is five items at most, a source link on every one, a large-print page for older readers and software that catches duplicates and conflicting times before readers do.
 
 Write your own summary and link to the original. Don't copy articles, photos or another newsletter's style.
 
@@ -24,7 +24,7 @@ The sample issue has two ready items and one sponsor. It must not pad itself to 
 
 ## Getting the first customers
 
-**Who to approach** · Readers come first, **found online** in neighborhood groups, town pages and student chats that allow it. Look for the first sponsor among local businesses already running ads.
+**Who to approach** · Readers come first, **found online** in neighborhood groups, town pages and group chats that allow it. Look for the first sponsor among local businesses already running ads.
 
 **Public launch** · Publish the first issue in week one, even if only 20 people read it. Post one useful item with a signup link, and ask every reader to forward the issue to one neighbor.
 
@@ -40,7 +40,7 @@ All prices are USD experiments, before costs and team time. No sales are assumed
 
 ## Ground rules
 
-- Email only people who signed up. Every issue needs an unsubscribe link and a valid postal address, so ask a campus office about a mailbox before using a home address.
+- Email only people who signed up. Every issue needs an unsubscribe link and a valid postal address, so get a PO box before using a home address.
 - Label anything paid, every time.
 - Fix mistakes in public and quickly.
 - Leave out private people, rumors and crime gossip. Being useful beats being first.
