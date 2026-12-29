@@ -34,7 +34,7 @@ Reproduce the four sample ranges and refuse to price J5. Report that three of th
 
 **Next sale** · Test $25 a month for one pricing change and a short report on requests received, capped at 20 minutes. Ten customers would bill $250 a month. Offer a second service for $100.
 
-**Realistic first year** · See [what this could earn, and what each person puts in](../REALISTIC_NUMBERS.md).
+**Realistic first year** · See [what this could earn](../REALISTIC_NUMBERS.md). Nobody puts in money.
 
 **Decision rule** · Show the sample to ten owners. Continue if two pay for setup and one still uses it after a month. Stop if owners won't share how they price, because you'd only be guessing.
 

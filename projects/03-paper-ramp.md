@@ -43,7 +43,7 @@ Match the expected answers and don't flag the address line, which is fine. Then 
 
 **Next sale** · Quote document repairs by the page after timing a sample. Test $60 a month to check new pages and documents, capped at one hour.
 
-**Realistic first year** · See [what this could earn, and what each person puts in](../REALISTIC_NUMBERS.md).
+**Realistic first year** · See [what this could earn](../REALISTIC_NUMBERS.md). Nobody puts in money.
 
 **Decision rule** · Talk to ten offices. Continue if three want a written offer and two pay. If they already have an accessibility vendor, offer to take the document backlog instead.
 

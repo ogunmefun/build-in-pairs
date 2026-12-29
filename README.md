@@ -39,7 +39,7 @@ Every single project here scores at least **8.0 out of 10** with us. We cut the 
 
 We don't need a completely original idea. Most of these already work somewhere else, and we [credit where they came from](SOURCES.md#where-the-borrowed-ideas-came-from). No copied code, wording or branding.
 
-**Before you choose,** read [what a first year could really look like](REALISTIC_NUMBERS.md) for four of these plans, including what each person puts in.
+**Before you choose,** read [what a first year could really look like](REALISTIC_NUMBERS.md) for four of these plans. Nobody puts in money.
 
 **Want one bigger idea?** [Open Latch](OPEN_LATCH.md) joins Front Door Check, a website fix and Ballpark into one business for home-service companies. You still sell one step at a time. Read [the realistic numbers](OPEN_LATCH_NUMBERS.md) before you choose it.
 
