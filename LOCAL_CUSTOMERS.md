@@ -8,7 +8,7 @@
 
 ## Start with one town
 
-Bowie and Towson are about [36 miles apart](https://www.meetways.com/info/driving-time/Bowie,%20Maryland/Towson,%20Maryland), roughly 50 minutes in light traffic and over an hour at rush hour. They are also in different counties. Start where most of your team lives or studies. Add the other town after three paying customers.
+Bowie and Towson are about [36 miles apart](https://www.meetways.com/info/driving-time/Bowie,%20Maryland/Towson,%20Maryland), roughly 50 minutes in light traffic and over an hour at rush hour. They are also in different counties. Start where most of your team lives. Add the other town after three paying customers.
 
 | | Bowie · Prince George's County | Towson · Baltimore County |
 |---|---|---|
@@ -58,7 +58,7 @@ These are targets to aim for, not predictions. If 15 good conversations produce 
 
 ## How outreach works
 
-Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. The [weekly rotation](TEAM_MONEY.md#how-the-work-is-divided) is set up for seven people.
+Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. The [weekly rotation](TEAM_MONEY.md#how-the-work-is-divided) works for four to seven people.
 
 | Job | What they do that week | Weekly goal |
 |---|---|---|
@@ -69,7 +69,7 @@ Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. T
 
 **Try these in order.** Move down the list only when the one above runs dry.
 
-1. **Online introductions** from family, professors, bosses and customers.
+1. **Online introductions** from family, friends, past bosses and customers.
 2. **Personal messages** that mention something real about that business.
 3. **Helpful posts and short clips** in local groups that allow them.
 4. **Video calls for groups**, such as a free 20-minute session for a chamber.

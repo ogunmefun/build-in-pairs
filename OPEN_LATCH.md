@@ -2,7 +2,7 @@
 
 # Open Latch · Three offers, one business
 
-**Working name only.** [Explore the six-month platform plan](OPEN_LATCH_PLATFORM.md) for a team of 4–7, including the booking workflow, engineering responsibilities and proposed subscription tiers.
+**Working name only.** [Explore the six-month platform plan](OPEN_LATCH_PLATFORM.md) for a team of 4–7, including the booking workflow and who builds what.
 
 **The short version:** we help small home-service companies stop losing customers online. Check whether customers can reach them, fix the page if it's broken, then show a price range so people don't leave.
 
@@ -58,7 +58,7 @@ Build them in that order. You can start selling the check while the rest is unfi
 | **Pricer** | The pricing interview, the rules and the test on past jobs |
 | **Owner contact** | Introductions, offers and follow-up |
 
-Four people can run this with one job each. With five to seven, add [testing, content and organizing](TEAM_ROLES.md#pick-your-seat) in that order. Put only one or two people on each customer and have the others find the next one.
+Four people can run this with one job each. With five to seven, add [testing, content and organizing](TEAM_ROLES.md#pick-your-seat) in that order. Put only one or two people on each customer and have the others find the next one. These jobs cover your first sales. The [six-month plan](OPEN_LATCH_PLATFORM.md#engineering-ownership-for-47-people) shows how the building work splits later.
 
 ## Getting the first customer
 

@@ -4,7 +4,7 @@
 
 **Before you begin** · [Connect Claude and Codex through GitHub](CONNECT.md) and try a first handoff with your team.
 
-**7 software projects for a team of seven in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
+**7 software projects for a team of four to seven in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
 
 [Compare all 7 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find customers online](FIND_ONLINE.md) · [Bowie and Towson](LOCAL_CUSTOMERS.md) · [Who does what](TEAM_ROLES.md) · [Agree on money](TEAM_MONEY.md)
 
@@ -24,7 +24,7 @@
 
 Bring two ideas to the first meeting. Name a potential buyer for each, decide what you can demonstrate in two weeks and choose one project together. We find customers online first, so start with [the online plan for each project](FIND_ONLINE.md#one-online-plan-for-each-project). Then read the [Bowie and Towson guide](LOCAL_CUSTOMERS.md) and the [launch playbook](LAUNCH.md).
 
-Every rated project here scores at least **8.0 out of 10** with us. We cut the rest, because seven people deserve better than a list with filler in it. Open Latch joins three offers into one business, so we'll rate it after the first 15 conversations with owners.
+Every rated project here scores at least **8.0 out of 10** with us. We cut the rest, because nobody needs a list with filler in it. Open Latch joins three offers into one business, so we'll rate it after the first 15 conversations with owners.
 
 | Project | What it does | Who pays | Offer to test | Rating |
 |---|---|---|---|---|
@@ -63,7 +63,7 @@ Before choosing, check [the free and established tools you would be up against](
 
 ## What your team can accomplish
 
-Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 504–672 team hours for all seven of us, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
+Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 288–384 team hours for four people and 504–672 for seven, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
 
 ## What to ship
 

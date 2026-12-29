@@ -15,33 +15,21 @@ Help small home-service businesses find out where inquiries disappear, repair th
 
 ## What to charge
 
-Start with the [existing pilot menu](OPEN_LATCH_NUMBERS.md). It tests a $120 check, a $500 page and a $250 estimator, with optional $40 or $65 monthly service. The following alternatives are experiments for different scopes. Pick one written offer per customer and avoid billing twice for overlapping work.
+Use [one price list](OPEN_LATCH_NUMBERS.md#prices-and-packages) everywhere: $120 for a check, $500 for a fix, $250 for a price range, then $40 or $65 a month. Give each customer one written offer, and never bill twice for the same work.
 
-| Alternative one-time offer | Price to test | Scope boundary |
-|---|---:|---|
-| Introductory audit | $99 | One contact path and a written finding |
-| Repair and optimization | $250–750 | One agreed fault, retest and handoff |
-| Complete website | $750–2,000 | Agreed pages, mobile layout, launch and booking integration |
-| Custom estimator | $500–1,500 | Owner-specific rules, historical comparisons and exception handling |
+**Bigger jobs** · Quote a larger website or a complex estimator separately, after you've timed the small version.
 
-| Proposed monthly tier | Per business | What would justify it |
-|---|---:|---|
-| Monitoring | $49 | Scheduled checks, alerts and a monthly report |
-| Booking | $99 | Monitoring plus scheduling and approved follow-ups |
-| Complete | $199 | Booking plus estimator maintenance, inquiry dashboard and conversion reports |
+**Higher monthly prices** · Wait until three customers have paid to renew and the extra features exist. Then ask those three what more would be worth paying for. Don't quote a price for something you haven't built.
 
-Set support limits and pass-through messaging costs in writing. Offer the higher tier only when a buyer needs the extra work and the team can deliver it.
+## What monthly income could look like
 
-## Subscription scenarios
+These come from our [first-year guesses](OPEN_LATCH_NUMBERS.md#a-realistic-first-year), before costs and tax.
 
-| Active customers all paying $199 | Monthly gross | Annualized gross |
-|---:|---:|---:|
-| 5 | $995 | $11,940 |
-| 15 | $2,985 | $35,820 |
-| 30 | $5,970 | $71,640 |
-| 50 | $9,950 | $119,400 |
+| By month 12 | Slow | Middle | Good |
+|---|---:|---:|---:|
+| Monthly income for the whole team | $74 | $169 | $453 |
 
-These figures assume the same customers pay for 12 months. They exclude acquisition time, cancellations, hosting, support, fees, taxes and team compensation. A mixed example is more useful for planning. Ten monitoring accounts, four booking accounts and one complete account generate **$1,085/month**, compared with $2,985 if all 15 bought the highest tier. At seven equal shares that mixed total is $155 each before expenses. Use [team money](TEAM_MONEY.md) to agree on actual distributions.
+**A goal for later** · Fifteen customers at $65 would bring in $975 a month and take about 12.5 hours of work. That's $243.75 each for four people or $139.28 each for seven, before costs. If 40% of customers take a monthly plan, you'd need about 38 customers to get there, and more once some cancel.
 
 ## Six-month roadmap
 
@@ -50,8 +38,8 @@ These figures assume the same customers pay for 12 months. They exclude acquisit
 | 1 | Show the fictional broken-form demo. Interview 15 owners in one trade. Offer a paid check. | Record objections and seek one paying buyer. If nobody buys, revisit the offer. |
 | 2 | Deliver a scoped repair and a booking integration where needed. | Verify receipt with the owner, measure combined staff hours and ask for a repeat check. |
 | 3 | Build one estimator for one service using approved historical jobs. | Review misses with the owner and route unsupported jobs to manual pricing. |
-| 4 | Combine inquiry status, estimated range and booking status in a small dashboard. | Demonstrate isolation between two fictional companies, including exports and background tasks, before adding real accounts. |
-| 5 | Offer a recurring service to existing buyers. Track support minutes and cancellations. | Require a paid renewal before investing in subscription automation. |
+| 4 | Offer the monthly plan to existing buyers. Do the checks and reports by hand. Track support minutes and cancellations. | Require at least one paid renewal before building any software for it. |
+| 5 | If customers renewed, put inquiry status, price range and booking status in one small dashboard. If they didn't, spend the month finding out why. | Prove that two fictional companies can't see each other's data, including exports and background tasks, before adding real accounts. |
 | 6 | Repeat onboarding with another business and compare delivery costs. | Expand to a second trade only if the first can be served reliably at a positive return. |
 
 ## Engineering ownership for 4–7 people
@@ -65,6 +53,8 @@ These figures assume the same customers pay for 12 months. They exclude acquisit
 | E | Inquiry management, scheduling and reminders | Duplicate booking and cancellation tests |
 | F | Infrastructure, security and reliability | A recovery rehearsal and rollback instructions |
 | G | Analytics, reporting and customer acquisition tools | A report that reconciles inquiries with confirmed bookings |
+
+Sign-in, a database and the dashboard wait until month 5. Until then, those owners test, write rules by hand and help with sales.
 
 With four people, A also handles G, B covers F, C covers E and D leads owner interviews. At five, assign E separately. At six, split out F. At seven, split out G. Rotate sales calls and peer reviews. A small client delivery should use only the staff it needs.
 

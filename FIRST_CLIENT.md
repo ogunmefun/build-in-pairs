@@ -47,7 +47,7 @@ Settle these in the first week. This is a checklist for teams in the US, not leg
 | C | Preview, deployment and rollback | Document handoff | 3 |
 | D | Booking link, test cases and demo | Outreach and follow-up | 4 |
 
-At 16 combined hours and $20 in direct costs, $500 leaves $480 before tax, or **$30 per team hour**. Split equally after 10% goes to a [team fund](TEAM_MONEY.md), that's $61.71 each for seven people. Put only the people you need on the job and have the others find the next one. Include failed sales calls, revisions and support in your actual hours. Spending 300 hours for that one sale would reduce the return to $1.60 per hour.
+At 16 combined hours and $20 in direct costs, $500 leaves $480 before tax, or **$30 per team hour**. Split equally after 10% goes to a [team fund](TEAM_MONEY.md), that's $108 each for four people or $61.71 each for seven. Put only the people you need on the job and have the others find the next one. Include failed sales calls, revisions and support in your actual hours. Spending 300 hours for that one sale would reduce the return to $1.60 per hour.
 
 Keep the first delivery small. Follow the [12-week schedule](START_HERE.md) for a real product, and reuse parts from client jobs only if several buyers have the same problem. Record shared development time separately and include it when evaluating total returns.
 

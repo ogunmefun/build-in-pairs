@@ -1,10 +1,10 @@
 [All projects](README.md) · [First team meeting](START_HERE.md) · [Split the money](TEAM_MONEY.md) · [Find customers](LOCAL_CUSTOMERS.md)
 
-# Who does what, with seven people
+# Who does what, with four to seven people
 
-**The short version:** every project has four tracks, A to D. Four people own one track each. The other three test, make content and keep us organized. One name goes on every job, because “we'll all do it” means nobody will.
+**The short version:** every project has four tracks, A to D. Four people own one track each. Anyone else tests, makes content or keeps us organized. One name goes on every job, because “we'll all do it” means nobody will.
 
-The name Studio Four still fits. It's four tracks, and seven people to carry them.
+The name Studio Four still fits. It's four tracks, however many people carry them.
 
 ## Pick your seat
 
@@ -26,7 +26,14 @@ Automations and AI tools don't get their own seat. Back end builds them and Test
 
 Got two front-end people and no designer? Fine. Put them both on it and let one learn design. Never leave **Back end** or **Customers** empty.
 
-**If the team changes size** · With five or six, combine Testing with Content or Organizer. With eight, add a second customer person. We wouldn't go past eight.
+## Fill the seats for your team size
+
+| People | Seats |
+|---|---|
+| **4** | Front end · Back end · Design and testing · Customers and organizing |
+| **5** | Front end · Back end · Design · Customers · Testing and organizing |
+| **6** | The five above, plus Content |
+| **7** | Front end · Back end · Design · Customers · Testing · Content · Organizer |
 
 ## Match skills to the four tracks
 
@@ -44,12 +51,12 @@ The letters match each project's task board. Two people can share a track, but o
 
 If one person owns two tracks, start with the earlier letter and ask for help on the other.
 
-## Work as two crews
+## Six or seven people: work as two crews
 
-Seven people in every conversation is a meeting, not a team. Split like this:
+With four or five, stay as one team. With six or seven, everyone in every conversation is a meeting, not a team. Split like this:
 
 - **Build crew, four people** · Front end, back end, design and testing. They keep one demo working.
-- **Customer crew, three people** · Customers, content and organizer. They bring back real problems and real offers.
+- **Customer crew, everyone else** · Customers, content and organizer. They bring back real problems and real offers.
 
 The weekly sales jobs still [rotate through everyone](TEAM_MONEY.md#how-the-work-is-divided), so builders hear from customers too. The customer crew coaches.
 
