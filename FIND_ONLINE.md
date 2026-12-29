@@ -100,6 +100,56 @@ Give one point for each yes. **Message the fours and fives first.** Drop anythin
 4. Can you reach the owner or manager directly?
 5. Does someone on your team know them, their street or their trade?
 
+## Five reasons to reach out this week
+
+Start with a recent public announcement from the business itself. Check the date and replace every bracketed detail before sending. Pick one idea for your next five conversations.
+
+### 1. A shop opens a second location
+
+**Front Door Check** · Look for a grand opening in Bowie or Towson. A useful question for the owner is whether each branch gets the right inquiries.
+
+> Congrats on opening in [neighborhood]. When someone requests an appointment online, how do you tell which location got the message? I can show you a two-shop example in a minute. Would that help before opening day?
+
+If they want a check, agree in writing on the locations, test messages, recipients and price before submitting anything. Never book a real appointment.
+
+### 2. A vendor announces a market appearance
+
+**Automation Studio** · Look for a vendor taking preorders in comments. Offer a simple pickup page for one event.
+
+> I saw your [market] post asking customers to comment with their flavor and pickup time. How do you keep track of changes? I have a sample pickup list for a fictional bakery. Want to see it?
+
+Show how one changed order updates the packing list. Ask whether the vendor would pay to use it at the next market before building anything custom.
+
+### 3. A league opens registration
+
+**Sports League** · Contact the organizer through the league’s public business channel. Use fictional teams and fields.
+
+> I saw registration opened for [season]. When rain closes a field, how long does it take to get a revised schedule to coaches? Could I show you how we’d handle one closure in a sample schedule?
+
+Ask the organizer to name the hardest constraint. Demonstrate it live, then offer a paid setup for one division.
+
+### 4. A contractor announces a seasonal service
+
+**Ballpark** · Find a specific offer such as spring cleanup. Look for the question customers keep asking under the post.
+
+> I noticed people asking about [service] prices on your [date] post. Which two details change the estimate most? I’m testing a phone calculator that shows a rough range and tells people when to call. Would you try one example?
+
+Use fictional rates. Ask the contractor which jobs should always go straight to a conversation before quoting a pilot.
+
+### 5. A venue publishes a new monthly calendar
+
+**Big Print Calendar** · Reach out to the person who publishes the schedule while there’s still time to prepare next month’s edition.
+
+> I saw [venue] just posted the [month] calendar. When an event moves, does someone have to redo the print version by hand? I can show how one edit updates both a phone view and a large-print sheet. Would that save you time?
+
+Show a room change on a fictional calendar. Ask who approves the printed copy and offer a one-month trial at an agreed price.
+
+### Decide whether to repeat it
+
+Use five spots in the existing two-week plan. Assign one teammate per prospect and keep the tracker private. Log the announcement, the question you asked, replies that confirm a problem, demos, written offers, paid jobs and total hours. Respect a decline immediately.
+
+If nobody recognizes the problem, change the audience or question. If people confirm it but decline a demo, ask what they use today. If demos lead to interest, quote one small job with a delivery date. Count a sale only when money arrives.
+
 ## What to send
 
 Keep it under 80 words, with one true detail and one easy question. Send it yourself, one at a time. For email, put your team's postal address under your name. A registered PO box counts.
