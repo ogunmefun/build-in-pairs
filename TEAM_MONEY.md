@@ -35,7 +35,7 @@ This is a starting point for a conversation, not legal or tax advice.
 
 These are examples, not forecasts. The person who finds the customer gets the same share as the person who writes the code. Selling is work, and so is fixing a bug at midnight.
 
-**Before the first sale,** agree on [what each person puts in](REALISTIC_NUMBERS.md#what-each-person-puts-in) and how they get it back.
+**Nobody puts in money to join.** Costs [come out of sales](REALISTIC_NUMBERS.md#nobody-puts-in-money), not out of anyone's pocket.
 
 ## How the work is divided
 
