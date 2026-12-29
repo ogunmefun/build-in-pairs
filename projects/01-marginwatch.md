@@ -1,4 +1,4 @@
-[All projects](../README.md) / 01
+[All projects](../README.md) · [Team schedule](../START_HERE.md) · [CSV task board](../boards/01-marginwatch.csv)
 
 # MarginWatch · Catch a quiet price increase
 
@@ -22,9 +22,7 @@ Meet all six [fixture expectations](../samples/README.md#marginwatch). Shuffle b
 
 CSV import, used locally → validated case quantities → supplier-scoped comparison → printable spending report. Preserve file and line references throughout.
 
-[Downloadable task board](../boards/01-marginwatch.csv) · [Team schedule](../START_HERE.md) · [Launch playbook](../LAUNCH.md)
-
-Keep the same owner letter throughout. Each package includes tests, documentation and a partner review. Run the customer experiment alongside development, starting in week one.
+Keep the same owner letter throughout. Each package includes tests, documentation and a teammate review. Run the customer experiment alongside development, starting in week one.
 
 ### Weeks 1–2 · Working demo
 
@@ -71,3 +69,5 @@ Keep the same owner letter throughout. Each package includes tests, documentatio
 All prices are USD experiments. The examples show gross billings before costs and team time. No sales are assumed.
 
 **Portfolio artifact** · A side-by-side arithmetic audit and a test showing that switching unit representations preserves cost.
+
+[Launch checklist](../LAUNCH.md) · [Portfolio guide](../PORTFOLIO.md)

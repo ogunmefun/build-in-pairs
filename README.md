@@ -4,6 +4,12 @@
 
 **Start with [the first $500 client plan](FIRST_CLIENT.md).** It includes a seven-day outreach schedule, a written offer, delivery limits and the math behind splitting the money four ways. Every project has four technical roles, 16 work packages, a task board and a sales experiment. Prices are proposals to test, not recorded earnings.
 
+**New here? Do these three things.**
+
+1. Skim the [scorecard](SCORECARD.md) and pick two projects you'd enjoy.
+2. Watch the [16-second demo](#the-one-id-start-with-front-door-check) below, then open one [project brief](projects/14-front-door-check.md).
+3. Bring both picks to the [45-minute first meeting](START_HERE.md) and leave with one.
+
 **Comparing ideas?** The [scorecard](SCORECARD.md) rates all 14 on money, real use, finishing, success, edge and résumé value.
 
 [Connect Claude or Codex](#my-blueprint-plug-claude-or-codex-into-your-github) · [Start here](START_HERE.md) · [Find customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Launch playbook](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
@@ -72,9 +78,11 @@ We don't need a completely original idea. These three already work somewhere els
 
 **[Front Door Check](projects/14-front-door-check.md) scores 8.0 and needs no audience, event or price list to demo.** A customer fills in a contact form, sees “Thanks!” and the message goes nowhere. The owner never finds out. Your team tests the form, booking link and phone number on a schedule, checks whether a person ever replied, and tells the owner in plain English.
 
+![Two fictional shops receive the same message and both say thanks. The first owner's inbox shows the message. The second owner's inbox is empty.](docs/front-door-check-demo.gif)
+
 - **Why owners may care** · In a [2024 vendor study of 225 businesses](SOURCES.md#evidence-worth-looking-at), 42% of website inquiries got no response and almost 5% of forms were broken.
 - **What to sell** · $120 for the first check, then $40 a month. Those are prices to test, not promises.
-- **Try it now** · The [practice shops](samples/README.md#front-door-check) run on your own computer. One of them lies to its customers. Go catch it.
+- **Try it now** · The [practice shops](samples/README.md#front-door-check) run on your own computer. Click **Code**, then **Download ZIP** on this page and follow the steps there. One shop lies to its customers. Go catch it.
 - **What comes next** · When you find something broken, [Automation Studio](projects/07-automation-studio.md) is the repair job.
 
 ## Five ideas that make life easier for older adults
@@ -131,7 +139,7 @@ Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours 
 4. One short decision record per person explaining a trade-off and a rejected alternative.
 5. A customer experiment with an honest outcome. A refusal can save weeks of work.
 
-[Working together](CONTRIBUTING.md) · [Portfolio and résumé guide](PORTFOLIO.md) · [Sources and data boundaries](SOURCES.md) · [Starter examples](samples/README.md)
+[Working together](CONTRIBUTING.md) · [Portfolio and résumé guide](PORTFOLIO.md) · [Sources and data boundaries](SOURCES.md) · [Starter examples](samples/README.md) · [What we tested](TESTING.md)
 
 ## Keep the first version affordable
 

@@ -35,6 +35,9 @@ Checked December 29, 2026 from vendor pages unless noted. Prices and plans chang
 | Story Keeper | [Storyworth](https://welcome.storyworth.com/storyworth-pricing) starts at $69 for a year of prompts and a printed book. | Sell the in-person conversation and a quick finish. |
 | Big Print Calendar | [Golden Carers](https://www.goldencarers.com/activity-redirect/4857) offers a free printable activity calendar. | Sell the conflict check and one entry for print, web and messages. |
 | Scam Pause | [Bitdefender Scamio](https://www.bitdefender.com/en-us/consumer/scamio) is a free checker that needs an account. | Keep your checker free and charge venues for the workshop. |
+| Automation Studio | [Square](https://squareup.com/us/en/online-store/plans) has a free website builder, and [Square Appointments](https://squareup.com/us/en/appointments/pricing) has a free plan with a booking site. Payment fees apply. | Sell the finished job and the handoff. Use the free tool if it suits the owner. |
+| QueueLab | [7shifts](https://www.capterra.com/p/123038/7shifts-Restaurant-Scheduling/pricing/) lists sales forecasting and labor budgeting from $39.99 a month, according to Capterra. | Don't sell scheduling. Sell one clear answer about one rush. |
+| Repair Atlas | [Google's notebook tool](https://support.google.com/notebooklm/answer/16269187), known as NotebookLM, answers questions about files you upload. | Sell lookups that work offline, match the exact model and refuse to guess. |
 | MarginWatch | [MarginEdge](https://www.marginedge.com/pricing) includes price alerts and lists $350 per location per month. | There may be room below it for kitchens that only need price checks. |
 
 ## Engineering references

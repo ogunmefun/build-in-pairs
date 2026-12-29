@@ -1,6 +1,6 @@
 [All projects](../README.md) · [Team schedule](../START_HERE.md) · [CSV task board](../boards/09-league-desk.csv)
 
-# Sports League Management
+# Sports League · Fix the schedule when a field closes
 
 > **Rating 5.5/10** · Money 5 · Real use 6 · Finishable 7 · Success 5 · Edge 3 · Résumé 7
 >

@@ -1,6 +1,8 @@
 # Starter data and expected results
 
-All examples here are fictional. Use these as shared acceptance checks, then have each partner write a fresh case the other hasn’t seen. These are expected outputs for future applications.
+All examples here are fictional. Use these as shared acceptance checks, then have each teammate write a fresh case the others haven’t seen. These are the answers your app should give.
+
+Want proof that the numbers are right? Run `python tools/check_guide.py` from the main folder. It needs only Python and reworks the calculated answers below.
 
 ## MarginWatch
 
@@ -14,6 +16,22 @@ Compare [before](marginwatch/before.csv) with [after](marginwatch/after.csv). Li
 | North | SAUCE-03 | 5 → 5 | needs_review · volume versus mass |
 | North | SALT-04 | 6 → absent | missing |
 | South | TEA-05 | absent → 6 | new |
+
+## Automation Studio
+
+Build the page from [the services](automation-studio/services.csv). Show P1, P2 and P3. Hide P4 because it is no longer offered. Hold P5 back because it has no price, and ask the owner.
+
+Then replay [the date requests](automation-studio/requests.csv) against [the unavailable dates](automation-studio/unavailable.csv).
+
+| Request | Expected result |
+|---|---|
+| R1 | sent to the owner |
+| R2 | ignored · same tap as R1, so the owner gets one request |
+| R3 | not sent · that date is booked, offer another |
+| R4 | not sent · that package is no longer offered |
+| R5 | sent to the owner |
+
+“Sent” means requested, not booked. The owner still confirms.
 
 ## QueueLab
 
@@ -95,7 +113,7 @@ The address line passes at about 7 to 1 and must not be flagged. A clean tool re
 
 ## Front Door Check
 
-Start [the practice shops](front-door-check/practice_shop.py) with `python samples/front-door-check/practice_shop.py`, then open http://127.0.0.1:8014/. It needs only Python, runs on your computer alone and never sends real email. We checked all four results with a real browser.
+Start [the practice shops](front-door-check/practice_shop.py) with `python samples/front-door-check/practice_shop.py`, then open http://127.0.0.1:8014/ in your browser. If `python` isn't found, try `python3` on a Mac or `py` on Windows. It needs only Python, runs on your computer alone and never sends real email. Your code can read the same inbox at `/inbox.json`.
 
 | Shop | What the customer sees | What reaches the inbox | Result for the owner |
 |---|---|---|---|

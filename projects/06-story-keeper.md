@@ -10,7 +10,7 @@ Rosa has told the bakery story for years and nobody has written it down. Record 
 
 ## Check this first
 
-[Storyworth](../SOURCES.md#tools-you-have-to-beat) sells a year of prompts and a printed book from $69. Don't compete with a book factory. Sell **the part a website can't do**: a person who sits down, listens, records it properly and hands back something finished within two weeks.
+[Storyworth](../SOURCES.md#tools-you-have-to-beat) sells a year of prompts and a printed book from $69, and it can already record stories by phone. Don't compete with a book factory. Sell **the part it leaves to the family**: a person who sits down, listens, records it properly and hands back something finished within two weeks.
 
 ## Build the first demo
 

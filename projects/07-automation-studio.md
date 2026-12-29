@@ -1,12 +1,22 @@
 [All projects](../README.md) · [Team schedule](../START_HERE.md) · [CSV task board](../boards/07-automation-studio.csv)
 
-# Small Business Automation Studio
+# Automation Studio · From “how much?” to booked
 
 > **Rating 7.0/10** · Money 8 · Real use 8 · Finishable 9 · Success 8 · Edge 4 · Résumé 5
 >
 > The most likely to pay someone this month. Plenty of others sell websites too. [Compare all 14](../SCORECARD.md)
 
 A local photographer already gets inquiries through social media. Show how a customer can check packages and request a date without six messages back and forth. Start by linking to the photographer’s existing scheduler.
+
+**Why pay you?** [Square](../SOURCES.md#tools-you-have-to-beat) offers a free website builder and a free booking site. Tell owners that. You're selling the finished job: their words tidied up, their prices right, the page tested on a phone and someone to call when it breaks. If a free builder suits them, set that up for them.
+
+## Build the first demo
+
+Load [five services and five date requests](../samples/README.md#automation-studio) for a fictional photographer. Show three service cards on a phone. Hide the retired package, hold back the one with no price and say plainly when a date is taken. A double tap on the button must send one request, not two.
+
+## Prove it
+
+Match the three cards and all five request results. Then break the booking link on purpose and check that the customer sees another way to get in touch. Ask someone outside the team to request a date on their own phone, and count the steps.
 
 ## First sale
 
@@ -51,5 +61,7 @@ Prices are USD hypotheses. Start conversations in week one. Keep the first paid 
 - [ ] **7-D4 · Booking integration** — Compare inquiry steps before and after.
 
 Each owner should publish a reproducible test, a design decision and a measured result using fictional inputs. Keep customer data private.
+
+**Portfolio artifact** · A 45-second phone recording from price to request, beside the number of steps before and after.
 
 [Launch checklist](../LAUNCH.md) · [Portfolio guide](../PORTFOLIO.md)

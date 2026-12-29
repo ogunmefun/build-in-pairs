@@ -1,4 +1,4 @@
-[All projects](../README.md) / 04
+[All projects](../README.md) · [Team schedule](../START_HERE.md) · [CSV task board](../boards/04-queuelab.csv)
 
 # QueueLab · Replay the lunch rush
 
@@ -22,9 +22,7 @@ Reproduce 3.25 and 0.50 minutes of mean wait. Test idle gaps and simultaneous ar
 
 Timestamped arrivals → deterministic event log → synchronized replays and cost estimates. Run both staffing plans on the same inputs.
 
-[Downloadable task board](../boards/04-queuelab.csv) · [Team schedule](../START_HERE.md) · [Launch playbook](../LAUNCH.md)
-
-Keep the same owner letter throughout. Each package includes tests, documentation and a partner review. Run the customer experiment alongside development, starting in week one.
+Keep the same owner letter throughout. Each package includes tests, documentation and a teammate review. Run the customer experiment alongside development, starting in week one.
 
 ### Weeks 1–2 · Working demo
 
@@ -71,3 +69,5 @@ Keep the same owner letter throughout. Each package includes tests, documentatio
 All prices are USD experiments. The examples show gross billings before costs and team time. No sales are assumed.
 
 **Portfolio artifact** · A short split-screen replay with a reproducible event trace and an explanation of the assumptions.
+
+[Launch checklist](../LAUNCH.md) · [Portfolio guide](../PORTFOLIO.md)
