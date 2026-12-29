@@ -114,21 +114,21 @@ Start with a recent public announcement from the business itself. Check the date
 
 If they want a check, agree in writing on the locations, test messages, recipients and price before submitting anything. Never book a real appointment.
 
-### 2. A vendor announces a market appearance
+### 2. A downtown group announces a market or shopping event
 
-**Automation Studio** · Look for a vendor taking preorders in comments. Offer a simple pickup page for one event.
+**Town Passport** · Look for a market, sidewalk sale or holiday stroll with several shops taking part. Write to the organizer, not each shop.
 
-> I saw your [market] post asking customers to comment with their flavor and pickup time. How do you keep track of changes? I have a sample pickup list for a fictional bakery. Want to see it?
+> I saw [group] announced [event] on [date]. How do you find out afterward which shops people visited? I can show you a sample phone passport that collects a stamp at each shop. Would a one-minute look help?
 
-Show how one changed order updates the packing list. Ask whether the vendor would pay to use it at the next market before building anything custom.
+Show the fictional three-shop route, including the paper card. If the date is too close to rehearse properly, offer a small trial for the next event instead.
 
-### 3. A league opens registration
+### 3. A founder launches an app built with AI
 
-**Sports League** · Contact the organizer through the league’s public business channel. Use fictional teams and fields.
+**App Rescue** · Look for a launch post where the founder says they used an AI tool. Use our practice app as the example, never theirs.
 
-> I saw registration opened for [season]. When rain closes a field, how long does it take to get a revised schedule to coaches? Could I show you how we’d handle one closure in a sample schedule?
+> Congrats on launching [app]. I saw you built it with [tool]. Have you had a chance to check whether one customer can open another customer's information? I can show you a 20-second example in a practice app. Want to see it?
 
-Ask the organizer to name the hardest constraint. Demonstrate it live, then offer a paid setup for one division.
+Don't test their app or hint that you found a problem. If they want a check, get written permission and a safe copy with made-up data first. Turn down apps that handle payments directly, health records or children's data.
 
 ### 4. A contractor announces a seasonal service
 
@@ -138,13 +138,13 @@ Ask the organizer to name the hardest constraint. Demonstrate it live, then offe
 
 Use fictional rates. Ask the contractor which jobs should always go straight to a conversation before quoting a pilot.
 
-### 5. A venue publishes a new monthly calendar
+### 5. A venue posts its calendar as a picture or scan
 
-**Big Print Calendar** · Reach out to the person who publishes the schedule while there’s still time to prepare next month’s edition.
+**Paper Ramp** · Look for a library, clinic or community center whose new schedule or form is a photo or scanned page. Reach out while there's still time to prepare next month's edition.
 
-> I saw [venue] just posted the [month] calendar. When an event moves, does someone have to redo the print version by hand? I can show how one edit updates both a phone view and a large-print sheet. Would that save you time?
+> I saw [venue] just posted the [month] calendar as [a picture or a scanned page]. What do people do when they can't read it on a phone or with a screen reader? I can show you a sample page before and after we fixed it. Would that help?
 
-Show a room change on a fictional calendar. Ask who approves the printed copy and offer a one-month trial at an agreed price.
+Show the fictional clinic page. Ask who approves changes, then offer a small fixed set of pages and documents. Never promise that the result is compliant.
 
 ### Decide whether to repeat it
 
