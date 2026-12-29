@@ -36,7 +36,7 @@ Clip C3 must not appear in any page, export or search result. C4 keeps its uncle
 
 Read [working with older customers](../LAUNCH.md#working-with-older-customers) before the first conversation. All prices are USD experiments, before costs and team time. No sales are assumed.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Recording with permission → corrected transcript → storyteller's review → booklet and audio. The storyteller approves every page before the family sees it.
 

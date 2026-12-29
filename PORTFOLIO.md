@@ -40,8 +40,8 @@ Record the commit, machine, input size, test method, baseline, result and limita
 
 Time saved in a demonstration is different from money saved by a buyer. Describe each accurately. Revenue belongs on a résumé only if it was actually earned and you can explain your contribution.
 
-## Four individual portfolios from one release
+## A portfolio for each person from one release
 
-Each owner links their own module, one measured outcome, one bug they caught in a teammate’s work and a 30-second demo of their contribution. Use the same release tag in all four write-ups. Give the other contributors credit and explain the integration boundaries.
+Each person links their own module, one measured outcome, one bug they caught in a teammate’s work and a 30-second demo of their contribution. Use the same release tag in every write-up. Give the other contributors credit and explain the integration boundaries.
 
-For QueueLab, A can demonstrate timing data quality, B can demonstrate simulation correctness, C can show accessible playback and D can explain staffing cost sensitivity. Each can present a different interview story from the same working product.
+For QueueLab, A can demonstrate timing data quality, B can demonstrate simulation correctness, C can show accessible playback and D can explain staffing cost sensitivity. Each can present a different interview story from the same working product. Testers, designers, sellers and organizers have a story too: show a bug you caught, a screen you made clearer or a customer conversation that changed the plan.

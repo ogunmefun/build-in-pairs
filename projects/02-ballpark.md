@@ -45,7 +45,7 @@ All prices are USD experiments, before costs and team time. No sales are assumed
 - Never set prices for two competitors using each other's numbers. Keep every customer's data separate.
 - Ask for contact details after showing the range, not before. Nobody likes a hostage situation.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Owner's pricing rules → test on past jobs → customer's answers → range or “needs a visit” → request sent to the owner. Always call it an estimate, never a final price.
 

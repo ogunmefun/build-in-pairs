@@ -57,13 +57,13 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 
 | Score | The question it answers |
 |---|---|
-| Money | Could four students earn a worthwhile amount for their hours? |
+| Money | Could a four-person team earn a worthwhile amount for their hours? |
 | Real use | Would someone outside the team use it more than once? |
-| Finishable | Can four students ship it in 12 weeks? |
+| Finishable | Can a four-person team ship it in 12 weeks? |
 | Success | Will it be finished **and** win a paying or repeat user? It never scores above Real use or Finishable. |
 | Edge | Is it hard to replace with a free or established tool? |
-| Résumé | Will it impress an interviewer and give all four people something to explain? |
+| Résumé | Will it impress an interviewer and give everyone something to explain? |
 
-Overall is the plain average of the six. If one thing matters most to your team, compare that column instead. New ideas must score at least 7.0 to join this list, and anything under 5.5 is removed.
+Scores assume four people. A bigger team can finish faster, but [each share gets smaller](TEAM_MONEY.md#how-the-money-moves) unless you sell more. Overall is the plain average of the six. If one thing matters most to your team, compare that column instead. New ideas must score at least 7.0 to join this list, and anything under 5.5 is removed.
 
 **These are informed opinions, not measurements or percentages.** They come from reading the briefs and checking some competing tools in December 2026. The top newcomers and the five older-adult ideas were rated by the same reviewer who proposed them, so be extra skeptical there. The three projects at 8.0 only just get there. Losing a single point anywhere takes them to 7.8. No buyers were interviewed. A warm introduction to a real customer beats a two-point gap, so rescore your project after the first five conversations.

@@ -36,7 +36,7 @@ Match the six planted problems: three from the tool and three from a person. Con
 
 Read [working with older customers](../LAUNCH.md#working-with-older-customers) before the first conversation. All prices are USD experiments, before costs and team time. No sales are assumed.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Page the owner agreed to → automated check → human review → prioritized report. Every finding links to its evidence.
 

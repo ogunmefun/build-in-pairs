@@ -16,7 +16,7 @@ Start with one type of business you can reach this week. A photographer with an 
 | 6 | Confirm the scope, payment terms and access needed with an interested owner. | Written agreement before custom work |
 | 7 | Review replies, hours and commitments. | Deliver a paid scope or revise the pitch |
 
-**Example pitch** · “I’m part of a four-student team. We built a phone demo where someone can compare three packages and request a date through the booking system you already use. Could I show you in two minutes? If it fits, we can adapt it for $500.”
+**Example pitch** · “I’m part of a small software team. We built a phone demo where someone can compare three packages and request a date through the booking system you already use. Could I show you in two minutes? If it fits, we can adapt it for $500.”
 
 ## One-page offer
 
@@ -29,16 +29,16 @@ Start with one type of business you can reach this week. A photographer with an 
 
 ## Before anyone accepts money
 
-Settle these in the first week. This is a checklist for US students, not legal or tax advice.
+Settle these in the first week. This is a checklist for teams in the US, not legal or tax advice.
 
 - **Work authorization** · Anyone on a student visa should ask their international student office before doing any project work for a client. F-1 off-campus work needs [authorization](https://studyinthestates.dhs.gov/students/working), and [one university's guidance](https://oiss.washu.edu/entrepreneurial-activities/) warns that self-employment generally does too, and that unpaid work may still count. Check before assigning that person a client role.
 - **Tax** · The IRS requires a return once [net self-employment earnings reach $400](https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center). Each member should record their own share and expenses from the first payment.
 - **University rules** · Check who owns work made with university equipment, funding or course credit, and whether you may sell on campus or in residence halls.
 - **Hosting** · Free plans often exclude paid work. Vercel limits its Hobby plan to [personal or non-commercial use](https://vercel.com/terms), and GitHub Pages [cannot host an online business](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Put a client site on an account the client owns, under a plan that allows business use.
 - **Email** · Commercial email in the US needs a clear way to opt out and a [valid postal address](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). A registered PO box counts, so nobody has to publish a home address.
-- **Who signs** · Name the person or entity making the agreement and receiving payment. Four friends sharing revenue may be treated as a partnership, so ask a campus legal or small-business clinic how to set this up.
+- **Who signs** · Name the person or entity making the agreement and receiving payment. A group sharing revenue may be treated as a partnership, so ask a campus legal or small-business clinic how to set this up.
 
-## Make the economics work for four people
+## Make the economics work
 
 | Owner | Client delivery | Business role | Example hour cap |
 |---|---|---|---|
@@ -47,7 +47,7 @@ Settle these in the first week. This is a checklist for US students, not legal o
 | C | Preview, deployment and rollback | Document handoff | 3 |
 | D | Booking link, test cases and demo | Outreach and follow-up | 4 |
 
-At 16 combined hours and $20 in direct costs, $500 leaves $480 before tax, or **$30 per team hour**. An equal split would be $120 each, or $108 each if you keep 10% in a [team fund](TEAM_MONEY.md). Include failed sales calls, revisions and support in your actual hours. Spending 300 hours for that one sale would reduce the return to $1.60 per hour.
+At 16 combined hours and $20 in direct costs, $500 leaves $480 before tax, or **$30 per team hour**. Split equally after 10% goes to a [team fund](TEAM_MONEY.md), that's $108 each for four people or $61.71 each for seven. With a bigger team, put only the people you need on the job and have the others find the next one. Include failed sales calls, revisions and support in your actual hours. Spending 300 hours for that one sale would reduce the return to $1.60 per hour.
 
 Keep the first delivery small. Build the reusable tools in the [12-week plan](projects/07-automation-studio.md) only if multiple buyers have the same problem. Record shared development time separately and include it when evaluating total returns.
 

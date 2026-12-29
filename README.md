@@ -2,9 +2,9 @@
 
 **Before you begin** · [Connect Claude and Codex through GitHub](CONNECT.md) and try a first handoff with your team.
 
-**14 software projects for a four-person team in Bowie and Towson, Maryland.** Each project includes a demo you can build, four technical roles, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
+**14 software projects for a team of four to eight in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
 
-[Compare all 14 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find local customers](LOCAL_CUSTOMERS.md) · [Find customers online](FIND_ONLINE.md) · [Agree on money](TEAM_MONEY.md)
+[Compare all 14 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find local customers](LOCAL_CUSTOMERS.md) · [Find customers online](FIND_ONLINE.md) · [Who does what](TEAM_ROLES.md) · [Agree on money](TEAM_MONEY.md)
 
 ## Start with a customer problem
 
@@ -16,7 +16,7 @@
 
 **First offer to test** · With written permission, check one business’s contact form, phone number and booking link. Show the owner what reached them and what failed. Try $120 for the first check and $40 a month for monitoring. Quote repairs separately.
 
-**If you already know a business owner**, try the [first $500 client plan](FIRST_CLIENT.md). It includes a seven-day outreach schedule, a fixed scope and the math behind splitting a job four ways.
+**If you already know a business owner**, try the [first $500 client plan](FIRST_CLIENT.md). It includes a seven-day outreach schedule, a fixed scope and the math behind splitting a job fairly.
 
 ## Choose a project
 
@@ -32,7 +32,7 @@ We don't need a completely original idea. These three already work somewhere els
 | [The Local Five](projects/10-local-five.md) | A small-city newsletter that reportedly made about $200,000 in 2023 | Five useful things a week, with a source link on each | $120 for four sponsor spots | **8.0** |
 | [Town Passport](projects/08-town-passport.md) | One town logged 4,424 shop check-ins in a day | A flat price, paper cards too, and people there to help on the day | $350 per event | **7.8** |
 
-**They feed each other.** The Local Five builds an audience, Town Passport gives it something to do, and Ballpark and Front Door Check help the shops you meet along the way. Pick one to start. Four people can't launch four things at once.
+**They feed each other.** The Local Five builds an audience, Town Passport gives it something to do, and Ballpark and Front Door Check help the shops you meet along the way. Pick one to start. Even eight people can't launch four things at once.
 
 ## Five ideas that make life easier for older adults
 
@@ -76,9 +76,9 @@ These groupings are our judgment. Nobody has tested them with buyers yet.
 
 Before choosing, check [the free and established tools you would be up against](SOURCES.md#tools-you-have-to-beat).
 
-## What four people can accomplish
+## What your team can accomplish
 
-Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 288–384 team hours for one project, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
+Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 288–384 team hours for four people and 504–672 for seven, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
 
 ## What to ship
 
