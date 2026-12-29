@@ -4,7 +4,7 @@
 
 > **Rating 6.5/10** · Money 6 · Real use 7 · Finishable 9 · Success 7 · Edge 5 · Résumé 5
 >
-> Simple, useful and quick to finish. Apps keep changing, which is annoying for residents and good for repeat work. [Compare all 13](../SCORECARD.md)
+> Simple, useful and quick to finish. Apps keep changing, which is annoying for residents and good for repeat work. [Compare all 14](../SCORECARD.md)
 
 A resident learned to make a video call on Sunday. By Wednesday the steps are gone and the app has moved the button. Print one step per page, with a picture of what they should see and what to do if they don't.
 

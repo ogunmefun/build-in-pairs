@@ -1,6 +1,6 @@
 # From a public demo to the first paying customer
 
-[All 13 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
+[All 14 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
 
 Use the buyer, pitch, delivery limit and stop rule in your chosen brief. The first sale is a small service delivered with the software. Recurring revenue needs evidence that the problem recurs.
 
@@ -16,6 +16,7 @@ Use a simple project page with a sample-only demo or runnable download. Start wi
 
 | Project | Headline to test | Public action | Follow-up offer |
 |---|---|---|---|
+| Front Door Check | Your form says thanks. Did the message arrive? | Compare two practice shops | Approve one labeled test |
 | Automation Studio | How many messages does a booking take? | Try a sample booking | Request a fixed-price page |
 | Event Management | Can the same pass get in twice? | Scan sample passes | Book a rehearsal |
 | Sports League | A field closed. Who plays next? | Replay a rainout | Reserve a season setup |

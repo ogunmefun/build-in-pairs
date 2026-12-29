@@ -4,7 +4,7 @@
 
 > **Rating 6.2/10** · Money 6 · Real use 5 · Finishable 8 · Success 5 · Edge 5 · Résumé 8
 >
-> Businesses can pay, and the before-and-after sells itself. Free scanners do the first half. [Compare all 13](../SCORECARD.md)
+> Businesses can pay, and the before-and-after sells itself. Free scanners do the first half. [Compare all 14](../SCORECARD.md)
 
 A hearing clinic's website shows its opening hours in pale gray, hides parking in tiny type and blocks zooming. Many of its customers are the people least able to read it. Show the owner each problem, the evidence and the fix.
 

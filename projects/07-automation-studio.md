@@ -4,7 +4,7 @@
 
 > **Rating 7.0/10** · Money 8 · Real use 8 · Finishable 9 · Success 8 · Edge 4 · Résumé 5
 >
-> The most likely to pay someone this month. Plenty of others sell websites too. [Compare all 13](../SCORECARD.md)
+> The most likely to pay someone this month. Plenty of others sell websites too. [Compare all 14](../SCORECARD.md)
 
 A local photographer already gets inquiries through social media. Show how a customer can check packages and request a date without six messages back and forth. Start by linking to the photographer’s existing scheduler.
 

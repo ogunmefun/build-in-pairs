@@ -1,10 +1,10 @@
 # Build in Pairs · Four-person edition
 
-**13 software projects for four college students who want to earn money and build a credible portfolio.** If you need income soon, try selling one small service before committing a semester to development.
+**14 software projects for four college students who want to earn money and build a credible portfolio.** If you need income soon, try selling one small service before committing a semester to development.
 
 **Start with [the first $500 client plan](FIRST_CLIENT.md).** It includes a seven-day outreach schedule, a written offer, delivery limits and the math behind splitting the money four ways. Every project has four technical roles, 16 work packages, a task board and a sales experiment. Prices are proposals to test, not recorded earnings.
 
-**Comparing ideas?** The [scorecard](SCORECARD.md) rates all 13 on money, real use, finishing, success, edge and résumé value.
+**Comparing ideas?** The [scorecard](SCORECARD.md) rates all 14 on money, real use, finishing, success, edge and résumé value.
 
 [Connect Claude or Codex](#my-blueprint-plug-claude-or-codex-into-your-github) · [Start here](START_HERE.md) · [Find your first customers](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
 
@@ -50,6 +50,15 @@ Buttons move around, so if yours don't match, trust the official [Claude guide](
 
 That's enough to get you moving. The rest of my recipe stays in the kitchen. 🍳
 
+## The one I'd bet on: Front Door Check
+
+**[Front Door Check](projects/14-front-door-check.md) is the highest scorer in this guide at 8.0 out of 10.** A customer fills in a contact form, sees “Thanks!” and the message goes nowhere. The owner never finds out. Your team tests the form, booking link and phone number on a schedule, checks whether a person ever replied, and tells the owner in plain English.
+
+- **Why owners may care** · In a [2024 vendor study of 225 businesses](SOURCES.md#evidence-worth-looking-at), 42% of website inquiries got no response and almost 5% of forms were broken.
+- **What to sell** · $120 for the first check, then $40 a month. Those are prices to test, not promises.
+- **Try it now** · The [practice shops](samples/README.md#front-door-check) run on your own computer. One of them lies to its customers. Go catch it.
+- **What comes next** · When you find something broken, [Automation Studio](projects/07-automation-studio.md) is the repair job.
+
 ## Five ideas that make life easier for older adults
 
 Older adults and the people who serve them are customers worth building for. In [AARP's survey](https://www.aarp.org/pri/topics/technology/internet-media-devices/2026-technology-trends-older-adults/), three in five adults aged 50 and over said technology isn't designed with their age in mind. That's an opening for a team willing to listen.
@@ -92,6 +101,7 @@ These groupings are our judgment. Nobody has tested them with buyers yet.
 
 | If you mainly want | Start with | Know this first |
 |---|---|---|
+| The best overall balance | [Front Door Check](projects/14-front-door-check.md) | You need written permission from every owner before you test anything. |
 | Income soonest | [Automation Studio](projects/07-automation-studio.md) | It is client service work. The software is a small part of the value. |
 | Online work that finds answers in documents or records and links to the source | [Repair Atlas](projects/05-repair-atlas.md), [BidShield](projects/02-bidshield.md) or [MarginWatch](projects/01-marginwatch.md) | Buyers must supply files they are allowed to share. |
 | The most visual interview demo | [QueueLab](projects/04-queuelab.md) | The demo runs online, but the paid offer needs an on-site visit. |

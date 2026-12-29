@@ -23,6 +23,7 @@ Replace every bracket with evidence from your work. If you have no measurement, 
 | BidShield | Implemented page-linked PDF comparisons that surfaced [X/Y] manually labeled changes with [N] false positives. |
 | QueueLab | Built a deterministic queue simulator and validated [N] scheduling scenarios against hand-calculated reference results. |
 | Repair Atlas | Built an offline search index over [N] authorized pages with top-three accuracy of [X/Y] on previously unseen queries. |
+| Front Door Check | Built browser checks that caught [X/Y] seeded inquiry failures with [N] false alarms in [M] runs, and monitored [K] businesses with permission. |
 | Automation Studio | Delivered a mobile booking page for [client type], reducing the steps to request a date from [N] to [M] in [K] observed trials. |
 | Event Management | Built a pass scanner that admitted each pass once across [N] simultaneous-scan tests and reconciled [X/Y] entries in a rehearsal. |
 | Sports League | Wrote a rescheduler that repaired [N] simulated field closures with zero team conflicts and reported every game it could not place. |

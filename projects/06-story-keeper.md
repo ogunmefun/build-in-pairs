@@ -4,7 +4,7 @@
 
 > **Rating 6.0/10** · Money 6 · Real use 6 · Finishable 8 · Success 6 · Edge 4 · Résumé 6
 >
-> Families value it and it ends with something to hold. Every sale takes hours of careful work. [Compare all 13](../SCORECARD.md)
+> Families value it and it ends with something to hold. Every sale takes hours of careful work. [Compare all 14](../SCORECARD.md)
 
 Rosa has told the bakery story for years and nobody has written it down. Record one conversation, turn it into a short booklet, and let the family press play to hear her voice behind any quote.
 

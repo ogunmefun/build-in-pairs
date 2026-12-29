@@ -4,7 +4,7 @@
 
 > **Rating 5.8/10** · Money 5 · Real use 6 · Finishable 8 · Success 6 · Edge 4 · Résumé 6
 >
-> Solves a small weekly headache for a clear buyer. Free templates keep the price modest. [Compare all 13](../SCORECARD.md)
+> Solves a small weekly headache for a clear buyer. Free templates keep the price modest. [Compare all 14](../SCORECARD.md)
 
 The Monday flyer puts chair yoga and book club in the same room at the same time, in type nobody can read. Turn the coordinator's spreadsheet into a clear large-print calendar, and catch the clash before it goes on the wall.
 

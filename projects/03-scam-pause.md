@@ -4,7 +4,7 @@
 
 > **Rating 5.7/10** · Money 3 · Real use 6 · Finishable 8 · Success 5 · Edge 4 · Résumé 8
 >
-> Real good in the world and a strong demo. The checker should stay free, so workshops have to pay. [Compare all 13](../SCORECARD.md)
+> Real good in the world and a strong demo. The checker should stay free, so workshops have to pay. [Compare all 14](../SCORECARD.md)
 
 A text says a parcel is stuck and wants $2 in the next hour. Another says it's a grandchild with a new number who needs gift cards. Give someone a calm place to paste the message, see which warning signs it contains and find out what to do next.
 

@@ -126,4 +126,19 @@ Review [the clinic page](easy-site-check/clinic.html). We ran axe-core 4.14.1 on
 
 The address line passes at about 7 to 1 and must not be flagged. A clean tool result would not have meant a usable page.
 
+## Front Door Check
+
+Start [the practice shops](front-door-check/practice_shop.py) with `python samples/front-door-check/practice_shop.py`, then open http://127.0.0.1:8014/. It needs only Python, runs on your computer alone and never sends real email. We checked all four results with a real browser.
+
+| Shop | What the customer sees | What reaches the inbox | Result for the owner |
+|---|---|---|---|
+| works | Thanks | 1 message | reachable |
+| lost | Thanks | nothing | **broken, and nobody would know** |
+| error | Something went wrong | nothing | broken |
+| twice | Thanks | 2 messages | reachable, with a duplicate to fix |
+
+Replay [the check history](front-door-check/runs.csv). Alert after two missing results in a row. Expect one alert at run 5 and one recovery message at run 7. Run 2 is a single blip and sends nothing.
+
+Read [the reply log](front-door-check/replies.csv) as of May 10, 2030 at 09:00 UTC. A person answered two of four inquiries, after 40 minutes and 24 hours. Q3 has waited 66 hours. Q4 got only an automatic reply, so it still counts as unanswered. Say “2 of 4 answered”. An average reply time alone would hide the two that nobody answered.
+
 [Back to the projects](../README.md)

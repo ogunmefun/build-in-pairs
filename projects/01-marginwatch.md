@@ -4,7 +4,7 @@
 
 > **Rating 5.8/10** · Money 5 · Real use 5 · Finishable 8 · Success 5 · Edge 5 · Résumé 7
 >
-> Easy to explain and simple to finish. Lives or dies on whether suppliers export clean files. [Compare all 13](../SCORECARD.md)
+> Easy to explain and simple to finish. Lives or dies on whether suppliers export clean files. [Compare all 14](../SCORECARD.md)
 
 A restaurant owner sees a case price fall from $60 to $58. The supplier also shrank the case from 20 litres to 16. **Each litre now costs 20.83% more.** At 80 litres a month, that’s $50 in extra spending if usage stays constant.
 

@@ -4,7 +4,7 @@
 
 > **Rating 5.3/10** · Money 5 · Real use 4 · Finishable 8 · Success 4 · Edge 5 · Résumé 6
 >
-> You can sell it by hand in week one. Collecting data every month may eat the fee. [Compare all 13](../SCORECARD.md)
+> You can sell it by hand in week one. Collecting data every month may eat the fee. [Compare all 14](../SCORECARD.md)
 
 A café owner wants to know how nearby lunch specials compare. Show five dated public menu observations and flag unmatched portions.
 
