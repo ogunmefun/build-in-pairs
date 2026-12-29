@@ -1,5 +1,7 @@
 # Studio Four
 
+**Featured business plan · [Open Latch](OPEN_LATCH.md)** (temporary name) — [See the customer journey, six-month roadmap and team roles](OPEN_LATCH_PLATFORM.md).
+
 **Before you begin** · [Connect Claude and Codex through GitHub](CONNECT.md) and try a first handoff with your team.
 
 **7 software projects for a team of seven in Bowie and Towson, Maryland.** Each project includes a demo you can build, four tracks, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
