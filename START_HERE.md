@@ -2,6 +2,8 @@
 
 [Choose a project](README.md) · [Launch plan](LAUNCH.md) · [Working agreement](CONTRIBUTING.md)
 
+For a small client job, use [the first-client plan](FIRST_CLIENT.md) before committing to a semester. For the seven newer projects, create a fictional input from the opening scenario. Each project links its own CSV board.
+
 ## First meeting · 45 minutes
 
 1. **10 minutes** · Each member names one potential user, a skill they want to practice and their weekly availability. Pick the idea with the best combination of buyer access and technical interest.
