@@ -40,6 +40,8 @@ We assume no sales in the first two months, while you build the demo and start c
 | **Each of seven people, after 10% for the team fund** | **$167** | **$432** | **$1,210** |
 | Each of four people | $293 | $757 | $2,118 |
 
+**If nobody buys,** you'd be down about $900, or $225 each for four people and $129 each for seven. See [what each person puts in](REALISTIC_NUMBERS.md#what-each-person-puts-in).
+
 **What the costs include** · 5% of sales for payment fees and small expenses, $15 per new customer and $900 for the year. That $900 is $400 for [setting up and reporting an LLC](TEAM_MONEY.md#where-you-need-a-professional) and a $500 guess for a mailbox, a domain, hosting and insurance. Get a real insurance quote, because it could cost more on its own.
 
 **How it's worked out** · Each month, last month's subscriptions shrink by the cancel rate and new ones are added. Each monthly customer takes 30 minutes, or 50 with a price range. Every job uses its full hour cap, and every invoice is paid.
