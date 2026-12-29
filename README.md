@@ -6,7 +6,49 @@
 
 **Comparing ideas?** The [scorecard](SCORECARD.md) rates all 13 on money, real use, finishing, success, edge and résumé value.
 
-[Start here](START_HERE.md) · [Find your first customers](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
+[Connect Claude or Codex](#my-blueprint-plug-claude-or-codex-into-your-github) · [Start here](START_HERE.md) · [Find your first customers](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
+
+## My blueprint: plug Claude or Codex into your GitHub
+
+I use both, and connecting them takes a few minutes. Think of each one as a very fast teammate who never sleeps, never brings snacks and is sometimes wrong with total confidence. You're still the boss.
+
+**Before you connect anything**
+
+1. Make a GitHub account and one new repository for your project. Don't build inside this guide. Add your three teammates as collaborators.
+2. Pick **one** tool to start. You don't need two robots arguing before you've written a README.
+3. Check your plan. Claude's cloud sessions need a [paid Claude plan](https://code.claude.com/docs/en/web-quickstart). Codex cloud is listed for [Plus and up](https://learn.chatgpt.com/codex/pricing). Everyone gets their own login. Sharing one is how friendships end.
+
+| Step | Claude | Codex |
+|---|---|---|
+| 1. Open it | Go to [claude.ai/code](https://claude.ai/code) and sign in | Sign in to [ChatGPT](https://chatgpt.com), start a task and choose **Work in > Cloud** |
+| 2. Connect GitHub | Approve the GitHub sign-in when it asks | Choose **Select environment > Create environment** and connect GitHub if prompted |
+| 3. Give it your repo | For a private repo, install the [Claude GitHub App](https://github.com/apps/claude/installations/new) on it | Select your repo, then **Get started**. Review the setup and click **Publish** |
+| 4. Give it a job | Pick the repo, describe one small task and press Enter | Choose **Start a new task** and describe one small task |
+| 5. Check its homework | Read the changes, then click **Create PR** | Read the changes, then ask it to open a pull request |
+
+Buttons move around, so if yours don't match, trust the official [Claude guide](https://code.claude.com/docs/en/web-quickstart) or [Codex guide](https://learn.chatgpt.com/docs/environments/cloud-environments) over me. I checked these steps in December 2026.
+
+**The one file I'd add first.** Put a file named `AGENTS.md` in the main folder of your repo. Codex reads it, and so does Claude [as long as there's no `CLAUDE.md`](https://code.claude.com/docs/en/memory#agents-md). It saves you from explaining your project from scratch every single time. Steal this one:
+
+```markdown
+# Rules for AI helpers
+- This project is: [one sentence]
+- Run it with: [command]. Test it with: [command].
+- Work on a new branch and open a pull request. Never push to main.
+- One small task at a time. Ask before adding a paid service or a new library.
+- Use fictional data only. Never commit passwords, API keys or customer details.
+- Tell me what you tested and what you didn't.
+```
+
+**A first task worth copying:** “Read the README and AGENTS.md. Build only task 1-A1 using the sample files. Add a test for one good input and one bad input, then open a pull request.” Swap in your own task ID. “Build me a startup” is not a task. It's a cry for help.
+
+**My house rules**
+
+- Give the GitHub app access to your project repo only, not your whole account.
+- Never paste a password or API key into a chat or a commit. The internet will find it before your professor does.
+- A teammate reads every pull request before it merges. If nobody can explain the code, it isn't finished, and an interviewer will notice.
+
+That's enough to get you moving. The rest of my recipe stays in the kitchen. 🍳
 
 ## Seven ideas ranked by where I’d start selling
 
