@@ -19,10 +19,6 @@ Compare [before](marginwatch/before.csv) with [after](marginwatch/after.csv). Li
 
 Compare [original](bidshield/original.txt) and [amendment](bidshield/amendment.txt). Page 1 moves the deadline seven days at the same time. Page 2 adds signed acknowledgment. The insurance requirement merely moves. Ignore document headers.
 
-## Second Chance
-
-In [the notices](second-chance/notices.csv), only E20 explicitly references E17. E21 can enter a review queue. O19 has no confirmed no-bid predecessor. Never infer zero bids from an unknown outcome.
-
 ## QueueLab
 
 Replay [the arrivals](queuelab/arrivals.csv) in file order. Assign each job to the earliest available server, breaking ties by lower server ID. Start at the later of arrival and availability. Time starts at minute zero.
@@ -35,10 +31,6 @@ Replay [the arrivals](queuelab/arrivals.csv) in file order. Assign each job to t
 ## Repair Atlas
 
 Search [the manuals](repair-atlas/manuals.md). Iris 20 E7 returns Calendar on page 4. Iris 20S E7 returns Labels on page 9. E7 alone requires a model. Iris 20 E8 has no matching entry.
-
-## Release Lens
-
-Compare [before](release-lens/before.json) and [after](release-lens/after.json). GET /items now requires the region query parameter. Sort is optional and lang is unchanged. An old request with only lang fails the new declared requirements. Reversing the comparison must never report a newly required region.
 
 ## Event Management
 
@@ -78,5 +70,60 @@ Review [the menu observations](local-intelligence/menus.csv) as of March 5, 2030
 | Elm | stale · observed 124 days earlier |
 
 Basil has the higher menu price but the lower price by weight. Do not publish an average from two rows.
+
+## Scam Pause
+
+Check [the messages](scam-pause/messages.csv). None are real, and the web address cannot be registered.
+
+| Message | Expected warning signs |
+|---|---|
+| M1 | time pressure · unexpected payment · unfamiliar link |
+| M2 | claims to be family on a new number · gift cards · asks for secrecy |
+| M3 | none listed · still show the three safety steps and never say “safe” |
+| M4 | asks for a sign-in code |
+| M5 | none listed · this advice mentions a code but does not ask for one |
+
+## Story Keeper
+
+Use [the clips](story-keeper/clips.csv). C1, C2, C4 and C5 may appear with their recording times. C3 must never leave the private working copy. C4 keeps the word “unclear” visible.
+
+Born in 1948 and moved at six means the move was in 1954 or 1955, but C5 says 1952. Add one question for Rosa. Don't pick a year for her.
+
+## Show Me Again
+
+Use [the steps](show-me-again/steps.csv).
+
+| App version | Expected result |
+|---|---|
+| 5 | prints three pages, one step on each |
+| 6 | not ready · step 3 has no instruction |
+| 7 | no guide for this version · do not offer version 5 instead |
+
+## Big Print Calendar
+
+Check [the activities](big-print-calendar/activities.csv). Publishing stays blocked until all three problems are settled.
+
+| Rows | Expected result |
+|---|---|
+| A1 and A2 | room clash · Garden Room on Monday, 10:30 to 10:45 |
+| A3 and A6 | leader clash · Lee on Tuesday, 14:30 to 15:00 |
+| A5 | time problem · ends before it starts |
+| A4 | shown as cancelled |
+| A7 | no problem |
+
+## Easy Site Check
+
+Review [the clinic page](easy-site-check/clinic.html). We ran axe-core 4.14.1 on it in Chromium.
+
+| Problem | Found by |
+|---|---|
+| Opening hours in pale gray, contrast about 2.8 to 1 against a 4.5 to 1 minimum | tool |
+| Picture with no text description | tool |
+| Page blocks zooming | tool |
+| Link that only says “click here” | person |
+| Parking details in 11-pixel type | person |
+| Phone box whose only label disappears as you type | person |
+
+The address line passes at about 7 to 1 and must not be flagged. A clean tool result would not have meant a usable page.
 
 [Back to the projects](../README.md)

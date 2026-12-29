@@ -20,15 +20,26 @@ Use a simple project page with a sample-only demo or runnable download. Start wi
 | Event Management | Can the same pass get in twice? | Scan sample passes | Book a rehearsal |
 | Sports League | A field closed. Who plays next? | Replay a rainout | Reserve a season setup |
 | Local Intelligence | What does lunch cost nearby? | Review a fictional menu comparison | Commission a local report |
-| Rental Portal | Has the repair been scheduled? | Follow a fictional ticket | Try one property |
-| Campus Marketplace | Moving out this weekend? | Browse the bulletin | Feature a listing after traffic is proven |
-| Job Applications | Which résumé did you send? | Try a sample dashboard | Trial a month of tracking |
 | MarginWatch | Did your cheaper case actually get more expensive? | Compare the two cases | Book a supplier comparison |
 | BidShield | Can you find both changes before bid day? | Inspect an amendment | Request a reviewed change list |
-| Second Chance | See a local bid return under a new number | Read a dated example | Request two trial issues |
 | QueueLab | When should the second counter open? | Replay the rush | Schedule a site walkthrough |
 | Repair Atlas | Same error code, different model. Which page fits? | Try the offline pack | Book a collection setup |
-| Release Lens | Would this one-line change break your client? | Run the sample check | Arrange a repository install |
+| Show Me Again | The app changed again. Where did the button go? | Print a sample guide | Request three guides |
+| Easy Site Check | Can your oldest customer book online? | See the clinic page before and after | Request a five-page review |
+| Story Keeper | Which story does your family always ask for? | Play a quote from the sample booklet | Book a conversation |
+| Big Print Calendar | Who booked two groups into one room? | Check a sample schedule | Set up your calendar |
+| Scam Pause | Real or fake? | Take the ten-question quiz | Book a workshop |
+
+## Working with older customers
+
+This applies to all five older-adult projects and is good manners everywhere else.
+
+- **Sell without pressure.** Leave a written offer in large type, and give people at least a day to talk it over with someone they trust. No countdowns, no fear and no same-day deals.
+- **Go through a place they already trust.** Ask the senior center, library or community first and follow its visitor rules, including any background check. Don't cold-call or knock on doors.
+- **Never handle the sensitive parts.** Don't ask for passwords, sign-in codes, bank details, Medicare numbers or remote control of a device.
+- **Ask the person, not only the family.** A relative may pay, but the older adult decides whether to take part and can stop at any time.
+- **Don't guess what “older” means.** Some people will have used computers longer than you've been alive. Ask what they want, speak normally and skip the baby talk.
+- **Test on paper and on screen.** Check large type, strong contrast, 200 percent zoom and black-and-white printing with real volunteers, and thank them properly for their time.
 
 ## Weeks 6–8 · Test distribution
 

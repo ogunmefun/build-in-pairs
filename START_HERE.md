@@ -2,7 +2,7 @@
 
 [Choose a project](README.md) · [Launch plan](LAUNCH.md) · [Working agreement](CONTRIBUTING.md)
 
-For a small client job, use [the first-client plan](FIRST_CLIENT.md) before committing to a semester. Projects 01–06 and 08–10 have [starter data with expected results](samples/README.md). For 07, 11, 12 and 13, create a fictional input from the opening scenario. Each project links its own CSV board.
+For a small client job, use [the first-client plan](FIRST_CLIENT.md) before committing to a semester. Every project except 07 has [starter data with expected results](samples/README.md). For 07, create a fictional input from the opening scenario. Each project links its own CSV board.
 
 ## First meeting · 45 minutes
 

@@ -50,7 +50,21 @@ Buttons move around, so if yours don't match, trust the official [Claude guide](
 
 That's enough to get you moving. The rest of my recipe stays in the kitchen. 🍳
 
-## Seven ideas ranked by where I’d start selling
+## Five ideas that make life easier for older adults
+
+Older adults and the people who serve them are customers worth building for. In [AARP's survey](https://www.aarp.org/pri/topics/technology/internet-media-devices/2026-technology-trends-older-adults/), three in five adults aged 50 and over said technology isn't designed with their age in mind. That's an opening for a team willing to listen.
+
+| Project | What it does | Who pays | Offer to test |
+|---|---|---|---|
+| [Show Me Again](projects/11-show-me-again.md) | Big-print guides for the exact app someone uses | Retirement communities, libraries, clinics | $150 for three guides |
+| [Easy Site Check](projects/13-easy-site-check.md) | Shows a business where its website loses older customers | Clinics, pharmacies, home-care agencies | $150 for five pages |
+| [Story Keeper](projects/06-story-keeper.md) | Turns a recorded conversation into a booklet with audio | Families | $120 per conversation |
+| [Big Print Calendar](projects/12-big-print-calendar.md) | Turns a spreadsheet into a readable, clash-free schedule | Senior centers, faith groups | $75 setup |
+| [Scam Pause](projects/03-scam-pause.md) | Explains the warning signs in a suspicious message | Senior centers, libraries, credit unions | $75 per workshop |
+
+Each has [starter data with expected results](samples/README.md). Read [working with older customers](LAUNCH.md#working-with-older-customers) before you pitch any of them.
+
+## Four service ideas ranked by where I’d start selling
 
 | Project | First buyer | Offer to test | Why it ranks here |
 |---|---|---|---|
@@ -58,24 +72,19 @@ That's enough to get you moving. The rest of my recipe stays in the kitchen. �
 | [Event Management Platform](projects/08-event-desk.md) | Funded campus club | $50–200/event | A scheduled event gives you a deadline and a buyer |
 | [Sports League Management](projects/09-league-desk.md) | Recreation coordinator | $100–500/season | Repeated scheduling work can justify a season fee |
 | [Local Business Intelligence](projects/10-local-intelligence.md) | Independent café | $50–200/month | Sell a report manually before building a dashboard |
-| [Rental Property Management Portal](projects/11-rental-desk.md) | Small landlord | $30–100/month | Recurring need, with more privacy and support obligations |
-| [Campus Marketplace](projects/12-campus-market.md) | Student sellers | $2–10/featured listing | Promotion has little value until buyers show up |
-| [Job Application Intelligence](projects/13-application-tracker.md) | Student job seekers | $5–12/month | Free spreadsheets are tough competition |
 
 If a club treasurer or league manager can introduce you to a paying customer today, start there. One concrete introduction can outweigh this ranking.
 
-## Six original projects with starter datasets
+## Four original projects with starter datasets
 
 | Project | First demo | First paid offer to test | Task board |
 |---|---|---|---|
 | [MarginWatch](projects/01-marginwatch.md) | Catch a hidden 20.83% price increase | $49 restaurant supplier comparison | [CSV](boards/01-marginwatch.csv) |
 | [BidShield](projects/02-bidshield.md) | Find a moved deadline and new signature | $35 contractor amendment review | [CSV](boards/02-bidshield.csv) |
-| [Second Chance](projects/03-second-chance.md) | Link a reissued bid to its old number | $25 for four weekly trade bulletins | [CSV](boards/03-second-chance.csv) |
 | [QueueLab](projects/04-queuelab.md) | Replay the lunch rush with two counters | $75 café staffing walkthrough | [CSV](boards/04-queuelab.csv) |
 | [Repair Atlas](projects/05-repair-atlas.md) | Look up a fault code offline by model | $99 shop manual collection setup | [CSV](boards/05-repair-atlas.csv) |
-| [Release Lens](projects/06-release-lens.md) | Catch a breaking API change in CI | $150 agency repository setup | [CSV](boards/06-release-lens.csv) |
 
-**MarginWatch** is worth trying if you can reach restaurant operators. **QueueLab** gives a strong visual demo. **Release Lens** suits backend and developer tooling roles. Defer BidShield until an estimator can verify the results, and check local reissue volume before investing in Second Chance. Repair Atlas needs a shop willing to test offline.
+**MarginWatch** is worth trying if you can reach restaurant operators. **QueueLab** gives a strong visual demo. Defer BidShield until an estimator can verify the results. Repair Atlas needs a shop willing to test offline.
 
 ## Pick by goal
 
@@ -84,9 +93,9 @@ These groupings are our judgment. Nobody has tested them with buyers yet.
 | If you mainly want | Start with | Know this first |
 |---|---|---|
 | Income soonest | [Automation Studio](projects/07-automation-studio.md) | It is client service work. The software is a small part of the value. |
-| Online work that finds answers in documents or records and links to the source | [Repair Atlas](projects/05-repair-atlas.md), [BidShield](projects/02-bidshield.md), [MarginWatch](projects/01-marginwatch.md) or [Second Chance](projects/03-second-chance.md) | Buyers must supply files they are allowed to share. Second Chance uses public notices instead. |
+| Online work that finds answers in documents or records and links to the source | [Repair Atlas](projects/05-repair-atlas.md), [BidShield](projects/02-bidshield.md) or [MarginWatch](projects/01-marginwatch.md) | Buyers must supply files they are allowed to share. |
 | The most visual interview demo | [QueueLab](projects/04-queuelab.md) | The demo runs online, but the paid offer needs an on-site visit. |
-| Engineering practice | A custom rule engine for [Release Lens](projects/06-release-lens.md), [Campus Marketplace](projects/12-campus-market.md) or [Job Applications](projects/13-application-tracker.md) | Free tools or a cold start make these hard to sell. |
+| Work that helps older adults directly | [Show Me Again](projects/11-show-me-again.md) or [Scam Pause](projects/03-scam-pause.md) | Test with older volunteers from week one. Your own guess about what is easy will be wrong. |
 
 Before choosing, check [the free and established tools you would be up against](SOURCES.md#tools-you-have-to-beat).
 
@@ -106,6 +115,6 @@ Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours 
 
 ## Keep the first version affordable
 
-Every brief has a local path using an existing computer, open tools and small fixtures. Start without paid APIs, cloud infrastructure, account systems or customer uploads. Live pilots of Event Management, the Rental Portal and Campus Marketplace will eventually need hosting, and the last two need accounts. Keep those three on fictional data until the access tests pass and the team agrees who pays for hosting. The prices in the briefs are **offers to test**, with no assumed sales or market validation. Verify tool licences, hosting terms and source permissions before distributing a product.
+Every brief has a local path using an existing computer, open tools and small fixtures. Start without paid APIs, cloud infrastructure, account systems or customer uploads. A live pilot of Event Management will eventually need hosting. Keep it on fictional data until the admission tests pass and the team agrees who pays. The prices in the briefs are **offers to test**, with no assumed sales or market validation. Verify tool licences, hosting terms and source permissions before distributing a product.
 
 Use a separate repository for the project you choose. Keep this guide as a reference and your implementation history easy to review.
