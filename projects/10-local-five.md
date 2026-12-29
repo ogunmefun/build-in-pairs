@@ -45,7 +45,7 @@ All prices are USD experiments, before costs and team time. No sales are assumed
 - Fix mistakes in public and quickly.
 - Leave out private people, rumors and crime gossip. Being useful beats being first.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Trusted local sources → possible items → duplicate and conflict checks → human editor → email and web page. Software suggests, and a person decides.
 

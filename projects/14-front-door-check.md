@@ -47,7 +47,7 @@ All prices are USD experiments, before costs and team time. No sales are assumed
 - Never pay, never leave a booking in place and never try to get around a CAPTCHA. Ask the owner for a test route, or report that part as not checked.
 - Don't collect real customer messages. Match your own test ID and ignore everything else.
 
-## Four-person roadmap
+## Four-track roadmap
 
 Owner's written permission → labeled test inquiry → arrival check → human-reply check → one plain message. The software never guesses why something broke.
 

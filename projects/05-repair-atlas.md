@@ -18,7 +18,7 @@ Start with harmless display settings and original or licensed material. Keep pri
 
 Check the four published queries. Add a stale manual revision, a mistyped model and a valid code for another model. Measure correct top results, wrong-model results and unanswered queries separately. Record index size and cold search latency on a named device.
 
-## Four-person build plan
+## Four-track build plan
 
 Authorized manual pages → versioned offline index → model-scoped lookup → verified source view. Distribute a small fictional pack for the public demo.
 

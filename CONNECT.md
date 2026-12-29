@@ -8,7 +8,7 @@
 
 ## 1. Set up the team repository
 
-1. One teammate [creates a repository](https://github.com/new) for the product. Start private with a README and invite the other three teammates through the repository’s collaborator settings. Leave Studio Four as your reference guide.
+1. One teammate [creates a repository](https://github.com/new) for the product. Start private with a README and invite the rest of your team through the repository’s collaborator settings. Leave Studio Four as your reference guide.
 2. Copy the repository address and the latest commit ID from GitHub. The ID, also called a SHA, identifies one exact version.
 3. Decide who operates each tool. Everyone uses their own credentials. Check existing plan access and usage limits before spending money. If only one assistant is available, another teammate can do the review manually.
 

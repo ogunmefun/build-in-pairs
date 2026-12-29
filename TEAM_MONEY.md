@@ -1,8 +1,8 @@
-[All projects](README.md) · [First client plan](FIRST_CLIENT.md) · [Team schedule](START_HERE.md)
+[All projects](README.md) · [First client plan](FIRST_CLIENT.md) · [Who does what](TEAM_ROLES.md) · [Team schedule](START_HERE.md)
 
-# Four people, equal shares
+# Equal shares for any team size
 
-**The short version:** costs come out first, 10% stays in a team fund and the rest is split four equal ways. Equal pay only feels fair with equal effort, so agree on the hours and the exit rules before the first dollar arrives.
+**The short version:** costs come out first, 10% stays in a team fund and the rest is split equally between everyone on the team. Equal pay only feels fair with equal effort, so agree on the hours and the exit rules before the first dollar arrives.
 
 This is a starting point for a conversation, not legal or tax advice.
 
@@ -11,7 +11,7 @@ This is a starting point for a conversation, not legal or tax advice.
 1. The customer pays the team.
 2. Pay back approved costs, with receipts.
 3. Put 10% of what's left in the team fund for tools, refunds and mistakes.
-4. Split the rest four ways, once a month.
+4. Split the rest equally, once a month, between everyone who was on the team that month. Round down to the cent and leave the spare pennies in the fund.
 
 | Example | One $500 website | Ten $40 monthly customers |
 |---|---|---|
@@ -19,22 +19,36 @@ This is a starting point for a conversation, not legal or tax advice.
 | Costs | −$20 | −$40 |
 | Team fund, 10% | −$48 | −$36 |
 | Left to split | $432 | $324 |
-| **Each person** | **$108** | **$81** |
+
+**What each person gets**
+
+| Team size | One $500 website | Ten $40 customers | Yes votes needed |
+|---|---|---|---|
+| **4** | $108 | $81 | 3 |
+| **5** | $86.40 | $64.80 | 3 |
+| **6** | $72 | $54 | 4 |
+| **7** | $61.71 | $46.28 | 4 |
+| **8** | $54 | $40.50 | 5 |
+
+**A bigger team has to sell more.** Eight people need two of those $500 jobs to earn what four people earn from one. More skills can make that possible, but only if the extra people bring in customers or finish work faster.
+
+**Count everyone who takes a share**, including whoever started the team. If someone does very little that month, use [the low-hours rule](#when-it-isnt-equal). Someone who joins later starts sharing in their first full month.
 
 These are examples, not forecasts. The person who finds the customer gets the same share as the person who writes the code. Selling is work, and so is fixing a bug at midnight.
 
 ## How the work is divided
 
-Everyone owns one part of the product and takes a turn at every sales job. Tracks A to D are named in each [project brief](README.md).
+Everyone has a product job that fits [their skills](TEAM_ROLES.md) and takes a turn at every sales job. Tracks A to D are named in each [project brief](README.md).
 
-| | Product job, all 12 weeks | Sales job in week 1 | Week 2 | Week 3 | Week 4 |
-|---|---|---|---|---|---|
-| **Person A** | Track A | Finder | Talker | Demo | Follow-up |
-| **Person B** | Track B | Talker | Demo | Follow-up | Finder |
-| **Person C** | Track C | Demo | Follow-up | Finder | Talker |
-| **Person D** | Track D | Follow-up | Finder | Talker | Demo |
+**Week 1** · Write everyone's name in a list. The first four people are Finder, Talker, Demo and Follow-up, in that order. Everyone else builds.
 
-Then repeat. [How outreach works](LOCAL_CUSTOMERS.md#how-outreach-works-with-four-people) explains the four sales jobs. Aim for 6 to 8 hours each a week, with about 2 of them on customers.
+**Every week after** · Move each person one step along this line, then back to the start:
+
+> Finder → Talker → Demo → Follow-up → build weeks → Finder
+
+With four people there are no build weeks, so everyone always has a sales job. With seven, each person sells for four weeks and then builds for three. All four sales jobs are covered every week either way. If someone was hired for their people skills, let them lead the tracker and coach the others, but don't let them carry it alone.
+
+[How outreach works](LOCAL_CUSTOMERS.md#how-outreach-works) explains the four sales jobs. Aim for 6 to 8 hours each a week, with about 2 of them on customers.
 
 ## When it isn't equal
 
@@ -43,29 +57,31 @@ Then repeat. [How outreach works](LOCAL_CUSTOMERS.md#how-outreach-works-with-fou
 | **Someone has a bad week** | Nothing changes. Exams and illness happen. Tell the team early and swap a task. |
 | **Someone does less than half the agreed hours for a month** | Talk first. If it isn't sorted out, split that month's money by hours worked, using the shared log. Go back to equal shares the next month. |
 | **Someone does far more** | Move the work around. Don't quietly keep score until you explode in week ten. |
-| **Someone spends money** | Up to $25 needs a message to the group. More needs three yes votes first. No receipt, no refund. |
-| **The vote is two against two** | Wait a day and try again. If it's still tied, choose the cheaper option that's easier to undo. |
+| **Someone spends money** | Up to $25 needs a message to the group. More needs a yes from more than half the team first. No receipt, no refund. |
+| **The vote is a tie** | Wait a day and try again. If it's still tied, choose the cheaper option that's easier to undo. |
 | **Someone leaves** | They get their share of jobs finished before their last day. They hand over accounts and notes within a week. They may show their own work in a portfolio, without customer details. |
 | **A customer wants a refund** | Use the team fund first, then share the rest equally. |
-| **The project turns into a real company** | Each person earns their 25% a little each month over a year, so nobody leaves in week two owning a quarter of it. A lawyer should write this part. |
+| **The project turns into a real company** | Start with equal slices, such as 25% each for four people or about 14% each for seven. Each person earns their slice a little each month over a year, so nobody leaves in week two still owning all of it. A lawyer should write this part. |
 
 ## The one-page agreement
 
-Copy this, fill it in together and have all four people sign it before the first sale.
+Copy this, fill it in together and have everyone sign it before the first sale.
 
 ```text
 Team and project:
-Members and tracks (A, B, C, D):
+Members, seats and tracks:
 Start date:                      We review this on:
 
-1. Money left after costs and a 10% team fund is split equally, monthly.
+1. Money left after costs and a 10% team fund is split equally, monthly,
+   between everyone on the team that month.
 2. Each of us plans ___ hours a week and logs them in: ____________
 3. Under half those hours for a month: we talk, then split that month by hours.
-4. Spending over $25 needs three yes votes. Receipts go in: ____________
+4. Spending over $25 needs yes votes from more than half of us. Receipts go in: ____________
 5. Money is received by: ____________   Two people can see the account.
 6. Who owns the code and name: ____________
 7. If someone leaves: paid for finished jobs, hands over access in 7 days.
-8. Three yes votes decide. Adding a new member needs all four.
+8. More than half of us decides. Adding a new member needs everyone,
+   and they share from their first full month.
 9. Customer data, passwords and keys never go in GitHub or group chats.
 
 Names, signatures and dates:

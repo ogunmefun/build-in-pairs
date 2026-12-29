@@ -18,7 +18,7 @@ Keep arrivals and service durations fixed across scenarios. Explain that paralle
 
 Reproduce 3.25 and 0.50 minutes of mean wait. Test idle gaps and simultaneous arrivals. Every job must start after or at arrival and no counter may serve overlapping jobs. Benchmark 100, 1,000 and 10,000 synthetic jobs separately from animation time.
 
-## Four-person build plan
+## Four-track build plan
 
 Timestamped arrivals → deterministic event log → synchronized replays and cost estimates. Run both staffing plans on the same inputs.
 
