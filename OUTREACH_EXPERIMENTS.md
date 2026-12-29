@@ -2,6 +2,8 @@
 
 # Outreach experiments: get conversations that can become paid work
 
+**Business model to evaluate:** [Combine Front Door Check, Automation Studio and Ballpark](COMBINED_SERVICE_MODEL.md) into a single offer with separate service scopes, revenue scenarios and a seven-person delivery plan.
+
 This is a **menu of untested ideas**, not proof that any channel works for Studio Four. Use it alongside [the two-week online sprint](FIND_ONLINE.md#a-two-week-online-sprint), not as another 12-week build. Choose **one offer, one customer type and at most two channels**. Use a fictional demo; do not touch a real customer's forms, accounts, code or data without authorization.
 
 ## Eight additional plays
