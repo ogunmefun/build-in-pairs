@@ -4,7 +4,7 @@
 
 **14 software projects for a four-person team in Bowie and Towson, Maryland.** Each project includes a demo you can build, four technical roles, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
 
-[Compare all 14 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find local customers](LOCAL_CUSTOMERS.md) · [Agree on money](TEAM_MONEY.md)
+[Compare all 14 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find local customers](LOCAL_CUSTOMERS.md) · [Find customers online](FIND_ONLINE.md) · [Agree on money](TEAM_MONEY.md)
 
 ## Start with a customer problem
 
@@ -20,7 +20,7 @@
 
 ## Choose a project
 
-Bring two ideas to the first meeting. Name a potential buyer for each, decide what you can demonstrate in two weeks and choose one project together. Read the [local sales plan](LOCAL_CUSTOMERS.md) for introductions and the [launch playbook](LAUNCH.md) for outreach.
+Bring two ideas to the first meeting. Name a potential buyer for each, decide what you can demonstrate in two weeks and choose one project together. Read the [local sales plan](LOCAL_CUSTOMERS.md) for introductions, the [online guide](FIND_ONLINE.md) for finding businesses from a laptop and the [launch playbook](LAUNCH.md) for outreach.
 
 ### Local business and community projects
 
