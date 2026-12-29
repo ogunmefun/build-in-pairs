@@ -1,5 +1,7 @@
 # Studio Four
 
+**Before you begin** · [Connect Claude and Codex through GitHub](CONNECT.md) and try a first handoff with your team.
+
 **14 software projects for a four-person team in Bowie and Towson, Maryland.** Each project includes a demo you can build, four technical roles, a task board and a first offer to take to a customer. Prices are experiments. We haven't validated demand yet.
 
 [Compare all 14 projects](SCORECARD.md) · [Plan the first meeting](START_HERE.md) · [Find local customers](LOCAL_CUSTOMERS.md) · [Agree on money](TEAM_MONEY.md)
