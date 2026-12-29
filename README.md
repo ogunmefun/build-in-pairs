@@ -1,4 +1,4 @@
-# Build in Pairs · Four-person edition
+# Fourfold · Four people, one real product
 
 **14 software projects for four college students who want to earn money and build a credible portfolio.** If you need income soon, try selling one small service before committing a semester to development.
 
