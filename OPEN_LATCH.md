@@ -2,6 +2,10 @@
 
 # Open Latch · Three offers, one business
 
+> **Rating 7.7/10** · Money 8 · Real use 8 · Finishable 7 · Success 7 · Edge 7 · Résumé 9
+>
+> One owner can buy up to three things from you, but three parts are harder to finish than one. This is an opinion until owners start paying. [See the scorecard](SCORECARD.md)
+
 **Working name only.** [Explore the six-month platform plan](OPEN_LATCH_PLATFORM.md) for a team of 4–7, including the booking workflow and who builds what.
 
 **The short version:** we help small home-service companies stop losing customers online. Check whether customers can reach them, fix the page if it's broken, then show a price range so people don't leave.
