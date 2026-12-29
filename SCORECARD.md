@@ -6,6 +6,7 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 
 | # | Project | Overall | Money | Real use | Finishable | Success | Edge | Résumé |
 |---|---|---|---|---|---|---|---|---|
+| ⭐ | [Open Latch](OPEN_LATCH.md) | **7.7** | 🟢 8 | 🟢 8 | 🟢 7 | 🟢 7 | 🟢 7 | 🟢 9 |
 | 1 | [Paper Ramp](projects/03-paper-ramp.md) | **8.2** | 🟢 9 | 🟢 8 | 🟢 9 | 🟢 8 | 🟡 6 | 🟢 9 |
 | 2 | [Front Door Check](projects/14-front-door-check.md) | **8.0** | 🟢 8 | 🟢 8 | 🟢 9 | 🟢 8 | 🟡 6 | 🟢 9 |
 | 3 | [Ballpark](projects/02-ballpark.md) | **8.0** | 🟢 8 | 🟢 9 | 🟢 9 | 🟢 8 | 🟡 6 | 🟢 8 |
@@ -14,9 +15,9 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 | 6 | [Town Passport](projects/08-town-passport.md) | **8.0** | 🟢 7 | 🟢 9 | 🟢 9 | 🟢 8 | 🟡 6 | 🟢 9 |
 | 7 | [The Local Five](projects/10-local-five.md) | **8.0** | 🟢 7 | 🟢 9 | 🟢 9 | 🟢 8 | 🟢 7 | 🟢 8 |
 
-**The bar is 8.0.** A project has to reach it to join this list or stay on it.
+**The bar is 8.0.** A single project has to reach it to join this list or stay on it.
 
-**Also on the list, not rated** · [Open Latch](OPEN_LATCH.md) joins Front Door Check, a website fix and Ballpark into one business. We'll score it after the first 15 conversations with owners.
+**Why Open Latch is first with a 7.7** · It's our featured plan, so we put it on top by choice. It joins Front Door Check, a website fix and Ballpark into one business. The other seven are in score order. We'll rate it again after the first 15 conversations with owners.
 
 ## Quick picks
 
@@ -34,6 +35,7 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 
 | Project | In a sentence or two | What would raise the score |
 |---|---|---|
+| Open Latch | One owner can buy up to three things from you, which makes each introduction worth more. Three parts are harder to finish than one, and nobody has bought the combination yet. | Get three owners to buy the check and one to buy a second step. |
 | Paper Ramp | Clinics and local governments have deadlines coming, and professional audits cost more than many small offices expect. Your value is fixing things and testing with people. | Get one office to share its most-used form. |
 | Front Door Check | Owners lose customers without knowing it, and you can prove it in two minutes. Form-testing tools exist, but few owners will set one up. | Get one owner to say yes to a single labeled test. |
 | Ballpark | Customers want a price and owners are tired of repeating it. DIY calculators exist, so the interview and the test on past jobs are the product. | Get one owner to share 20 past jobs with names removed. |
@@ -66,4 +68,4 @@ The old briefs are still in the [project history](https://github.com/ogunmefun/s
 
 Overall is the plain average of the six. If one thing matters most to your team, compare that column instead. A bigger team can finish faster, but [each share gets smaller](TEAM_MONEY.md#how-the-money-moves) unless you sell more.
 
-**These are informed opinions, not measurements or percentages.** They come from reading the briefs and checking some competing tools in December 2026. The same reviewer proposed and rated these ideas, so be skeptical. **Six of the seven sit exactly on 8.0**, and losing one point anywhere would drop them below the bar. No buyers were interviewed. A warm introduction to a real customer beats a small gap in scores, so rescore your project after the first five conversations.
+**These are informed opinions, not measurements or percentages.** They come from reading the briefs and checking some competing tools in December 2026. The same reviewer proposed and rated these ideas, so be skeptical. **Six of the seven single projects sit exactly on 8.0**, and losing one point anywhere would drop them below the bar. No buyers were interviewed. A warm introduction to a real customer beats a small gap in scores, so rescore your project after the first five conversations.
