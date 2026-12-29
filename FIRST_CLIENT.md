@@ -47,7 +47,7 @@ Settle these in the first week. This is a checklist for US students, not legal o
 | C | Preview, deployment and rollback | Document handoff | 3 |
 | D | Booking link, test cases and demo | Outreach and follow-up | 4 |
 
-At 16 combined hours and $20 in direct costs, $500 leaves $480 before tax, or **$30 per team hour**. An equal split would be $120 each. Include failed sales calls, revisions and support in your actual hours. Spending 300 hours for that one sale would reduce the return to $1.60 per hour.
+At 16 combined hours and $20 in direct costs, $500 leaves $480 before tax, or **$30 per team hour**. An equal split would be $120 each, or $108 each if you keep 10% in a [team fund](TEAM_MONEY.md). Include failed sales calls, revisions and support in your actual hours. Spending 300 hours for that one sale would reduce the return to $1.60 per hour.
 
 Keep the first delivery small. Build the reusable tools in the [12-week plan](projects/07-automation-studio.md) only if multiple buyers have the same problem. Record shared development time separately and include it when evaluating total returns.
 

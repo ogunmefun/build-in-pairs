@@ -11,6 +11,8 @@ These references help evaluate the ideas. None establishes willingness to pay. T
 - **Older adults and technology** · [AARP's 2026 trends report](https://www.aarp.org/pri/topics/technology/internet-media-devices/2026-technology-trends-older-adults/) says three in five adults aged 50 and over feel technology is not designed with their age in mind, and that 90% owned a smartphone in 2025. It is a survey, not proof that anyone will buy from you.
 - **Scam Pause** · Americans aged 60 and over reported more than $7.7 billion in losses in 2025, according to FBI figures [reported by Bitdefender](https://www.bitdefender.com/en-us/blog/hotforsecurity/older-adults-lost-billions-to-scammers-2026), which sells security software. Many losses are never reported, and a checker alone won't fix that.
 
+Income stories, new tools and the team-money rules have their sources beside each claim in [what has worked](WHAT_WORKS.md) and [equal shares](TEAM_MONEY.md).
+
 ## Where the borrowed ideas came from
 
 We took the idea, not the code, text, design or name. Check these yourself before quoting any number to a customer.

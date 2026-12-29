@@ -10,7 +10,7 @@ Everything happening in town is online somewhere: the library page, a council PD
 
 ## Where the idea comes from
 
-[Naptown Scoop](../SOURCES.md#where-the-borrowed-ideas-came-from) covers Annapolis, Maryland. It started in 2020 and reportedly made about $200,000 in 2023, mostly from ads. That took years, so don't quit school. **Our spin** is five items at most, a source link on every one, a large-print page for older readers and software that catches duplicates and conflicting times before readers do.
+[Naptown Scoop](../SOURCES.md#where-the-borrowed-ideas-came-from) covers Annapolis, Maryland. It started in 2020 and reportedly made about $200,000 in 2023, mostly from ads. That took years and [about $12,000 to $15,000 in ads](../WHAT_WORKS.md#local-ideas-that-made-money), so don't quit school. **Our spin** is five items at most, a source link on every one, a large-print page for older readers and software that catches duplicates and conflicting times before readers do.
 
 Write your own summary and link to the original. Don't copy articles, photos or another newsletter's style.
 

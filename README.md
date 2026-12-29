@@ -6,13 +6,11 @@
 
 **New here? Do these three things.**
 
-1. Skim the [scorecard](SCORECARD.md) and pick two projects you'd enjoy.
+1. Skim the [scorecard](SCORECARD.md), which rates all 14 on money, real use, finishing, success, edge and résumé value. Pick two you'd enjoy.
 2. Watch the [16-second demo](#the-one-id-start-with-front-door-check) below, then open one [project brief](projects/14-front-door-check.md).
 3. Bring both picks to the [45-minute first meeting](START_HERE.md) and leave with one.
 
-**Comparing ideas?** The [scorecard](SCORECARD.md) rates all 14 on money, real use, finishing, success, edge and résumé value.
-
-[Connect Claude or Codex](#my-blueprint-plug-claude-or-codex-into-your-github) · [Start here](START_HERE.md) · [Find customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Launch playbook](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
+[Connect Claude or Codex](#my-blueprint-plug-claude-or-codex-into-your-github) · [Start here](START_HERE.md) · [What has worked](WHAT_WORKS.md) · [Find customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Split the work and money](TEAM_MONEY.md) · [Launch playbook](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
 
 ## My blueprint: plug Claude or Codex into your GitHub
 
@@ -61,6 +59,11 @@ That's enough to get you moving. The rest of my recipe stays in the kitchen. �
 We're starting around **Bowie and Towson, Maryland**. They're about 36 miles apart, so pick one first. Use Google Maps to find businesses, a shared spreadsheet to remember them and Nextdoor or a local Facebook group to be seen. Then go meet people through a chamber, a campus center or an introduction.
 
 **[Read the local customer guide](LOCAL_CUSTOMERS.md)** for a 30-day plan, the apps worth using, what to say and the local rules.
+
+## What has worked, and who gets paid
+
+- **[What has worked for other people](WHAT_WORKS.md)** · Local projects that made money, the ones that flopped and what's possible now that wasn't a year ago. In one survey, 45% of US adults used AI tools for local recommendations in 2026, up from 6% in 2025.
+- **[Four people, equal shares](TEAM_MONEY.md)** · Costs first, 10% to a team fund, then four equal parts. It includes a job rotation, rules for uneven effort and a one-page agreement to sign before the first sale.
 
 ## Proven ideas, done better for our area
 

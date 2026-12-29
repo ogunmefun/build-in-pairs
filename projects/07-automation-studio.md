@@ -4,11 +4,11 @@
 
 > **Rating 7.0/10** · Money 8 · Real use 8 · Finishable 9 · Success 8 · Edge 4 · Résumé 5
 >
-> The most likely to pay someone this month. Plenty of others sell websites too. [Compare all 14](../SCORECARD.md)
+> The quickest route to a first payment if you already have an introduction. Plenty of others sell websites too. [Compare all 14](../SCORECARD.md)
 
 A local photographer already gets inquiries through social media. Show how a customer can check packages and request a date without six messages back and forth. Start by linking to the photographer’s existing scheduler.
 
-**Why pay you?** [Square](../SOURCES.md#tools-you-have-to-beat) offers a free website builder and a free booking site. Tell owners that. You're selling the finished job: their words tidied up, their prices right, the page tested on a phone and someone to call when it breaks. If a free builder suits them, set that up for them.
+**Why pay you?** [Square](../SOURCES.md#tools-you-have-to-beat) offers a free website builder and a free booking site. Tell owners that. You're selling the finished job: their words tidied up, their prices right, the page tested on a phone and someone to call when it breaks. If a free builder suits them, set that up for them. Selling plain websites cold [can be slow](../WHAT_WORKS.md#what-flopped-which-is-just-as-useful), so start with an owner who already told you about a problem.
 
 ## Build the first demo
 

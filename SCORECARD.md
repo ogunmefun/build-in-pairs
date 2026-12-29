@@ -42,7 +42,7 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 | The Local Five | You can publish this week, and local trust is hard to copy. The money starts slowly and depends on not missing a Thursday. | Get 100 confirmed readers in the first month. |
 | Front Door Check | Owners lose customers without knowing it, and you can prove it in two minutes. Form-testing tools exist, but few owners will set one up. | Get one owner to say yes to a single labeled test. |
 | Town Passport | Hundreds of real people can use it in one afternoon, which makes a great story. Event day is unforgiving, and bigger companies sell this too. | Run a free trial with three neighboring shops. |
-| Automation Studio | The most likely to pay someone this month. Plenty of others sell websites too. | Pick one type of business and get one introduction. |
+| Automation Studio | The quickest route to a first payment if you already have an introduction. Plenty of others sell websites too. | Pick one type of business and get one introduction. |
 | Show Me Again | Simple, useful and quick to finish. Apps keep changing, which is annoying for residents and good for repeat work. | Find one place that explains the same screen every day. |
 | Repair Atlas | A strong balance of useful, buildable and impressive, and the closest to a searchable document library. | Find one shop with manuals it may index. |
 | Easy Site Check | Businesses can pay, and the before-and-after sells itself. Free scanners do the first half. | Get two older volunteers to test one local site. |

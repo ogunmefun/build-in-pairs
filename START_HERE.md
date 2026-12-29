@@ -7,7 +7,7 @@ For a small client job, use [the first-client plan](FIRST_CLIENT.md) before comm
 ## First meeting · 45 minutes
 
 1. **10 minutes** · Each member names one potential user, a skill they want to practice and their weekly availability. Pick the idea with the best combination of buyer access and technical interest.
-2. **10 minutes** · Assign A, B, C and D using the project's four tracks. Agree on ownership, expenses, credit, revenue sharing and who handles support.
+2. **10 minutes** · Assign A, B, C and D using the project's four tracks. Fill in the [one-page team agreement](TEAM_MONEY.md#the-one-page-agreement) for money, hours and what happens if someone leaves.
 3. **15 minutes** · Create a separate code repository. Download that project's CSV board, open it in a spreadsheet and copy the first four rows of work into [issues](.github/ISSUE_TEMPLATE/feature.md). The board lists owners and rotating reviewers. Split each package into smaller pull requests.
 4. **10 minutes** · Run through the fictional example by hand. Agree on the data passed between tracks, how missing information appears and one result that must never happen. Book the first demo.
 

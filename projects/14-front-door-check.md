@@ -38,6 +38,8 @@ Match all four practice shops. Then replay the check history: one failed run sen
 
 All prices are USD experiments, before costs and team time. No sales are assumed.
 
+**A useful extra** · Add an [AI answer check](../WHAT_WORKS.md#the-new-service-wed-add-an-ai-answer-check) to the first visit. Ask Google Maps and ChatGPT five customer questions, then compare the answers with facts the owner confirmed. Test $40 for the check and a list of fixes. Never promise that an AI answer will change.
+
 ## Rules you don't bend
 
 - Test only a business that agreed in writing. A fake inquiry wastes someone's morning.

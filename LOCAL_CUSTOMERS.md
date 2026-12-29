@@ -56,6 +56,31 @@ These are targets to aim for, not predictions. If 15 good conversations produce 
 
 **What to send:** “Hi [name], [person] suggested I write to you. I noticed [one specific, true thing]. We made a two-minute demo that might help. Would Tuesday or Thursday morning suit you? If not, no problem, and I won't keep emailing.”
 
+## How outreach works with four people
+
+Everyone sells. Swap jobs each week so nobody gets stuck with the awkward one. The [rotation table](TEAM_MONEY.md#how-the-work-is-divided) shows whose turn it is.
+
+| Job | What they do that week | Weekly goal |
+|---|---|---|
+| **Finder** | Adds businesses to the tracker with one specific, true thing about each. Checks first that nobody contacted them already. | 20 names |
+| **Talker** | Asks for introductions, visits by permission and sends personal messages. Asks about the problem before mentioning the product. | 10 contacts, 4 conversations |
+| **Demo** | Shows the two-minute example and writes the offer the same day. | 2 demos, 1 written offer |
+| **Follow-up** | Sends one reminder, checks on current customers and updates the tracker. | No one left waiting more than 2 days |
+
+**Try these in order.** Move down the list only when the one above runs dry.
+
+1. **Introductions** from family, professors, bosses and customers.
+2. **Places where owners already meet**, such as chamber breakfasts and campus business centers.
+3. **Personal messages** that mention something real about that business.
+4. **Helpful posts** in local groups that allow them.
+5. **Paid ads** last, if ever.
+
+**The first question that works for every project:** “When did this last cost you money or time?” If they can't remember, thank them and move on. If they can, ask to show the demo.
+
+**Follow up once after a week, then stop.** A no is a result, so write down the reason.
+
+The goals are targets we picked, not averages. [What has worked](WHAT_WORKS.md) shows why: one founder sent 100 personal emails, made 30 calls and got two paying customers.
+
 ## Turn one customer into a customer base
 
 1. **Do one small job well.** Show the result in plain numbers, such as “your form works again” or “three people used the price range this week.”

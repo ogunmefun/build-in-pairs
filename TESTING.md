@@ -27,6 +27,7 @@ If `python` isn't found, try `python3` on a Mac or `py` on Windows. Expect **18 
 | Clinic sample page | axe-core 4.14.1 | Found exactly the three planted problems a tool should catch |
 | The checking script itself | Broke six things on purpose, such as a price, a link and a rating | Caught all six |
 | Outside links and key facts | Reopened 33 of the outside pages, including prices, tax, visa and hosting rules | Facts still matched, and one brief was updated |
+| New research on income, AI tools and Maryland rules | Opened each page before citing it | Income claims are labeled as self-reported. Reddit could not be opened, so it isn't used |
 
 Four samples need a person or your own code to judge: Repair Atlas, Scam Pause, Show Me Again and Story Keeper. For those, the script only checks that the sample data is complete. Easy Site Check needs axe-core and a person.
 
@@ -37,12 +38,15 @@ Four samples need a person or your own code to judge: Repair Atlas, Scam Pause, 
 - **Three projects** had no competing tool listed. Automation Studio, QueueLab and Repair Atlas now do.
 - **Story Keeper** left out that its main competitor can already record stories by phone.
 - **Small leftovers** from the earlier two-person edition were corrected, and older briefs now use the same top links as the new ones.
+- **Three gaps in the plan** were filled: [what has worked for others](WHAT_WORKS.md), [a weekly outreach routine](LOCAL_CUSTOMERS.md#how-outreach-works-with-four-people) and [equal shares for four people](TEAM_MONEY.md).
+- **Automation Studio's** claim about fast money was toned down after we found a founder who struggled to sell plain websites.
 - **The Bowie Senior Center** entry now has a phone number.
 
 ## What nobody has tested
 
 - No business owner, reader or older adult has been interviewed. Prices and ratings are informed guesses.
 - The Claude and Codex steps match the official guides, but nobody has clicked through them on a brand-new account.
+- No lawyer or accountant has read the equal-shares page or the one-page agreement.
 - Nobody phoned the Bowie and Towson groups. Confirm dates, prices and guest rules before you go.
 - The practice shops ran on Linux with Python 3.11, 3.12 and 3.13. Windows and Mac should work but were not tried.
 - The legal, tax and visa notes are a checklist, not advice.
