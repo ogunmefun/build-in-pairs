@@ -42,7 +42,7 @@ These are hypotheses and **suggested decision thresholds**, not conversion bench
 5. **Follow up once** after about a week if permitted, then stop; immediately honor opt-outs. Offer an agreed written scope to buyers who request it.
 6. **Review:** Count sent, delivered, replies, qualified conversations, demos, written offers, paid engagements, refunds, *all sales and delivery hours*, and source channel. If zero qualified conversations, revise the audience or opening; if conversations but no interest in paying, revise the problem/offer.
 
-**Practical economics check:** A $120 check that consumes six combined team hours before expenses earns at most $20 per team hour before tax. A $500 service that consumes 25 combined hours is also $20 per team hour before expenses. Set a minimum worthwhile return and a maximum delivery time before making a price promise. Never assign seven contributors to one small contract just to give everyone a task.
+**Practical economics check:** A $120 check that consumes six combined team hours before expenses earns at most $20 per team hour before tax. A $500 service that consumes 25 combined hours is also $20 per team hour before expenses. Set a minimum worthwhile return and a maximum delivery time before making a price promise. Never put the whole team on one small contract just to give everyone a task.
 
 ## Copyable opening messages (adapt, don't bulk-send)
 

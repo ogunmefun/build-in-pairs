@@ -44,7 +44,7 @@ Every score is out of 10, and higher is always better. 🟢 7–10 · 🟡 4–6
 
 ## What we cut, and why
 
-We rated every project again for a team of seven. More people mainly helps you finish, so that's the only score we were willing to raise for team size.
+We rated every project again for a team of seven. More people mainly helps you finish, so that's the only score we were willing to raise for team size. **With four people**, plan a smaller first version, and count Town Passport as 7.8 because event day needs more hands.
 
 - **Town Passport** went from 7.8 to 8.0. Its weak spot was needing hands on event day, and now you have them.
 - **Ten projects came out**: Automation Studio, Show Me Again, Repair Atlas, Easy Site Check, Story Keeper, MarginWatch, QueueLab, Big Print Calendar, Scam Pause and Sports League. Even a perfect 10 for Finishable would have left the best of them at 7.2.

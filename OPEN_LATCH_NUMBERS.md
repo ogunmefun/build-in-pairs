@@ -2,9 +2,9 @@
 
 # Open Latch · The numbers and the delivery plan
 
-This page models the initial service business. The [expanded platform scenarios](OPEN_LATCH_PLATFORM.md#subscription-scenarios) assume additional capabilities and higher prices that still need buyer validation.
+This is the only price list for Open Latch. The [six-month plan](OPEN_LATCH_PLATFORM.md) uses the same prices and the same guesses.
 
-**The short version:** in a middling first year we'd expect about $4,700 in sales and $430 each for seven people. That's pocket money and good experience, not seven jobs. The way to improve it is to find customers faster, not to add features.
+**The short version:** in a middling first year we'd expect about $4,700 in sales. That's roughly $760 each for four people or $430 each for seven, which is pocket money and good experience, not seven jobs. The way to improve it is to find customers faster, not to add features.
 
 **These are guesses, not a forecast.** Nobody has bought anything yet, and earning nothing is possible too. Replace every number here with a real one as soon as you have it.
 
@@ -78,29 +78,8 @@ Twelve customers in ten months is a lot for a new team. If one in ten owners you
 - **After 15 owners,** follow [the keep going or stop table](OPEN_LATCH.md#keep-going-or-stop).
 - **After six months,** if you're below the slow case and it isn't improving, treat it as a portfolio project or pick another idea.
 
-## Who builds what with seven people
+## Who builds it, and when
 
-This isn't a final roster. Put one or two people on each customer job, and rotate the sales work. With four people, use [the four jobs](OPEN_LATCH.md#who-does-what).
-
-| Seat | What they own | What they can show an employer |
-|---|---|---|
-| 1 | How the three parts connect | A test that runs from form to inbox to report |
-| 2 | Mobile pages that everyone can use | A before-and-after customer journey, tested by keyboard and phone |
-| 3 | Booking links and small automations | Protection against double requests and broken links |
-| 4 | Pricing rules and the estimator | Results on past jobs it never saw, and the jobs it refused to price |
-| 5 | Monitoring and alerts | Repeat runs, false-alarm rate and a recovery test |
-| 6 | Testing, privacy and releases | A release anyone can repeat, permission checks and a rollback |
-| 7 | Customers, setup and reports | A repeatable setup and a measured handoff time |
-
-Check who is allowed to do paid work before assigning any.
-
-## Build only what's needed
-
-| Weeks | Deliver | Move on when |
-|---|---|---|
-| 1–2 | One made-up demo, a permission form and first conversations | An owner confirms the problem and asks for an offer |
-| 3–5 | One small paid job with a clean handoff | It's paid, accepted and the hours are recorded |
-| 6–8 | Ballpark for one trade, tested on past jobs with names removed | The owner accepts how accurate it is, and a second owner asks |
-| 9–12 | Shared reports and monitoring, only where you keep repeating work | Repeat demand and an hourly return the team accepts |
+The [six-month plan](OPEN_LATCH_PLATFORM.md#engineering-ownership-for-47-people) splits the work for four to seven people and says what has to happen before each new step. Put one or two people on each customer job, and rotate the sales work. Check who is allowed to do paid work before assigning any.
 
 Use the owner's own website and booking tool when you can. Keep each customer's data separate, keep secrets out of GitHub and say so clearly when a check or price can't be confirmed. Don't build accounts, payments or a big dashboard before customers come back.
