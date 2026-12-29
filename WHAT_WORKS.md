@@ -31,7 +31,6 @@ Compared with late 2025. Checked December 29, 2026.
 |---|---|
 | **Customers ask AI where to go.** In [BrightLocal's survey](https://www.brightlocal.com/research/local-consumer-review-survey/) of 1,002 US adults, 45% used tools like ChatGPT for local recommendations in 2026, up from 6% in 2025. | Owners now have a new front door, and many may never have checked it. |
 | **Google Maps answers questions.** [Ask Maps](https://9to5google.com/2026/03/12/google-ask-maps/) began rolling out on March 12, 2026. Google warns that its AI answers [can sometimes be incorrect](https://support.google.com/maps/answer/16842041). | You can ask what a customer would ask and show the owner what comes back. |
-| **AI helpers can work on a schedule.** Claude added [scheduled cloud tasks](https://code.claude.com/docs/en/routines) in 2026, and Codex [added its own](https://amplifying.ai/research/coding-agents-2026). | Four students can have checks and reports prepared overnight. Claude's version is still a preview, so don't make a paying customer depend on it. |
 | **Anyone can submit an app to ChatGPT.** Submissions [opened on December 17, 2025](https://openai.com/index/developers-can-now-submit-apps-to-chatgpt/), and approved apps began appearing in the new year. | Interesting later. Get five local customers first. |
 
 **What hasn't changed:** owners still buy from people they trust, and somebody still has to go and talk to them.

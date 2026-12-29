@@ -22,3 +22,9 @@ A new contributor can get the expected result from the example, see a useful err
 ## A useful decision record
 
 Write six lines in your project’s docs folder. Describe the problem, constraints, alternatives, choice, consequence and evidence that would make you revisit it. Link the relevant pull request.
+
+## Optional coding assistants
+
+Use separate accounts and limit access to the implementation repository. Keep customer files, credentials and private discussions out of prompts. Document the setup command, test command, allowed files and data boundaries in your project instructions.
+
+For a first task, choose one board item and ask for a branch with a working example, a failure case and a list of checks actually run. Have another team member reproduce the result before merging. No paid tool is required to use this guide.

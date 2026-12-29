@@ -45,7 +45,6 @@ Four samples need a person or your own code to judge: Repair Atlas, Scam Pause, 
 ## What nobody has tested
 
 - No business owner, reader or older adult has been interviewed. Prices and ratings are informed guesses.
-- The Claude and Codex steps match the official guides, but nobody has clicked through them on a brand-new account.
 - No lawyer or accountant has read the equal-shares page or the one-page agreement.
 - Nobody phoned the Bowie and Towson groups. Confirm dates, prices and guest rules before you go.
 - The practice shops ran on Linux with Python 3.11, 3.12 and 3.13. Windows and Mac should work but were not tried.
