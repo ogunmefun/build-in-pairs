@@ -8,7 +8,7 @@ A student has 12 applications and three résumé versions. Show which version we
 
 **Offer** · Test $5–12/month. Start with a $5 month of local tracking and export support. Twenty paying students gross $100/month before any support costs.
 
-**Public launch** · Release a fictional recruiting-season dashboard and run a workshop with a career club. Compare against a free spreadsheet before pitching paid access.
+**Public launch** · Release a fictional recruiting-season dashboard and run a workshop with a career club. Compare against a free spreadsheet and [a free tracker such as Huntr](../SOURCES.md#tools-you-have-to-beat) before pitching paid access.
 
 **Opening message** · “Can you tell which résumé went to your last five applications? Try this sample and tell us whether it beats your spreadsheet.”
 

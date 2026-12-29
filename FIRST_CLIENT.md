@@ -27,6 +27,16 @@ Start with one type of business you can reach this week. A photographer with an 
 - **Boundaries** · The client owns their accounts, pays approved external costs directly and grants limited access. Exclude custom scheduling, payment handling, advertising and guaranteed bookings.
 - **Optional support** · Test $50 per month for one small update capped at 30 minutes and a monthly link check. Quote extra work separately.
 
+## Before anyone accepts money
+
+Settle these in the first week. This is a checklist for US students, not legal or tax advice.
+
+- **Work authorization** · Anyone on a student visa should ask their international student office before doing any project work for a client. F-1 off-campus work needs [authorization](https://studyinthestates.dhs.gov/students/working), and [one university's guidance](https://oiss.washu.edu/entrepreneurial-activities/) warns that self-employment generally does too, and that unpaid work may still count. Check before assigning that person a client role.
+- **Tax** · The IRS requires a return once [net self-employment earnings reach $400](https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center). Each member should record their own share and expenses from the first payment.
+- **University rules** · Check who owns work made with university equipment, funding or course credit, and whether you may sell on campus or in residence halls.
+- **Hosting** · Free plans often exclude paid work. Vercel limits its Hobby plan to [personal or non-commercial use](https://vercel.com/terms), and GitHub Pages [cannot host an online business](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Put a client site on an account the client owns, under a plan that allows business use.
+- **Who signs** · Name the person or entity making the agreement and receiving payment. Four friends sharing revenue may be treated as a partnership, so ask a campus legal or small-business clinic how to set this up.
+
 ## Make the economics work for four people
 
 | Owner | Client delivery | Business role | Example hour cap |

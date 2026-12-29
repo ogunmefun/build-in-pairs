@@ -12,7 +12,7 @@ Ask one person to try the workflow without help. If nobody experiences the probl
 
 ## Weeks 3–5 · Make one public page worth sharing
 
-Use a simple project page with a sample-only demo or runnable download. Start with one concrete outcome and a visible button. Include a captioned 60-second demo, an example result, one limitation, the price and exactly what a buyer gets. Give visitors a dedicated contact address. Test the page signed out on a phone and a laptop. Keep commercial offers on a host that permits them.
+Use a simple project page with a sample-only demo or runnable download. Start with one concrete outcome and a visible button. Include a captioned 60-second demo, an example result, one limitation, the price and exactly what a buyer gets. Give visitors a dedicated contact address. Test the page signed out on a phone and a laptop. Keep commercial offers on [a host that permits them](FIRST_CLIENT.md#before-anyone-accepts-money).
 
 | Project | Headline to test | Public action | Follow-up offer |
 |---|---|---|---|

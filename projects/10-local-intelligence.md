@@ -4,6 +4,14 @@
 
 A café owner wants to know how nearby lunch specials compare. Show five dated public menu observations and flag unmatched portions.
 
+## Build the first demo
+
+Load [five fictional menu observations](../samples/README.md#local-intelligence). Chart only the items that can fairly be compared and list the others with the reason each was left out. Every number links to its source and date.
+
+## Prove it
+
+Only two of the five rows are comparable. Confirm the report says “2 of 5” and gives no market average from so few points. Add a menu with a different unit and one with a missing price. Have a teammate re-check each published row against its source.
+
 ## First sale
 
 **Offer** · Test $50–200 per month. Offer a $75 first report covering five competitors and one product category with a brief discussion.
@@ -45,6 +53,8 @@ Prices are USD hypotheses. Start conversations in week one. Keep the first paid 
 - [ ] **10-B4 · Comparability** — Measure errors on fresh menus.
 - [ ] **10-C4 · Dashboard** — Observe a buyer interpreting the chart.
 - [ ] **10-D4 · Report delivery** — Time a full refresh.
+
+**Portfolio artifact** · A one-page report beside its evidence table, including the rows you refused to compare.
 
 Each owner should publish a reproducible test, a design decision and a measured result using fictional inputs. Keep customer data private.
 

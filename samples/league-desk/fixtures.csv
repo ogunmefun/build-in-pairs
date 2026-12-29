@@ -1,0 +1,7 @@
+game,start,field,home,away,home_score,away_score,status
+G1,09:00,North,Ash,Birch,2,1,final
+G2,09:00,South,Cedar,Dogwood,0,0,final
+G3,10:00,North,Ash,Cedar,,,scheduled
+G4,10:00,South,Birch,Dogwood,,,scheduled
+G5,11:00,North,Ash,Dogwood,,,scheduled
+G6,11:00,South,Birch,Cedar,,,scheduled

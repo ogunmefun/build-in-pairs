@@ -33,6 +33,19 @@ If a club treasurer or league manager can introduce you to a paying customer tod
 
 **MarginWatch** is worth trying if you can reach restaurant operators. **QueueLab** gives a strong visual demo. **Release Lens** suits backend and developer tooling roles. Defer BidShield until an estimator can verify the results, and check local reissue volume before investing in Second Chance. Repair Atlas needs a shop willing to test offline.
 
+## Pick by goal
+
+These groupings are our judgment. Nobody has tested them with buyers yet.
+
+| If you mainly want | Start with | Know this first |
+|---|---|---|
+| Income soonest | [Automation Studio](projects/07-automation-studio.md) | It is client service work. The software is a small part of the value. |
+| Online work that finds answers in documents or records and links to the source | [Repair Atlas](projects/05-repair-atlas.md), [BidShield](projects/02-bidshield.md), [MarginWatch](projects/01-marginwatch.md) or [Second Chance](projects/03-second-chance.md) | Buyers must supply files they are allowed to share. Second Chance uses public notices instead. |
+| The most visual interview demo | [QueueLab](projects/04-queuelab.md) | The demo runs online, but the paid offer needs an on-site visit. |
+| Engineering practice | A custom rule engine for [Release Lens](projects/06-release-lens.md), [Campus Marketplace](projects/12-campus-market.md) or [Job Applications](projects/13-application-tracker.md) | Free tools or a cold start make these hard to sell. |
+
+Before choosing, check [the free and established tools you would be up against](SOURCES.md#tools-you-have-to-beat).
+
 ## What four people can accomplish
 
 Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 288–384 team hours for one project, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
@@ -49,6 +62,6 @@ Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours 
 
 ## Keep the first version affordable
 
-Every brief has a local path using an existing computer, open tools and small fixtures. Start without paid APIs, cloud infrastructure, account systems or customer uploads. The prices in the briefs are **offers to test**, with no assumed sales or market validation. Verify tool licences, hosting terms and source permissions before distributing a product.
+Every brief has a local path using an existing computer, open tools and small fixtures. Start without paid APIs, cloud infrastructure, account systems or customer uploads. Live pilots of Event Management, the Rental Portal and Campus Marketplace will eventually need hosting, and the last two need accounts. Keep those three on fictional data until the access tests pass and the team agrees who pays for hosting. The prices in the briefs are **offers to test**, with no assumed sales or market validation. Verify tool licences, hosting terms and source permissions before distributing a product.
 
 Use a separate repository for the project you choose. Keep this guide as a reference and your implementation history easy to review.

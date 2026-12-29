@@ -4,6 +4,16 @@
 
 A software agency updates a product catalog. The endpoint still exists, but a new required query parameter means an older client can no longer send a valid request.
 
+## Check this first
+
+The free tool [oasdiff](https://github.com/oasdiff/oasdiff) already catches the break in our sample. Run it on both files in week one:
+
+```
+oasdiff breaking --fail-on ERR samples/release-lens/before.json samples/release-lens/after.json
+```
+
+Version 1.46.0 reports `new-required-request-parameter` and exits 1. **For paid work, use oasdiff as the engine** and sell the parts it leaves to the team: installing it, choosing rules, writing the migration note and training the maintainer. Build the custom rule engine below as engineering practice, or if you find a gap you can document.
+
 ## Build the first demo
 
 Compare [two OpenAPI documents](../samples/README.md#release-lens) with a local command-line tool. Match operations by path and method, then parameters by location and name. Emit a JSON report and a Markdown summary showing the old request, the offending field and a corrected example.

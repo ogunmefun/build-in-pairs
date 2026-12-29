@@ -1,0 +1,6 @@
+cafe,item,price_usd,portion,unit,includes,observed,source
+Alder,Chicken wrap,9.00,300,g,,2030-03-01,fictional-menu-1
+Basil,Chicken wrap,9.80,350,g,,2030-03-02,fictional-menu-2
+Clove,Chicken wrap,8.00,,,,2030-03-02,fictional-menu-3
+Dune,Chicken wrap,12.50,300,g,drink and side,2030-03-03,fictional-menu-4
+Elm,Chicken wrap,9.60,240,g,,2029-11-01,fictional-menu-5

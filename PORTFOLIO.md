@@ -25,6 +25,13 @@ Replace every bracket with evidence from your work. If you have no measurement, 
 | QueueLab | Built a deterministic queue simulator and validated [N] scheduling scenarios against hand-calculated reference results. |
 | Repair Atlas | Built an offline search index over [N] authorized pages with top-three accuracy of [X/Y] on previously unseen queries. |
 | Release Lens | Created a compatibility checker for [N] API changes and integrated it with [CI system], catching [X/Y] known breaking changes. |
+| Automation Studio | Delivered a mobile booking page for [client type], reducing the steps to request a date from [N] to [M] in [K] observed trials. |
+| Event Management | Built a pass scanner that admitted each pass once across [N] simultaneous-scan tests and reconciled [X/Y] entries in a rehearsal. |
+| Sports League | Wrote a rescheduler that repaired [N] simulated field closures with zero team conflicts and reported every game it could not place. |
+| Local Intelligence | Normalized [N] dated menu observations and correctly excluded [X/Y] seeded non-comparable items. |
+| Rental Portal | Implemented unit-level access rules that denied [X/Y] cross-property requests in automated tests. |
+| Campus Marketplace | Launched a one-campus bulletin with [N] listings and measured [M] genuine inquiries. |
+| Job Applications | Built an offline application tracker that restored [X/Y] records after export, removal and import. |
 
 ## Keep evidence reproducible
 

@@ -40,4 +40,43 @@ Search [the manuals](repair-atlas/manuals.md). Iris 20 E7 returns Calendar on pa
 
 Compare [before](release-lens/before.json) and [after](release-lens/after.json). GET /items now requires the region query parameter. Sort is optional and lang is unchanged. An old request with only lang fails the new declared requirements. Reversing the comparison must never report a newly required region.
 
+## Event Management
+
+Process [the scans](event-desk/scans.csv) in order against [the passes](event-desk/passes.csv).
+
+| Scan | Pass | Expected result |
+|---|---|---|
+| 1 | P-7Q2K | admitted |
+| 2 | P-7Q2K | refused · already used at 18:00:05 |
+| 3 | P-3X8R | refused · cancelled |
+| 4 | P-9M4T | admitted |
+| 5 | P-9M4T | refused · already used |
+| 6 | P-0000 | refused · unknown pass |
+
+Two guests are admitted and P-5H6W never arrives. Scans 4 and 5 share a timestamp, so if they run in parallel either door may win, but only one.
+
+## Sports League
+
+[Six fixtures](league-desk/fixtures.csv) form a four-team round robin with one-hour slots. G1 and G2 are final when the South field closes. [The open slots](league-desk/open-slots.csv) are all that remain.
+
+- G1 and G2 keep their results. G3 stays at 10:00 and G5 at 11:00, both on North.
+- G4 and G6 move to North at 12:00 and 13:00, in either order.
+- Without the 13:00 slot, exactly one of G4 and G6 is reported as unplaced.
+
+With three points for a win and one for a draw, the standings after G1 and G2 are Ash 3, Cedar and Dogwood tied on 1, and Birch 0. Show the tie as a tie.
+
+## Local Intelligence
+
+Review [the menu observations](local-intelligence/menus.csv) as of March 5, 2030. Treat anything older than 60 days as stale.
+
+| Café | Expected result |
+|---|---|
+| Alder | comparable · $3.00 per 100 g |
+| Basil | comparable · $2.80 per 100 g |
+| Clove | needs_review · portion unknown |
+| Dune | not comparable · price includes a drink and side |
+| Elm | stale · observed 124 days earlier |
+
+Basil has the higher menu price but the lower price by weight. Do not publish an average from two rows.
+
 [Back to the projects](../README.md)

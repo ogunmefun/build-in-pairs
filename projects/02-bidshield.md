@@ -58,7 +58,7 @@ Keep the same owner letter throughout. Each package includes tests, documentatio
 
 **First message** · “Can you find both changes in this amendment in under a minute? I’d like to compare our checklist with your current review on a closed bid.”
 
-**First paid delivery** · $35 for one assisted comparison of two text PDFs up to 20 pages each, with a page-linked change list and a 10-minute handoff. Decline unsupported scans. Budget 30 minutes total.
+**First paid delivery** · $35 for one assisted comparison of two text PDFs up to 20 pages each, with a page-linked change list and a 10-minute handoff. Decline unsupported scans. Budget 30 minutes total. State in writing that this is a second look, and that the contractor must check the original documents and stays responsible for the bid. One missed form can cost far more than $35, so do not sell this until an estimator has checked your results.
 
 **Next sale** · Offer a prepaid $120 pack of four comparable reviews. Five packs would bill $600 once. Track minutes per pair before offering larger documents.
 

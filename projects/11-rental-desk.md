@@ -4,6 +4,10 @@
 
 A small landlord loses routine maintenance requests in chat. Demonstrate a fictional repair moving from reported to scheduled to completed with a visible history.
 
+## Check this first
+
+[Innago](../SOURCES.md#tools-you-have-to-beat) describes itself as free for landlords, with maintenance tracking included. Ask three landlords why they don't use a free suite before writing code. If the answer is setup time, test a one-time fee to set one up for them. That also avoids storing tenant data yourselves.
+
 ## First sale
 
 **Offer** · Test $30–100 monthly. Offer $50/month for one property and routine ticket tracking. Exclude payments, tenant screening, emergency dispatch and sensitive attachments.
