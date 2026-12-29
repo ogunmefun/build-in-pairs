@@ -16,13 +16,13 @@ Use a simple project page with a sample-only demo or runnable download. Start wi
 
 | Project | Headline to test | Public action | Follow-up offer |
 |---|---|---|---|
+| Ballpark | Would your customers use this at 10 p.m.? | Price a fictional driveway | Test your pricing on past jobs |
+| Town Passport | Which Saturday should be busier? | Collect three sample stamps | Run a three-shop trial |
+| The Local Five | What did you find out about too late? | Read the sample issue | Sign up, then sponsor later |
 | Front Door Check | Your form says thanks. Did the message arrive? | Compare two practice shops | Approve one labeled test |
 | Automation Studio | How many messages does a booking take? | Try a sample booking | Request a fixed-price page |
-| Event Management | Can the same pass get in twice? | Scan sample passes | Book a rehearsal |
 | Sports League | A field closed. Who plays next? | Replay a rainout | Reserve a season setup |
-| Local Intelligence | What does lunch cost nearby? | Review a fictional menu comparison | Commission a local report |
 | MarginWatch | Did your cheaper case actually get more expensive? | Compare the two cases | Book a supplier comparison |
-| BidShield | Can you find both changes before bid day? | Inspect an amendment | Request a reviewed change list |
 | QueueLab | When should the second counter open? | Replay the rush | Schedule a site walkthrough |
 | Repair Atlas | Same error code, different model. Which page fits? | Try the offline pack | Book a collection setup |
 | Show Me Again | The app changed again. Where did the button go? | Print a sample guide | Request three guides |

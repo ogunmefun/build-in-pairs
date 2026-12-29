@@ -50,9 +50,21 @@ Buttons move around, so if yours don't match, trust the official [Claude guide](
 
 That's enough to get you moving. The rest of my recipe stays in the kitchen. 🍳
 
-## The one I'd bet on: Front Door Check
+## Proven ideas, done better for our town
 
-**[Front Door Check](projects/14-front-door-check.md) is the highest scorer in this guide at 8.0 out of 10.** A customer fills in a contact form, sees “Thanks!” and the message goes nowhere. The owner never finds out. Your team tests the form, booking link and phone number on a schedule, checks whether a person ever replied, and tells the owner in plain English.
+We don't need a completely original idea. These three already work somewhere else. We borrowed the idea, changed it for small local groups and credited where it came from. No copied code, wording or branding.
+
+| Project | Already working elsewhere | Our spin | Offer to test | Rating |
+|---|---|---|---|---|
+| [Ballpark](projects/02-ballpark.md) | Instant roof quotes, listed at $350 a month | Price ranges for trades too small for that, tested on their own past jobs | $250 setup | **8.0** |
+| [The Local Five](projects/10-local-five.md) | A small-city newsletter that reportedly made about $200,000 in 2023 | Five useful things a week, with a source link on each | $120 for four sponsor spots | **8.0** |
+| [Town Passport](projects/08-town-passport.md) | One town logged 4,424 shop check-ins in a day | A flat price, paper cards too, and people there to help on the day | $350 per event | **7.8** |
+
+**They feed each other.** The Local Five builds an audience, Town Passport gives it something to do, and Ballpark and Front Door Check help the shops you meet along the way. Pick one to start. Four people can't launch four things at once.
+
+## The one I'd start with: Front Door Check
+
+**[Front Door Check](projects/14-front-door-check.md) scores 8.0 and needs no audience, event or price list to demo.** A customer fills in a contact form, sees “Thanks!” and the message goes nowhere. The owner never finds out. Your team tests the form, booking link and phone number on a schedule, checks whether a person ever replied, and tells the owner in plain English.
 
 - **Why owners may care** · In a [2024 vendor study of 225 businesses](SOURCES.md#evidence-worth-looking-at), 42% of website inquiries got no response and almost 5% of forms were broken.
 - **What to sell** · $120 for the first check, then $40 a month. Those are prices to test, not promises.
@@ -73,27 +85,17 @@ Older adults and the people who serve them are customers worth building for. In 
 
 Each has [starter data with expected results](samples/README.md). Read [working with older customers](LAUNCH.md#working-with-older-customers) before you pitch any of them.
 
-## Four service ideas ranked by where I’d start selling
+## The rest of the list
 
-| Project | First buyer | Offer to test | Why it ranks here |
-|---|---|---|---|
-| [Small Business Automation Studio](projects/07-automation-studio.md) | Photographer, barber or cleaner | $500 site | One owner can approve a clearly defined job |
-| [Event Management Platform](projects/08-event-desk.md) | Funded campus club | $50–200/event | A scheduled event gives you a deadline and a buyer |
-| [Sports League Management](projects/09-league-desk.md) | Recreation coordinator | $100–500/season | Repeated scheduling work can justify a season fee |
-| [Local Business Intelligence](projects/10-local-intelligence.md) | Independent café | $50–200/month | Sell a report manually before building a dashboard |
+| Project | First demo | First paid offer to test |
+|---|---|---|
+| [Automation Studio](projects/07-automation-studio.md) | A phone page with three packages and a booking link | $500 small-business site |
+| [Repair Atlas](projects/05-repair-atlas.md) | Look up a fault code offline by model | $99 shop manual collection setup |
+| [MarginWatch](projects/01-marginwatch.md) | Catch a hidden 20.83% price increase | $49 restaurant supplier comparison |
+| [QueueLab](projects/04-queuelab.md) | Replay the lunch rush with two counters | $75 café staffing walkthrough |
+| [Sports League](projects/09-league-desk.md) | Repair a rained-out schedule | $150 season setup |
 
-If a club treasurer or league manager can introduce you to a paying customer today, start there. One concrete introduction can outweigh this ranking.
-
-## Four original projects with starter datasets
-
-| Project | First demo | First paid offer to test | Task board |
-|---|---|---|---|
-| [MarginWatch](projects/01-marginwatch.md) | Catch a hidden 20.83% price increase | $49 restaurant supplier comparison | [CSV](boards/01-marginwatch.csv) |
-| [BidShield](projects/02-bidshield.md) | Find a moved deadline and new signature | $35 contractor amendment review | [CSV](boards/02-bidshield.csv) |
-| [QueueLab](projects/04-queuelab.md) | Replay the lunch rush with two counters | $75 café staffing walkthrough | [CSV](boards/04-queuelab.csv) |
-| [Repair Atlas](projects/05-repair-atlas.md) | Look up a fault code offline by model | $99 shop manual collection setup | [CSV](boards/05-repair-atlas.csv) |
-
-**MarginWatch** is worth trying if you can reach restaurant operators. **QueueLab** gives a strong visual demo. Defer BidShield until an estimator can verify the results. Repair Atlas needs a shop willing to test offline.
+If someone can introduce you to a paying customer for any of these today, start there. One concrete introduction can outweigh any ranking.
 
 ## Pick by goal
 
@@ -102,8 +104,10 @@ These groupings are our judgment. Nobody has tested them with buyers yet.
 | If you mainly want | Start with | Know this first |
 |---|---|---|
 | The best overall balance | [Front Door Check](projects/14-front-door-check.md) | You need written permission from every owner before you test anything. |
+| A proven idea to adapt | [Ballpark](projects/02-ballpark.md) or [Town Passport](projects/08-town-passport.md) | Bigger companies already sell these. You win on price, patience and being nearby. |
+| Something the whole town can use | [The Local Five](projects/10-local-five.md) | You can start this week, but the money comes slowly. |
 | Income soonest | [Automation Studio](projects/07-automation-studio.md) | It is client service work. The software is a small part of the value. |
-| Online work that finds answers in documents or records and links to the source | [Repair Atlas](projects/05-repair-atlas.md), [BidShield](projects/02-bidshield.md) or [MarginWatch](projects/01-marginwatch.md) | Buyers must supply files they are allowed to share. |
+| Online work that finds answers in documents or records and links to the source | [Repair Atlas](projects/05-repair-atlas.md) or [MarginWatch](projects/01-marginwatch.md) | Buyers must supply files they are allowed to share. |
 | The most visual interview demo | [QueueLab](projects/04-queuelab.md) | The demo runs online, but the paid offer needs an on-site visit. |
 | Work that helps older adults directly | [Show Me Again](projects/11-show-me-again.md) or [Scam Pause](projects/03-scam-pause.md) | Test with older volunteers from week one. Your own guess about what is easy will be wrong. |
 
@@ -125,6 +129,6 @@ Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours 
 
 ## Keep the first version affordable
 
-Every brief has a local path using an existing computer, open tools and small fixtures. Start without paid APIs, cloud infrastructure, account systems or customer uploads. A live pilot of Event Management will eventually need hosting. Keep it on fictional data until the admission tests pass and the team agrees who pays. The prices in the briefs are **offers to test**, with no assumed sales or market validation. Verify tool licences, hosting terms and source permissions before distributing a product.
+Every brief has a local path using an existing computer, open tools and small fixtures. Start without paid APIs, cloud infrastructure, account systems or customer uploads. A live Town Passport event will need hosting. Keep it on fictional data until the rehearsal passes and the team agrees who pays. The prices in the briefs are **offers to test**, with no assumed sales or market validation. Verify tool licences, hosting terms and source permissions before distributing a product.
 
 Use a separate repository for the project you choose. Keep this guide as a reference and your implementation history easy to review.

@@ -35,6 +35,7 @@ Settle these in the first week. This is a checklist for US students, not legal o
 - **Tax** · The IRS requires a return once [net self-employment earnings reach $400](https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center). Each member should record their own share and expenses from the first payment.
 - **University rules** · Check who owns work made with university equipment, funding or course credit, and whether you may sell on campus or in residence halls.
 - **Hosting** · Free plans often exclude paid work. Vercel limits its Hobby plan to [personal or non-commercial use](https://vercel.com/terms), and GitHub Pages [cannot host an online business](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits). Put a client site on an account the client owns, under a plan that allows business use.
+- **Email** · Commercial email in the US needs a clear way to opt out and a [valid postal address](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). A registered PO box counts, so nobody has to publish a home address.
 - **Who signs** · Name the person or entity making the agreement and receiving payment. Four friends sharing revenue may be treated as a partnership, so ask a campus legal or small-business clinic how to set this up.
 
 ## Make the economics work for four people

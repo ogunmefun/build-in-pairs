@@ -15,10 +15,6 @@ Compare [before](marginwatch/before.csv) with [after](marginwatch/after.csv). Li
 | North | SALT-04 | 6 → absent | missing |
 | South | TEA-05 | absent → 6 | new |
 
-## BidShield
-
-Compare [original](bidshield/original.txt) and [amendment](bidshield/amendment.txt). Page 1 moves the deadline seven days at the same time. Page 2 adds signed acknowledgment. The insurance requirement merely moves. Ignore document headers.
-
 ## QueueLab
 
 Replay [the arrivals](queuelab/arrivals.csv) in file order. Assign each job to the earliest available server, breaking ties by lower server ID. Start at the later of arrival and availability. Time starts at minute zero.
@@ -32,21 +28,6 @@ Replay [the arrivals](queuelab/arrivals.csv) in file order. Assign each job to t
 
 Search [the manuals](repair-atlas/manuals.md). Iris 20 E7 returns Calendar on page 4. Iris 20S E7 returns Labels on page 9. E7 alone requires a model. Iris 20 E8 has no matching entry.
 
-## Event Management
-
-Process [the scans](event-desk/scans.csv) in order against [the passes](event-desk/passes.csv).
-
-| Scan | Pass | Expected result |
-|---|---|---|
-| 1 | P-7Q2K | admitted |
-| 2 | P-7Q2K | refused · already used at 18:00:05 |
-| 3 | P-3X8R | refused · cancelled |
-| 4 | P-9M4T | admitted |
-| 5 | P-9M4T | refused · already used |
-| 6 | P-0000 | refused · unknown pass |
-
-Two guests are admitted and P-5H6W never arrives. Scans 4 and 5 share a timestamp, so if they run in parallel either door may win, but only one.
-
 ## Sports League
 
 [Six fixtures](league-desk/fixtures.csv) form a four-team round robin with one-hour slots. G1 and G2 are final when the South field closes. [The open slots](league-desk/open-slots.csv) are all that remain.
@@ -56,20 +37,6 @@ Two guests are admitted and P-5H6W never arrives. Scans 4 and 5 share a timestam
 - Without the 13:00 slot, exactly one of G4 and G6 is reported as unplaced.
 
 With three points for a win and one for a draw, the standings after G1 and G2 are Ash 3, Cedar and Dogwood tied on 1, and Birch 0. Show the tie as a tie.
-
-## Local Intelligence
-
-Review [the menu observations](local-intelligence/menus.csv) as of March 5, 2030. Treat anything older than 60 days as stale.
-
-| Café | Expected result |
-|---|---|
-| Alder | comparable · $3.00 per 100 g |
-| Basil | comparable · $2.80 per 100 g |
-| Clove | needs_review · portion unknown |
-| Dune | not comparable · price includes a drink and side |
-| Elm | stale · observed 124 days earlier |
-
-Basil has the higher menu price but the lower price by weight. Do not publish an average from two rows.
 
 ## Scam Pause
 
@@ -140,5 +107,50 @@ Start [the practice shops](front-door-check/practice_shop.py) with `python sampl
 Replay [the check history](front-door-check/runs.csv). Alert after two missing results in a row. Expect one alert at run 5 and one recovery message at run 7. Run 2 is a single blip and sends nothing.
 
 Read [the reply log](front-door-check/replies.csv) as of May 10, 2030 at 09:00 UTC. A person answered two of four inquiries, after 40 minutes and 24 hours. Q3 has waited 66 hours. Q4 got only an automatic reply, so it still counts as unanswered. Say “2 of 4 answered”. An average reply time alone would hide the two that nobody answered.
+
+## Ballpark
+
+Apply [the rules](ballpark/rules.csv) to [the past jobs](ballpark/past_jobs.csv). Add the base to size times rate, multiply if steep, then apply the $100 minimum. Take 15% either side. Round the low end down and the high end up to the next $5. The low end never goes under the minimum.
+
+| Job | Calculated price | Range shown | Actual price | Result |
+|---|---|---|---|---|
+| J1 | $150 | $125–175 | $155 | inside |
+| J2 | $210 | $175–245 | $235 | inside |
+| J3 | $100 | $100–115 | $100 | inside |
+| J4 | $216 | $180–250 | $290 | **missed** · ask the owner why |
+| J5 | none | needs a visit | $700 | larger than the tested sizes |
+
+Report “3 of 4 priced jobs were inside the range, and 1 was not priced”. Four jobs are far too few to promise accuracy.
+
+## Town Passport
+
+The event runs from 10:00 to 18:00. Check [the scans](town-passport/checkins.csv) against [the shop codes](town-passport/shops.csv).
+
+| Check-in | Expected result |
+|---|---|
+| C1 | stamp for Fern Books |
+| C2 | no second stamp · already visited |
+| C3 | refused · that code belongs to a different shop |
+| C4 | stamp for Mill Bakery |
+| C5 | stamp for Oak Toys · P1 is finished and gets one prize entry |
+| C6 | held for a person · scanned at 15:00 but received at 18:20 |
+| C7 | refused · the event is over |
+
+Each shop has one confirmed visit. P2 has no stamps yet, only one waiting for review.
+
+## The Local Five
+
+Build the May 9, 2030 issue from [the items](local-five/items.csv).
+
+| Items | Expected result |
+|---|---|
+| I1 and I2 | one listing with both source links |
+| I8 | ready |
+| I5 | ready, in a separate box labeled “Sponsored” |
+| I4 | held · no source |
+| I6 and I7 | held · the choir and the hall give different start times |
+| I3 | dropped · already happened |
+
+The issue has two items and one sponsor. Short is fine. Making something up to reach five is not.
 
 [Back to the projects](../README.md)

@@ -20,14 +20,14 @@ Replace every bracket with evidence from your work. If you have no measurement, 
 | Project | Example bullet |
 |---|---|
 | MarginWatch | Built a unit-price reconciliation engine for [N] supplier rows, correctly flagging [X/Y] seeded price and quantity changes. |
-| BidShield | Implemented page-linked PDF comparisons that surfaced [X/Y] manually labeled changes with [N] false positives. |
 | QueueLab | Built a deterministic queue simulator and validated [N] scheduling scenarios against hand-calculated reference results. |
 | Repair Atlas | Built an offline search index over [N] authorized pages with top-three accuracy of [X/Y] on previously unseen queries. |
+| Ballpark | Built a pricing engine for [N] local trades whose ranges contained [X/Y] past job prices held back from setup. |
+| Town Passport | Built a check-in system that handled [N] visitors across [M] shops and refused [X/Y] seeded bad scans. |
+| The Local Five | Published [N] issues to [M] confirmed readers, with software that caught [X/Y] seeded duplicates and date conflicts. |
 | Front Door Check | Built browser checks that caught [X/Y] seeded inquiry failures with [N] false alarms in [M] runs, and monitored [K] businesses with permission. |
 | Automation Studio | Delivered a mobile booking page for [client type], reducing the steps to request a date from [N] to [M] in [K] observed trials. |
-| Event Management | Built a pass scanner that admitted each pass once across [N] simultaneous-scan tests and reconciled [X/Y] entries in a rehearsal. |
 | Sports League | Wrote a rescheduler that repaired [N] simulated field closures with zero team conflicts and reported every game it could not place. |
-| Local Intelligence | Normalized [N] dated menu observations and correctly excluded [X/Y] seeded non-comparable items. |
 | Show Me Again | Designed large-print guides that helped [X/Y] older volunteers finish [task] unaided, after revising [N] steps from observation. |
 | Easy Site Check | Reviewed [N] business pages with axe-core and human checks, finding [M] barriers the automated tool did not report. |
 | Story Keeper | Built a transcript editor linking [N] quotes to audio and excluding [X/Y] private passages from every export. |
