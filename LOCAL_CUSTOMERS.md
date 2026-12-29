@@ -4,7 +4,7 @@
 
 **The short version:** pick one town, meet people through places they already trust, and use apps to follow up. Your first ten customers will probably come from introductions. No app will do that part for you, sorry.
 
-[First client plan](FIRST_CLIENT.md) covers your first offer and price. This page covers where to find people and how to turn one sale into a customer base.
+[First client plan](FIRST_CLIENT.md) covers your first offer and price. This page covers where to find people and how to turn one sale into a customer base. For searches, message templates and a two-week online plan, see [finding customers online](FIND_ONLINE.md).
 
 ## Start with one town
 
