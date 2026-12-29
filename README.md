@@ -36,6 +36,8 @@ Every project here scores at least **8.0 out of 10** with us. We cut the rest, b
 
 We don't need a completely original idea. Most of these already work somewhere else, and we [credit where they came from](SOURCES.md#where-the-borrowed-ideas-came-from). No copied code, wording or branding.
 
+**Want one bigger idea?** [The ultimate version](ULTIMATE_VERSION.md) joins Front Door Check, a website fix and Ballpark into one business for home-service companies. It's a plan to test, and you still sell one step at a time.
+
 **They feed each other.** Front Door Check and Paper Ramp find problems, the [first-client plan](FIRST_CLIENT.md) covers small website fixes, and The Local Five gives Town Passport an audience. Pick one to start. Even seven people can't launch seven things at once.
 
 If someone can introduce you to a paying customer for one of these today, start there. One real introduction beats any ranking.
