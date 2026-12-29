@@ -1,23 +1,27 @@
-# Build in Pairs
+# Build in Pairs · Four-person edition
 
-**Six software projects for two developers.** Pick one, ship a working demo, and find out whether a real customer would pay for it.
+**Six software projects for a team of four.** Work in two rotating pairs, ship a demo in two weeks and spend the next ten weeks building a reliable product and testing whether customers will pay.
 
-Each brief gives you a technical problem to solve, a small example with a known answer, work for two contributors, and a way to demonstrate what you built. This repository is a collection of project briefs and starter data. The applications are yours to build.
+Each brief includes **four technical roles, 16 work packages, fictional data, a public launch idea, an outreach script and a priced pilot**. These are project plans. The applications and customer results are yours to build.
 
-## Pick a project
+[Start here](START_HERE.md) · [Find your first customers](LAUNCH.md) · [Build a portfolio](PORTFOLIO.md)
 
-| Project | What you’ll show in a demo | Engineering focus | First potential buyer |
+## Pick one project
+
+| Project | First demo | First paid offer to test | Task board |
 |---|---|---|---|
-| [01 · MarginWatch](projects/01-marginwatch.md) | A cheaper case of oil that costs **20.83% more per litre** | Data pipelines, unit conversions, financial arithmetic | Independent restaurant |
-| [02 · BidShield](projects/02-bidshield.md) | A bid deadline moves and a new form becomes mandatory | PDF parsing, version comparison, evidence tracking | Small contractor |
-| [03 · Second Chance](projects/03-second-chance.md) | A failed public tender returns under a different ID | Entity resolution, search, data provenance | Regional supplier |
-| [04 · QueueLab](projects/04-queuelab.md) | Replay a lunch rush with one extra staff member | Discrete-event simulation, interactive visualization | Café or service counter |
-| [05 · Repair Atlas](projects/05-repair-atlas.md) | The same fault code means different things on two machines | Offline search, ranking, information retrieval | Equipment repair shop |
-| [06 · Release Lens](projects/06-release-lens.md) | A harmless-looking API update breaks a client | Developer tools, schema analysis, CI integration | Software agency |
+| [MarginWatch](projects/01-marginwatch.md) | Catch a hidden 20.83% price increase | $49 restaurant supplier comparison | [CSV](boards/01-marginwatch.csv) |
+| [BidShield](projects/02-bidshield.md) | Find a moved deadline and new signature | $35 contractor amendment review | [CSV](boards/02-bidshield.csv) |
+| [Second Chance](projects/03-second-chance.md) | Link a reissued bid to its old number | $25 for four weekly trade bulletins | [CSV](boards/03-second-chance.csv) |
+| [QueueLab](projects/04-queuelab.md) | Replay the lunch rush with two counters | $75 café staffing walkthrough | [CSV](boards/04-queuelab.csv) |
+| [Repair Atlas](projects/05-repair-atlas.md) | Look up a fault code offline by model | $99 shop manual collection setup | [CSV](boards/05-repair-atlas.csv) |
+| [Release Lens](projects/06-release-lens.md) | Catch a breaking API change in CI | $150 agency repository setup | [CSV](boards/06-release-lens.csv) |
 
-**Our first pick is MarginWatch.** Two people can build the first version independently from the same CSV files, then demonstrate a result a buyer can verify with a calculator. Start with [the two-week plan](START_HERE.md).
+**My first pick is MarginWatch** if you can reach restaurant operators. A buyer can check the result with a calculator. **QueueLab** gives the strongest visual demo. **Release Lens** suits a team targeting backend and developer tooling roles. If you have access to contractors, test BidShield first. Second Chance needs enough repeat opportunities to sustain a subscription. Repair Atlas is strongest with an instructor or shop willing to test offline.
 
-If both of you want backend experience, try Release Lens. If you want a visual demo for interviews, pick QueueLab. If you already know a contractor, ask them to walk you through a past bid before choosing between BidShield and Second Chance.
+## What four people can accomplish
+
+Budget **6–8 hours per person per week for 12 weeks**. That’s 72–96 hours each, or 288–384 team hours for one project, including interviews, testing and launch. Use the schedule as an estimate. If a project fails its demand check, change course early.
 
 ## What to ship
 

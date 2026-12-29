@@ -1,6 +1,6 @@
 ---
 name: Project task
-about: One testable piece of a two-person project
+about: One testable piece of a four-person project
 title: "[Project] "
 ---
 
@@ -14,6 +14,6 @@ title: "[Project] "
 
 - [ ] Normal input produces the expected result.
 - [ ] One misleading or invalid input is handled safely.
-- [ ] The partner can reproduce the result independently.
+- [ ] The assigned reviewer can reproduce the result independently.
 
 ## Outside this task

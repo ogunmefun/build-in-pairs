@@ -1,19 +1,42 @@
-# Your first two weeks
+# Four people, twelve weeks, one product
 
-[Choose a different project](README.md) if you have stronger access to a different customer. This plan uses MarginWatch. The goal is a small working application and evidence of individual contributions.
+[Choose a project](README.md) · [Launch plan](LAUNCH.md) · [Working agreement](CONTRIBUTING.md)
 
-## First meeting · 30 minutes
+## First meeting · 45 minutes
 
-- Each partner names one person who could evaluate the demo, one skill they want to practice and the time they can commit.
-- Pick one project. Agree on ownership, credit, expenses and how you would divide revenue before taking money.
-- Create a separate code repository. Give both contributors their own commits and pull requests.
-- Open the tickets below using [the issue template](.github/ISSUE_TEMPLATE/feature.md). Agree on the shared data contract before splitting up.
+1. **10 minutes** · Each member names one potential user, a skill they want to practice and their weekly availability. Pick the idea with the best combination of buyer access and technical interest.
+2. **10 minutes** · Assign A, B, C and D using the project's four tracks. Agree on ownership, expenses, credit, revenue sharing and who handles support.
+3. **15 minutes** · Create a separate code repository. Download that project's CSV board, open it in a spreadsheet and copy the first four rows of work into [issues](.github/ISSUE_TEMPLATE/feature.md). The board lists owners and rotating reviewers. Split each package into smaller pull requests.
+4. **10 minutes** · Run through the fictional example by hand. Agree on the data passed between tracks, how missing information appears and one result that must never happen. Book the first demo.
 
-## Shared example
+## Weekly rhythm
+
+Each person budgets 4–5 hours building, 1 hour reviewing and testing, and 1–2 hours interviewing, demonstrating or supporting users. Rotate who leads the public demo. Keep a visible list of dependencies and integrate every week.
+
+| Week | Team deliverable | Evidence to collect |
+|---|---|---|
+| 1 | Shared contract and four independent prototypes | Twelve potential contacts and an example each owner can reproduce |
+| 2 | One path across all four components | A recorded demo, five interview attempts with outcomes and a go or stop decision |
+| 3 | Additional inputs and explicit error states | A fresh case written by another member for each track |
+| 4 | Integrated workflow with visible evidence | One unaided user session and the biggest source of confusion |
+| 5 | Public sample page and proposed price | A phone check, a clean installation and first reactions to the offer |
+| 6 | Harder edge cases and a recovery path | A direct outreach round and a failure log |
+| 7 | Performance and accessibility work | A community demo and before/after measurements on the same device |
+| 8 | Pilot-ready build | A privacy check, agreed acceptance criteria and written offers |
+| 9 | First supervised pilot or documented rejection | Actual delivery hours, defects and buyer objections |
+| 10 | Corrections and repeatable onboarding | A second person reproduces the setup independently |
+| 11 | Tagged release and public demonstration | Reproducible results, public example and support instructions |
+| 12 | Repeat sale attempt and retrospective | Net receipts, hours, four portfolio entries and a continue, change or stop decision |
+
+Do not charge for work that fails the project's quality checks. If you finish early, compare against the customer's current process on unfamiliar examples and improve the weakest measured result.
+
+## Example handoff · MarginWatch
+
+A imports files, B calculates unit costs, C shows the evidence and D builds the report. C and D can use the following record while A and B develop their components. Other teams should write a comparable example from [their sample data](samples/README.md).
 
 Use [the earlier invoice](samples/marginwatch/before.csv) and [the later invoice](samples/marginwatch/after.csv). Both use USD. A row gives the **total volume or mass in one case**, plus the price of that case. Treat the item ID as stable only within a supplier.
 
-The first contract both partners should agree on is this comparison record. Decimal strings avoid premature rounding.
+The first contract all four members should agree on is this comparison record. Decimal strings avoid premature rounding.
 
 ```json
 {
@@ -30,21 +53,9 @@ The first contract both partners should agree on is this comparison record. Deci
 
 Row numbers include the header as row 1. Required statuses are increase, decrease, unchanged, new, missing and needs_review. Records without a valid comparison must have null prices or percent where unknown.
 
-## Sprint board
 
-| Days | Partner A | Partner B | Shared acceptance |
-|---|---|---|---|
-| 1–2 | Write the CSV reader and column validation | Build a comparison table using the example record | Both agree on statuses, precision and line numbers |
-| 3–4 | Normalize grams and kilograms, litres and millilitres | Build file selection, validation messages and source details | Both sample files load locally |
-| 5–6 | Join by supplier and SKU, flag duplicate keys | Add keyboard-accessible filtering, sorting and review flags | An unmatched product never appears as a saving |
-| 7 | Review B’s interface and keyboard flow | Review A’s arithmetic and error handling | Run the [six published examples](samples/README.md) together |
-| 8–9 | Add a test suite with unfamiliar units and malformed rows | Create a printable summary and a narrow-screen layout | No confidential data leaves the device |
-| 10–11 | Try a clean install on another machine | Lead a five-minute usability session | Record errors, completion time and confusion |
-| 12–14 | Fix the most serious defect and write a design note | Record the demo and write the customer experiment | Tag a version, publish limitations and decide whether to continue |
 
-Swap roles if that better fits your goals. Each partner should own at least one user-facing behavior and one automated check.
-
-## What to ask a potential buyer
+## First customer meeting
 
 1. “When did you last discover a supplier price increase? How did you find it?”
 2. “Could you show us how you compare two fictional invoices using your current process?”
