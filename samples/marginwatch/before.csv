@@ -1,0 +1,6 @@
+supplier,sku,quantity,unit,case_usd
+North,OIL-01,20,L,60.00
+North,RICE-02,1000,g,4.00
+South,OIL-01,2,L,10.00
+North,SAUCE-03,1,L,6.00
+North,SALT-04,1,kg,2.00
