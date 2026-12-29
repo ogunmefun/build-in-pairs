@@ -1,0 +1,6 @@
+id,name,price_usd,minutes,active
+P1,Portraits,150,60,yes
+P2,Family session,220,90,yes
+P3,Events,600,240,yes
+P4,Holiday mini,90,30,no
+P5,Headshots,,45,yes

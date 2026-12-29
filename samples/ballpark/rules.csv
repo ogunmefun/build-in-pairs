@@ -1,0 +1,9 @@
+rule,value
+base_usd,60
+per_sqft_usd,0.15
+steep_multiplier,1.20
+minimum_usd,100
+range_percent,15
+round_outward_to_usd,5
+smallest_tested_sqft,200
+largest_tested_sqft,2000

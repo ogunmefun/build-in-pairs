@@ -1,0 +1,9 @@
+item,title,event_date,start,source,checked_on,paid
+I1,Repair clinic at the library,2030-05-11,10:00,library.example/events,2030-05-08,no
+I2,Library fix-it morning,2030-05-11,10:00,town.example/calendar,2030-05-08,no
+I3,Street market,2030-05-04,09:00,market.example,2030-05-01,no
+I4,Mill Road closed,2030-05-12,08:00,,2030-05-08,no
+I5,Two-for-one pizza,2030-05-10,17:00,pizza.example,2030-05-08,yes
+I6,Choir concert,2030-05-10,19:00,choir.example,2030-05-07,no
+I7,Choir concert,2030-05-10,18:00,hall.example/events,2030-05-08,no
+I8,Council meeting,2030-05-14,18:00,town.example/council,2030-05-08,no
