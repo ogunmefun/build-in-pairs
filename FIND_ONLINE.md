@@ -4,6 +4,8 @@
 
 **The short version:** use the internet to find 30 businesses that probably have the problem you solve, learn one true thing about each and send 30 personal messages. Don't buy a list and blast 3,000 strangers. That's not marketing, it's littering.
 
+**Already know the basics?** Jump to [six newer plays](#six-newer-plays-to-test), including what to do now that Google's AI phones shops.
+
 [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) covers meeting people in person and which apps to use. This page is for the days you're finding people from a laptop.
 
 ## Why personal beats mass email
@@ -92,6 +94,47 @@ Keep it under 80 words, with one true detail and one easy question. Send it your
 
 Look again before you follow up. If they fixed it, say well done and stop there.
 
+## Six newer plays to test
+
+Being early only helps if the owner cares. These are bets, not proven winners, so each one shows what we actually know. Run the ordinary sprint below and add **one** of these at a time.
+
+| Play | What you do | What we know so far |
+|---|---|---|
+| **1. “Google's AI may call you. What will it hear?”** | Help an owner get ready for AI callers. Details below. | New and real. In November 2026, Ask Maps [began calling US businesses](https://searchenginejournal.com/google-ask-maps-appointments-business-calls/597678) for beauty, pet care, auto and home repair appointments. Whether owners will pay is untested. |
+| **2. Show them what AI says about them** | Ask ChatGPT and Google Maps five customer questions. Open with one wrong answer you checked and a screenshot. | In [one vendor's study of 10,000 businesses](https://insites.com/blog/what-ai-uses-to-choose-local-businesses-and-what-it-ignores/), AI tools had accurate information for only 55%. The vendor sells a fix. |
+| **3. Build the answer before you pitch** | Use Claude or Codex to make a small working example for your five best leads: their service, their problem, two minutes to try. Cap it at 30 minutes each. | Drafts now take minutes. We found plenty of people recommending this and [no solid sales numbers](https://dev.to/ryancwynar/show-dont-tell-why-i-build-redesigns-before-reaching-out-1829), so count your own. |
+| **4. A free one-minute check** | Put one small tool online, such as “Can a customer price your service at 10 p.m.?” The owner answers five questions and gets a score. Offer help at the end. | [One electrician's free tool](https://www.indiehackers.com/post/i-launched-a-free-ai-tool-portfolio-for-tradespeople-15-days-ago-heres-what-actually-happened-bfcb578065) got 213 visitors and 1 paying customer in 15 days. A single Facebook group post brought 3 warm leads. The tool needs a crowd to show it to. |
+| **5. Publish a local report** | Look at 50 public business websites by hand. Publish totals only, such as “18 of 50 had no price on the page.” Send each owner their own result privately, then offer the story to a local newsletter. | Untested. [Someone who audited 97 local sites](https://ask-patrick.pages.dev/blog/what-i-found-auditing-97-local-business-websites) shared findings but no sales. It could also be a first story for The Local Five. |
+| **6. Make a demo that AI assistants can use** | Add [WebMCP](https://developer.chrome.com/blog/ai-webmcp-origin-trial) to the fictional Ballpark calculator, so an assistant can ask for a price range directly. | ChatGPT's desktop browser [added support in August 2026](https://searchenginejournal.com/chatgpt-adds-webmcp-support/587237), but it's still experimental and few customers use it. Great for a demo and a résumé. Don't charge for it yet. |
+
+### The one we'd try first: get ready for AI callers
+
+Google says it may [call a business for a customer](https://support.google.com/business/answer/7690269?hl=en) to book an appointment or check a price. If nobody picks up, or the person answering doesn't know the price, that customer may go elsewhere. Ask owners if they have a plan for a robot asking about brake pads. We're guessing not many do.
+
+**Offer to test: $75, up to 90 minutes.** It's a small first step toward [Front Door Check](projects/14-front-door-check.md) or [Ballpark](projects/02-ballpark.md).
+
+1. Check that hours, services and phone number match on their website and Google profile.
+2. Write a one-page answer sheet with their five most common prices or price ranges, so whoever picks up gives the same answer.
+3. Show them where Google's automated-call settings are. They decide whether to leave calls on.
+4. Call once yourselves, at a time they agreed to, and ask the five questions.
+
+**First message** · “Hi [name], Google's AI has started phoning shops to ask about prices and appointments for customers. We help owners get ready with a one-page answer sheet and a practice call. Has one called you yet?”
+
+**Don't use Google's feature to test a shop that hasn't agreed.** It can ring several real businesses at once, and somebody has to stop work to answer.
+
+**Decision rule** · Ask 15 owners in home repair, auto, beauty or pet care. Keep going if three want the visit and two pay. If they shrug, drop it and go back to asking what does cost them money.
+
+### Worth a small test later: ads inside ChatGPT
+
+OpenAI [opened its ad tool to US businesses](https://www.emarketer.com/content/openai-targets-small-businesses-with-latest-ad-updates) in 2026 with no minimum commitment. One [ad agency's guide](https://stubgroup.com/blog/chatgpt-ads-for-small-businesses/) says you can target a city or zip code, clicks run about $2 to $5 and campaigns need a $25 daily budget. At those prices $50 buys roughly 10 to 25 clicks. That's enough to learn whether the ad gets clicked, not whether the business works. Wait until three customers have paid.
+
+### New, shiny and not worth it
+
+- **Robots that send thousands of “personal” messages.** That's the 0.45% game with extra steps.
+- **AI voices that cold-call people.** Maryland's [call rules](LOCAL_CUSTOMERS.md#local-rules-worth-knowing) are strict, and nobody wants that call.
+- **Selling “AI optimization” files.** The same 10,000-business study found no meaningful link between AI visibility and special AI text files or FAQ code. Businesses that AI tools could find tended to have more reviews and fuller websites, though that doesn't prove one causes the other.
+- **Fake reviews, fake locals and fake urgency.** Faster ways to lose the only town you're selling in.
+
 ## A two-week online sprint
 
 Use the [four weekly jobs](LOCAL_CUSTOMERS.md#how-outreach-works-with-four-people) you already have. Pick one project, one trade and one town.
@@ -108,9 +151,10 @@ These are targets, not predictions. **If nobody replies to 30 good messages, cha
 
 ## Let AI help, but don't let it hit send
 
-Claude or Codex can turn your notes into a shorter message, suggest searches or tidy your tracker. Three rules keep it honest.
+Claude or Codex can turn your notes into a shorter message, suggest searches or tidy your tracker. Four rules keep it honest.
 
 - **Check every detail yourself.** A made-up compliment about a shop's “award-winning tacos” is worse than no message, especially if they sell tires.
+- **Don't borrow what isn't yours.** In a preview, use a sample name and your own images, not the shop's logo or photos. Send it privately and delete it if they say no.
 - **Leave out private details.** Use a business name and the public problem. Don't paste personal phone numbers, private conversations or customer lists.
 - **A person sends it.** No bots, no auto-messages and no fake accounts.
 
