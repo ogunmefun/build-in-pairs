@@ -2,9 +2,9 @@
 
 # Town Passport · Turn a quiet Saturday into a shop crawl
 
-> **Rating 7.8/10** · Money 7 · Real use 9 · Finishable 8 · Success 8 · Edge 6 · Résumé 9
+> **Rating 8.0/10** · Money 7 · Real use 9 · Finishable 9 · Success 8 · Edge 6 · Résumé 9
 >
-> Hundreds of real people can use it in one afternoon, which makes a great story. Event day is unforgiving, and bigger companies sell this too. [Compare all 14](../SCORECARD.md)
+> Hundreds of real people can use it in one afternoon, which makes a great story. Event day needs plenty of helpers, which a bigger team has. Bigger companies sell this too. [Compare all 7](../SCORECARD.md)
 
 A main street wants people to visit more than one shop. Give visitors a passport on their phone. They scan a code in each shop, collect stamps and enter a prize draw. By dinner, every shop knows how many people the event brought in.
 

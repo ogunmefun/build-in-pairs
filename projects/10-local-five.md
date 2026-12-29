@@ -4,7 +4,7 @@
 
 > **Rating 8.0/10** · Money 7 · Real use 9 · Finishable 9 · Success 8 · Edge 7 · Résumé 8
 >
-> You can publish this week, and local trust is hard to copy. The money starts slowly and depends on not missing a Thursday. [Compare all 14](../SCORECARD.md)
+> You can publish this week, and local trust is hard to copy. The money starts slowly and depends on not missing a Thursday. [Compare all 7](../SCORECARD.md)
 
 Everything happening in town is online somewhere: the library page, a council PDF, a poster on social media. Nobody has time to check them all. Send one short email with up to five things worth knowing, and a link to where each one came from.
 

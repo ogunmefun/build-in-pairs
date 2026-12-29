@@ -4,7 +4,7 @@
 
 > **Rating 8.0/10** · Money 8 · Real use 9 · Finishable 9 · Success 8 · Edge 6 · Résumé 8
 >
-> Customers want a price and owners are tired of repeating it. DIY calculators exist, so the interview and the test on past jobs are the product. [Compare all 14](../SCORECARD.md)
+> Customers want a price and owners are tired of repeating it. DIY calculators exist, so the interview and the test on past jobs are the product. [Compare all 7](../SCORECARD.md)
 
 Someone wants their driveway washed on a Sunday night. The company's website says “Call for a quote.” They close the tab and hire whoever shows a price. Give small trades a simple form that turns the owner's own pricing into an instant, honest range.
 

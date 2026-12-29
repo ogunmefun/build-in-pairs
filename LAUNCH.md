@@ -1,6 +1,6 @@
 # From a public demo to the first paying customer
 
-[All 14 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Customers online](FIND_ONLINE.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
+[All 7 project plans](README.md) · [First client](FIRST_CLIENT.md) · [Customers in Bowie and Towson](LOCAL_CUSTOMERS.md) · [Customers online](FIND_ONLINE.md) · [Team schedule](START_HERE.md) · [Experiment tracker](boards/sales-experiments.csv)
 
 Use the buyer, pitch, delivery limit and stop rule in your chosen brief. The first sale is a small service delivered with the software. Recurring revenue needs evidence that the problem recurs.
 
@@ -19,21 +19,14 @@ Use a simple project page with a sample-only demo or runnable download. Start wi
 | Ballpark | Would your customers use this at 10 p.m.? | Price a fictional driveway | Test your pricing on past jobs |
 | Town Passport | Which Saturday should be busier? | Collect three sample stamps | Run a three-shop trial |
 | The Local Five | What did you find out about too late? | Read the sample issue | Sign up, then sponsor later |
+| Paper Ramp | Can every customer read your new-patient form? | See the clinic page before and after | Request a five-page review |
+| App Rescue | Can your customers see each other's bookings? | Try the practice app | Approve a check of a safe copy |
+| Board Ready | Where's the pool contract? | Search a made-up community | Set up one community |
 | Front Door Check | Your form says thanks. Did the message arrive? | Compare two practice shops | Approve one labeled test |
-| Automation Studio | How many messages does a booking take? | Try a sample booking | Request a fixed-price page |
-| Sports League | A field closed. Who plays next? | Replay a rainout | Reserve a season setup |
-| MarginWatch | Did your cheaper case actually get more expensive? | Compare the two cases | Book a supplier comparison |
-| QueueLab | When should the second counter open? | Replay the rush | Schedule a site walkthrough |
-| Repair Atlas | Same error code, different model. Which page fits? | Try the offline pack | Book a collection setup |
-| Show Me Again | The app changed again. Where did the button go? | Print a sample guide | Request three guides |
-| Easy Site Check | Can your oldest customer book online? | See the clinic page before and after | Request a five-page review |
-| Story Keeper | Which story does your family always ask for? | Play a quote from the sample booklet | Book a conversation |
-| Big Print Calendar | Who booked two groups into one room? | Check a sample schedule | Set up your calendar |
-| Scam Pause | Real or fake? | Take the ten-question quiz | Book a workshop |
 
 ## Working with older customers
 
-This applies to all five older-adult projects and is good manners everywhere else.
+This matters most for Paper Ramp, where older volunteers may test with you. It is good manners everywhere else.
 
 - **Sell without pressure.** Leave a written offer in large type, and give people at least a day to talk it over with someone they trust. No countdowns, no fear and no same-day deals.
 - **Go through a place they already trust.** Ask the senior center, library or community first and follow its visitor rules, including any background check. Don't cold-call or knock on doors.

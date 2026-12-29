@@ -1,0 +1,6 @@
+id,document,in_use,text,kind
+D1,New patient form,yes,yes,form
+D2,2019 newsletter,no,yes,reading
+D3,Fee schedule,yes,scan,reading
+D4,Hearing aid care sheet,yes,yes,reading
+D5,Old parking map,unknown,scan,reading

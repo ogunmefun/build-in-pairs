@@ -17,7 +17,7 @@ Bowie and Towson are about [36 miles apart](https://www.meetways.com/info/drivin
 | **Meet shop owners** | [Shop Local Bowie](https://marylandwbc.org/shop-local-bowie-1st-anniversary/) at Bowie Town Center, a shop for new small businesses | The streets around Allegheny Avenue, on a quiet weekday morning |
 | **Meet older adults** | [Bowie Senior Center](https://search.marylandaccesspoint.211md.org/search/aedc5499-c516-54d3-8483-e141e30eb590), 301-809-2300. Call before you visit. | [Bykota Senior Center](https://www.baltimorecountymd.gov/departments/aging/centers/bykota), 410-887-3094. Ask for permission first. |
 | **Seasonal crowds** | [Bowie Farmers Market](https://cpo.soar.com/articles/7753711/Bowie-Farmers-Market-season-announced-runs-May-17Oct-25), Saturdays from May to October in a recent season | Towson Farmers Market, the Towsontown Spring Festival in early May and Winterfest in November and December |
-| **Projects to try first** | [Ballpark](projects/02-ballpark.md) for home-service trades and [Show Me Again](projects/11-show-me-again.md) | [Front Door Check](projects/14-front-door-check.md) for shops and offices, then [Town Passport](projects/08-town-passport.md) |
+| **Projects to try first** | [Ballpark](projects/02-ballpark.md) for home-service trades and [Board Ready](projects/04-board-ready.md) for community boards | [Front Door Check](projects/14-front-door-check.md) for shops and offices, then [Paper Ramp](projects/03-paper-ramp.md) for clinics |
 
 The project matches are our best guess, not market research. [The Local Five](projects/10-local-five.md) can work in either town, but write one edition per town. Nobody in Towson needs to know about parking in Bowie.
 
@@ -31,7 +31,7 @@ Use three to start: **Google Maps to find people, a shared spreadsheet to rememb
 |---|---|---|
 | **Google Maps** | Find businesses by street and type. Look for missing hours, broken links and unanswered questions. | Free. Look things up by hand and don't scrape it. |
 | **Shared spreadsheet** | Track who you spoke to, what they said and the next step. | Free. Start from [our blank tracker](boards/customer-tracker.csv) and keep the filled one private. |
-| **Nextdoor** | Reach homeowners, especially for Ballpark and services for older adults. | Free Business Page. Since August 2026, [promotion must come from that page](https://blog.nextdoor.com/self-promotion-update), not a personal account. |
+| **Nextdoor** | Reach homeowners, especially for Ballpark and community boards. | Free Business Page. Since August 2026, [promotion must come from that page](https://blog.nextdoor.com/self-promotion-update), not a personal account. |
 | **Facebook groups** | Answer questions in Bowie and Towson community groups. | Free. Read each group's rules and ask an admin before you promote anything. |
 | **LinkedIn** | Find the right person at a chamber, clinic, community or larger office. | Free account is enough. Send short personal notes, not a pitch to 200 strangers. |
 | **Instagram** | Show 30-second before-and-after clips and tag a business only with its OK. | Free. Good for proof, slow for finding buyers. |

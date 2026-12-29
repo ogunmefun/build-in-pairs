@@ -10,7 +10,7 @@ import math
 import re
 import sys
 import threading
-from datetime import datetime
+from datetime import date, datetime, timedelta
 from decimal import Decimal
 from http.server import HTTPServer
 from pathlib import Path
@@ -100,8 +100,8 @@ def check_scores(briefs):
             problems.append(f"{brief.stem}: {scores} averages {sum(scores) / 6:.2f}, not {overall}")
         if scores[3] > min(scores[1], scores[2]):
             problems.append(f"{brief.stem}: Success is above Real use or Finishable")
-        if float(overall) < 5.5:
-            problems.append(f"{brief.stem}: below the 5.5 limit")
+        if float(overall) < 8.0:
+            problems.append(f"{brief.stem}: below the 8.0 limit")
         line = re.search(rf"^\| \d+ \| \[[^\]]+\]\(projects/{brief.name}\) (.+)$", card, re.M)
         if not line or [int(n) for n in re.findall(r"[🟢🟡🔴] (\d+)", line.group(1))] != scores:
             problems.append(f"{brief.stem}: the scorecard row is different")
@@ -128,40 +128,6 @@ def check_coverage(briefs):
             if f"| {title} |" not in read(page):
                 problems.append(f"{page} has no row for {title}")
     check("every project appears in every table", problems)
-
-
-def marginwatch():
-    units = {"L": ("L", 1), "mL": ("L", Decimal("0.001")), "kg": ("kg", 1), "g": ("kg", Decimal("0.001"))}
-    old, new = ({(r["supplier"], r["sku"]): r for r in sample(f"marginwatch/{f}.csv")} for f in ("before", "after"))
-    out = {}
-    for key in old | new:
-        if key not in new or key not in old:
-            out[key] = "missing" if key not in new else "new"
-            continue
-        (kind1, by1), (kind2, by2) = units[old[key]["unit"]], units[new[key]["unit"]]
-        if kind1 != kind2:
-            out[key] = "needs_review"
-            continue
-        a = Decimal(old[key]["case_usd"]) / (Decimal(old[key]["quantity"]) * by1)
-        b = Decimal(new[key]["case_usd"]) / (Decimal(new[key]["quantity"]) * by2)
-        out[key] = f"{(b / a - 1) * 100:.2f}"
-    expect("MarginWatch sample", out, {
-        ("North", "OIL-01"): "20.83", ("North", "RICE-02"): "0.00", ("South", "OIL-01"): "-10.00",
-        ("North", "SAUCE-03"): "needs_review", ("North", "SALT-04"): "missing", ("South", "TEA-05"): "new"})
-
-
-def queuelab():
-    out = []
-    for servers in (1, 2):
-        free, waits = [0] * servers, []
-        for job in sample("queuelab/arrivals.csv"):
-            arrive, needs = int(job["arrival_min"]), int(job["service_min"])
-            pick = free.index(min(free))
-            start = max(arrive, free[pick])
-            waits.append(start - arrive)
-            free[pick] = start + needs
-        out.append((waits, sum(waits) / 4, max(free)))
-    expect("QueueLab sample", out, [([0, 3, 5, 5], 3.25, 10), ([0, 0, 2, 0], 0.5, 6)])
 
 
 def ballpark():
@@ -203,17 +169,6 @@ def town_passport():
            (["stamp", "repeat", "refused", "stamp", "stamp", "held", "over"], ["P1"]))
 
 
-def big_print_calendar():
-    plan = [a for a in sample("big-print-calendar/activities.csv") if a["status"] == "confirmed"]
-    out = [(a["id"], "time") for a in plan if a["end"] <= a["start"]]
-    good = [a for a in plan if a["end"] > a["start"]]
-    for i, a in enumerate(good):
-        for b in good[i + 1:]:
-            if a["day"] == b["day"] and a["start"] < b["end"] and b["start"] < a["end"]:
-                out += [(a["id"], b["id"], what) for what in ("room", "leader") if a[what] == b[what]]
-    expect("Big Print Calendar sample", out, [("A5", "time"), ("A1", "A2", "room"), ("A3", "A6", "leader")])
-
-
 def front_door_history():
     misses, alerting, out = 0, False, []
     for run in sample("front-door-check/runs.csv"):
@@ -233,13 +188,17 @@ def front_door_history():
            ([("alert", "5"), ("recovered", "7")], [40, 1440], 66))
 
 
-def practice_shops():
-    path = ROOT / "samples/front-door-check/practice_shop.py"
-    spec = importlib.util.spec_from_file_location("practice_shop", path)
-    shop = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(shop)
-    server = HTTPServer(("127.0.0.1", 0), shop.Shop)
+def start(path, handler):
+    spec = importlib.util.spec_from_file_location("practice", ROOT / "samples" / path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    server = HTTPServer(("127.0.0.1", 0), getattr(module, handler))
     threading.Thread(target=server.serve_forever, daemon=True).start()
+    return module, server
+
+
+def practice_shops():
+    shop, server = start("front-door-check/practice_shop.py", "Shop")
     site, out = f"http://127.0.0.1:{server.server_port}", {}
     for name in shop.SHOPS:
         try:
@@ -253,12 +212,12 @@ def practice_shops():
            {"works": (True, 1), "lost": (True, 0), "error": (False, 0), "twice": (True, 2)})
 
 
-def automation_studio():
-    services = {s["id"]: s for s in sample("automation-studio/services.csv")}
+def first_client():
+    services = {s["id"]: s for s in sample("first-client/services.csv")}
     cards = [i for i, s in services.items() if s["active"] == "yes" and s["price_usd"]]
-    blocked = {u["date"] for u in sample("automation-studio/unavailable.csv")}
+    blocked = {u["date"] for u in sample("first-client/unavailable.csv")}
     seen, out = set(), []
-    for r in sample("automation-studio/requests.csv"):
+    for r in sample("first-client/requests.csv"):
         if r["click_id"] in seen:
             out.append("repeat")
         elif r["service"] not in cards:
@@ -268,23 +227,8 @@ def automation_studio():
         else:
             out.append("sent")
         seen.add(r["click_id"])
-    expect("Automation Studio sample", (cards, out),
+    expect("First client sample", (cards, out),
            (["P1", "P2", "P3"], ["sent", "repeat", "date taken", "not offered", "sent"]))
-
-
-def league():
-    games = sample("league-desk/fixtures.csv")
-    points = dict.fromkeys(["Ash", "Birch", "Cedar", "Dogwood"], 0)
-    for g in games:
-        if g["status"] == "final":
-            a, b = int(g["home_score"]), int(g["away_score"])
-            points[g["home"]] += 3 if a > b else a == b
-            points[g["away"]] += 3 if b > a else a == b
-    slots = {(s["field"], s["start"]) for s in sample("league-desk/open-slots.csv")}
-    stay = [g["game"] for g in games if g["status"] == "scheduled" and (g["field"], g["start"]) in slots]
-    move = [g["game"] for g in games if g["status"] == "scheduled" and g["game"] not in stay]
-    expect("Sports League sample", (points, stay, move, len(slots) - len(stay)),
-           ({"Ash": 3, "Birch": 0, "Cedar": 1, "Dogwood": 1}, ["G3", "G5"], ["G4", "G6"], 2))
 
 
 def local_five():
@@ -305,17 +249,56 @@ def local_five():
                                           "I5": "sponsored", "I6": "held", "I7": "held", "I8": "ready"})
 
 
-def small_samples():
-    steps, ready = sample("show-me-again/steps.csv"), {}
-    for s in steps:
-        ready[s["app_version"]] = ready.get(s["app_version"], True) and bool(s["tap"])
-    expect("Show Me Again sample", ready, {"5": True, "6": False})
-    clips = [c["clip"] for c in sample("story-keeper/clips.csv") if c["share"] == "yes"]
-    expect("Story Keeper sample", clips, ["C1", "C2", "C4", "C5"])
-    text = read("samples/repair-atlas/manuals.md")
-    found = re.findall(r"## (Iris \w+) · page (\d+)\s+(E\d)", text)
-    expect("Repair Atlas sample", found, [("Iris 20", "4", "E7"), ("Iris 20S", "9", "E7"), ("Iris 20S", "10", "E8")])
-    expect("Scam Pause sample has five messages", len(sample("scam-pause/messages.csv")), 5)
+def practice_app():
+    module, server = start("app-rescue/practice_app.py", "App")
+    site, out = f"http://127.0.0.1:{server.server_port}", {}
+
+    def visit(path, data=None):
+        try:
+            answer = urlopen(site + path, data=data)
+            return answer.status, answer.read().decode()
+        except HTTPError as error:
+            return error.code, error.read().decode()
+
+    for version in module.SENT:
+        own, other, staff, lost, stranger = (visit(f"/{version}/{p}") for p in (
+            "booking/1?as=ana", "booking/2?as=ana", "admin?as=ana", "booking/99?as=ana", "booking/1"))
+        for _ in range(2):
+            visit(f"/{version}/request?as=ana", b"click=K1")
+        stored = len(json.loads(visit("/requests.json")[1])[version])
+        out[version] = ("Biscuit" in own[1], "Olive" in other[1], staff[0] == 200, "KEY" in lost[1], stranger[0], stored)
+    server.shutdown()
+    expect("App Rescue practice app", out, {"broken": (True, True, True, True, 401, 2),
+                                            "fixed": (True, False, False, False, 401, 1)})
+
+
+def paper_ramp():
+    out = {}
+    for d in sample("paper-ramp/documents.csv"):
+        out[d["id"]] = {"no": "leave", "unknown": "ask"}.get(d["in_use"], "rebuild" if d["text"] == "scan" else "fix")
+    expect("Paper Ramp documents", out, {"D1": "fix", "D2": "leave", "D3": "rebuild", "D4": "fix", "D5": "ask"})
+
+
+def board_ready():
+    today, out = date(2030, 5, 10), {}
+    for c in sample("board-ready/contracts.csv"):
+        if c["status"] == "draft":
+            out[c["id"]] = "not shared"
+        elif not c["event_date"]:
+            out[c["id"]] = "ask"
+        else:
+            due = date.fromisoformat(c["event_date"]) + timedelta(days=30)
+            sent = date.fromisoformat(c["emailed_date"]) if c["emailed_date"] else None
+            if (sent or today) > due:
+                out[c["id"]] = f"late {due}"
+            elif not sent:
+                out[c["id"]] = f"due {due}"
+            else:
+                out[c["id"]] = "done" if c["on_portal"] == "yes" else "not on portal"
+    expect("Board Ready contracts", out, {"V1": "done", "V2": "late 2030-05-05", "V3": "due 2030-05-28",
+                                          "V4": "not on portal", "V5": "not shared", "V6": "ask"})
+    expect("Board Ready visitors", [v["can_open"] for v in sample("board-ready/visitors.csv")],
+           ["yes", "no", "no", "ask the board"])
 
 
 if __name__ == "__main__":
@@ -324,8 +307,8 @@ if __name__ == "__main__":
     check_boards(pages)
     check_scores(pages)
     check_coverage(pages)
-    for test in (marginwatch, queuelab, ballpark, town_passport, big_print_calendar, front_door_history,
-                 practice_shops, automation_studio, league, local_five, small_samples):
+    for test in (first_client, paper_ramp, practice_app, board_ready, ballpark, town_passport,
+                 front_door_history, practice_shops, local_five):
         test()
     print(f"\n{len(results) - sum(results)} of {len(results)} checks passed")
     sys.exit(any(results))

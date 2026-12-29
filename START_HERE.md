@@ -34,38 +34,35 @@ Each person budgets 4–5 hours building, 1 hour reviewing and testing, and 1–
 
 Do not charge for work that fails the project's quality checks. If you finish early, compare against the customer's current process on unfamiliar examples and improve the weakest measured result.
 
-## Example handoff · MarginWatch
+## Example handoff · Front Door Check
 
-A imports files, B calculates unit costs, C shows the evidence and D builds the report. C and D can use the following record while A and B develop their components. Other teams should write a comparable example from [their sample data](samples/README.md).
+A sends a labeled test, B checks whether it arrived, C keeps the history and D writes the message to the owner. C and D can use the record below while A and B build their parts. Other teams should write a similar example from [their sample data](samples/README.md).
 
-Use [the earlier invoice](samples/marginwatch/before.csv) and [the later invoice](samples/marginwatch/after.csv). Both use USD. A row gives the **total volume or mass in one case**, plus the price of that case. Treat the item ID as stable only within a supplier.
-
-The first contract all track owners should agree on is this comparison record. Decimal strings avoid premature rounding.
+Run [the practice shops](samples/README.md#front-door-check) and test the one called `lost`. This is the first record every track owner should agree on.
 
 ```json
 {
-  "supplier": "North",
-  "sku": "OIL-01",
-  "status": "increase",
-  "basis": "L",
-  "before": "3.000",
-  "after": "3.625",
-  "percent": "20.83",
-  "sourceRows": [2, 2]
+  "testId": "TEST-0042",
+  "shop": "lost",
+  "sentAt": "2030-05-10T09:00:00Z",
+  "customerSaw": "thanks",
+  "copiesReceived": 0,
+  "status": "missing",
+  "ownerMessage": "Customers see a thank-you, but nothing reached your inbox."
 }
 ```
 
-Row numbers include the header as row 1. Required statuses are increase, decrease, unchanged, new, missing and needs_review. Records without a valid comparison must have null prices or percent where unknown.
+Allowed statuses are arrived, duplicate, missing, error and unknown. If the test was blocked, use unknown and leave `copiesReceived` empty. Never turn “we couldn't check” into “it's broken.”
 
-## First customer meeting · MarginWatch example
+## First customer meeting · Front Door Check example
 
-1. “When did you last discover a supplier price increase? How did you find it?”
-2. “Could you show us how you compare two fictional invoices using your current process?”
-3. “Which result would you double-check before acting on it?”
-4. “Would you try this next week with a redacted example on your own device?”
+1. “When did you last send yourself a message through your own website?”
+2. “Could you show me what happens when a new customer writes to you?”
+3. “How would you find out if those messages stopped arriving?”
+4. “Would you approve one labeled test next week?”
 
 Do not ask for confidential files. Record whether someone **uses it again** and whether they accept a specific paid pilot. A compliment alone is weak evidence.
 
 ## Stop or continue
 
-If the tool gets the arithmetic wrong, fix that first. If users distrust a correct result, improve the evidence display. If nobody returns after two rounds, revisit the customer and problem before adding features.
+If the tool gets the answer wrong, fix that first. If users distrust a correct result, improve the evidence display. If nobody returns after two rounds, revisit the customer and problem before adding features.

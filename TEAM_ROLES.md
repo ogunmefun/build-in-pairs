@@ -39,20 +39,13 @@ The letters match each project's task board. Two people can share a track, but o
 
 | Project | Front end and design | Back end and data | People, content and sales |
 |---|---|---|---|
+| Paper Ramp | A | B, C | D |
+| App Rescue | A | B, C | D |
+| Board Ready | A | B, C | D |
 | Ballpark | B | A, C | D |
 | Town Passport | A, C | B | D |
 | The Local Five | C | A, B | D |
 | Front Door Check | C | A, B | D |
-| Automation Studio | A | B, C, D | Customer lead, alongside the tracks |
-| Show Me Again | C | A, B | D |
-| Repair Atlas | C | A, B, D | Customer lead, alongside the tracks |
-| Easy Site Check | C | A | B, D |
-| Story Keeper | C | A, B | D |
-| MarginWatch | C | A, B, D | Customer lead, alongside the tracks |
-| QueueLab | C | A, B | D |
-| Big Print Calendar | C | A, B | D |
-| Scam Pause | C | A | B, D |
-| Sports League | C | A, B | D |
 
 If one person owns two tracks, start with the earlier letter and ask for help on the other.
 

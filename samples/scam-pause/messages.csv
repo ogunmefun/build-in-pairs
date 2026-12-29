@@ -1,6 +1,0 @@
-id,channel,text
-M1,text,"Your parcel is on hold. Pay $2 in the next hour at parcel-help.example or it goes back."
-M2,text,"Grandma it's me, I have a new number. Please buy gift cards and don't tell Mom."
-M3,text,"Reminder: your dental cleaning is Tuesday at 10:00. Questions? Call the number on your appointment card."
-M4,phone,"This is your bank. Read me the six-digit code we just sent you."
-M5,letter,"Your bank will never ask you to share a sign-in code."
