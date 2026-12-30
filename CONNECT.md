@@ -6,6 +6,78 @@
 
 **First goal** · Have Claude propose one small change, then have Codex identify that exact change without being told the answer. A teammate decides whether to merge.
 
+## New to GitHub? Start here
+
+**Never used GitHub? That's fine.** Everything below works in a web browser, with no command line and nothing to install. Do this section once, on your own, before the team handoff. It takes about 30 minutes.
+
+### The words you'll see
+
+| Word | What it means |
+|---|---|
+| **Repository** (repo) | A project folder on GitHub that remembers every version of every file. This guide is one. |
+| **Commit** | One saved change, with a short note saying what changed. You can always go back to it. |
+| **SHA** | The ID of a commit, such as `bc4f9ae`. It points to one exact version. |
+| **Branch** | Your own copy of the project to try a change on. `main` is the real version everyone uses. |
+| **Pull request** (PR) | A request to move your branch's changes into `main`. Teammates read it and comment before anyone merges. |
+| **Merge** | Accept a pull request. Its changes become part of `main`. |
+| **Issue** | A to-do item or a bug report, with a number like #12. |
+| **Push** | Send commits from your computer up to GitHub. In the browser, this happens for you. |
+
+**The one rule:** nobody changes `main` directly. Every change goes on a branch, through a pull request and past one other person.
+
+### 1. Make your account safe
+
+1. [Sign up](https://github.com/signup) with your own email. Never share an account.
+2. Turn on two-factor sign-in under **Settings → Password and authentication**. Save the recovery codes somewhere private.
+3. Send your username to whoever owns the team repository. Accept the invitation from your email or [your notifications](https://github.com/notifications). Until you accept, the repository won't show up for you.
+
+### 2. Find your way around a repository
+
+Open the team repository and look at the tabs along the top:
+
+- **Code** · the files. Click any file to read it. The branch menu at the top left shows which branch you're looking at.
+- **Issues** · the team's to-do list.
+- **Pull requests** · changes waiting for review.
+
+The line above the file list shows the latest commit and its SHA. Click the clock icon labeled **Commits** to see every change ever made, who made it and when.
+
+### 3. Make your first change in the browser
+
+Practice on a small typo or one new sentence in the README.
+
+1. Open the file and click the pencil icon, **Edit this file**.
+2. Make your change. Click **Preview** to see how it will look.
+3. Click **Commit changes…** and write a short message saying what you changed, such as `Fix a typo in the README`.
+4. Choose **Create a new branch for this commit and start a pull request**. Give the branch a short name, such as `fix-readme-typo`. Click **Propose changes**.
+5. On the next page, explain what changed and how to check it. The team's template asks these questions for you. Click **Create pull request**.
+
+**Your change is now waiting, not live.** `main` stays the same until someone merges it.
+
+### 4. Review a teammate's pull request
+
+1. Open **Pull requests** and pick the one assigned to you.
+2. Open **Files changed**. Red lines were removed and green lines were added.
+3. Click **+** next to a line to leave a comment there. Ask a question rather than guess.
+4. Click **Review changes** and choose **Approve**, **Comment** or **Request changes**.
+
+Check one thing that works, one thing that could break and anything that surprises you.
+
+### 5. Merge, then tidy up
+
+Once a reviewer approves, the person named in the issue clicks **Merge pull request**, then **Confirm merge**, then **Delete branch**. Deleting the branch is safe, because the changes are now in `main`.
+
+**If you merged something wrong,** don't panic and don't try to fix it in `main`. Open the merged pull request and click **Revert**. That makes a new pull request that undoes it.
+
+### 6. Track work with issues
+
+Open **Issues → New issue** and choose **Project task**. Fill in the problem, the owner, the reviewer and how to check it's done. When you open the pull request, write `Closes #12`, using your issue's number. The issue closes when the pull request is merged.
+
+### When you're ready for more
+
+[GitHub Desktop](https://desktop.github.com) lets you work on files on your own computer and push them, still without the command line. Use it once your changes cover more than one or two files. GitHub's free [Skills courses](https://skills.github.com) are short practice exercises if you want more.
+
+**Never commit** passwords, access keys, customer names or anything private. Commits are hard to remove for good, especially in a public repository like this one. If it happens, tell the repository owner straight away.
+
 ## 1. Set up the team repository
 
 1. One teammate [creates a repository](https://github.com/new) for the product. Start private with a README and invite the rest of your team through the repository’s collaborator settings. Leave Studio Four as your reference guide.
