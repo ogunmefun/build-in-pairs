@@ -95,6 +95,7 @@ Every commit on `main`, newest first. Times are Eastern.
 
 | Date and time | Change | By | Pull request |
 |---|---|---|---|
+| 2026-12-30 | Add the first 12 weeks plan and first businesses to contact | Claude | [#20](https://github.com/ogunmefun/studio-four/pull/20) |
 | 2026-12-30 | Record the decision on team size | Claude | [#19](https://github.com/ogunmefun/studio-four/pull/19) |
 | 2026-12-30 | Record the start of Open Latch | Claude | [#18](https://github.com/ogunmefun/studio-four/pull/18) |
 | 2026-12-30 | Add the problem, buyers and pitches to Paper Ramp | Claude | [#17](https://github.com/ogunmefun/studio-four/pull/17) |
