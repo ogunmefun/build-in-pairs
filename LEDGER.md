@@ -73,6 +73,8 @@ Log the count here and the details in the private [customer tracker](boards/cust
 
 | Date | Decision | Why | Where |
 |---|---|---|---|
+| 2026-12-30 | Merge pull requests without a second reviewer for now | Everything here is still an idea and nothing is being built yet. Turn on review rules before the first code | [#17](https://github.com/ogunmefun/studio-four/pull/17) |
+| 2026-12-30 | Sell Paper Ramp as running the whole job for small offices, not by the page | Big vendors already fix PDFs cheaply. Small offices need someone to run it | [#17](https://github.com/ogunmefun/studio-four/pull/17) |
 | 2026-12-29 | Add spreadsheets so each team can try its own numbers | Guesses should be easy to replace with real ones | [#14](https://github.com/ogunmefun/studio-four/pull/14) |
 | 2026-12-29 | Add Open Latch Monthly and Move-Out Crew as unrated plans | They could pay more, but nobody has bought either | [#13](https://github.com/ogunmefun/studio-four/pull/13) |
 | 2026-12-29 | Nobody puts in money to join | Costs come out of sales, so what you risk is time | [#12](https://github.com/ogunmefun/studio-four/pull/12) |
@@ -91,6 +93,9 @@ Every commit on `main`, newest first. Times are Eastern.
 
 | Date and time | Change | By | Pull request |
 |---|---|---|---|
+| 2026-12-30 | Add the problem, buyers and pitches to Paper Ramp | Claude | [#17](https://github.com/ogunmefun/studio-four/pull/17) |
+| 2026-12-30 01:31 | Add a GitHub guide for beginners | Claude | [#16](https://github.com/ogunmefun/studio-four/pull/16) |
+| 2026-12-30 01:31 | Add this ledger | Claude | [#15](https://github.com/ogunmefun/studio-four/pull/15) |
 | 2026-12-29 16:46 | Add the plan spreadsheets | dem | [#14](https://github.com/ogunmefun/studio-four/pull/14) |
 | 2026-12-29 15:23 | Add two newer plans and revise the first-year numbers | dem | [#13](https://github.com/ogunmefun/studio-four/pull/13) |
 | 2026-12-29 14:33 | Make it clear that nobody puts in money | dem | [#12](https://github.com/ogunmefun/studio-four/pull/12) |
