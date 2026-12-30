@@ -73,6 +73,7 @@ Log the count here and the details in the private [customer tracker](boards/cust
 
 | Date | Decision | Why | Where |
 |---|---|---|---|
+| 2026-12-30 | The team will be seven people | Enough for every role, two crews and a weekly sales rotation | [#19](https://github.com/ogunmefun/studio-four/pull/19) |
 | 2026-12-30 | Start building Open Latch, with Front Door Check and Ballpark as its first two parts, in a private `open-latch` repository | The check is the easiest way in, and it leads to the fix and the price | [#18](https://github.com/ogunmefun/studio-four/pull/18) |
 | 2026-12-30 | Merge pull requests without a second reviewer for now | Everything here is still an idea and nothing is being built yet. Turn on review rules before the first code | [#17](https://github.com/ogunmefun/studio-four/pull/17) |
 | 2026-12-30 | Sell Paper Ramp as running the whole job for small offices, not by the page | Big vendors already fix PDFs cheaply. Small offices need someone to run it | [#17](https://github.com/ogunmefun/studio-four/pull/17) |
@@ -94,6 +95,7 @@ Every commit on `main`, newest first. Times are Eastern.
 
 | Date and time | Change | By | Pull request |
 |---|---|---|---|
+| 2026-12-30 | Record the decision on team size | Claude | [#19](https://github.com/ogunmefun/studio-four/pull/19) |
 | 2026-12-30 | Record the start of Open Latch | Claude | [#18](https://github.com/ogunmefun/studio-four/pull/18) |
 | 2026-12-30 | Add the problem, buyers and pitches to Paper Ramp | Claude | [#17](https://github.com/ogunmefun/studio-four/pull/17) |
 | 2026-12-30 01:31 | Add a GitHub guide for beginners | Claude | [#16](https://github.com/ogunmefun/studio-four/pull/16) |
